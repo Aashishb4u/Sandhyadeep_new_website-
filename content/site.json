@@ -1,0 +1,4666 @@
+{
+ "qualifications": [
+  "CIDESCO International Diploma in Beauty Therapy (Zurich, 1999)",
+  "CIDESCO International Diploma in Media Make-up (Zurich, 2017)",
+  "Diploma, Confederation of International Beauty Therapy and Cosmetology (London, 1997)",
+  "Diploma in Professional Makeup Artistry, Cosmoprof Academy (Singapore, 2016)",
+  "Advance PRO Semi-Permanent Make Up (SPMU) Course, Naturopathy Touch (Dubai, 2026)",
+  "Advanced Diploma in Cosmetology & Trichology, I2CAN (2024)",
+  "Aesthetic Skin Technician, NSQF Level 4, Skill India (2024)",
+  "Certified Assessor, Aesthetic Skin Technician, B&WSSC (valid till February 2028)",
+  "Certificate in Beauty Culture, First Class, Maharashtra State Board of Vocational Examinations",
+  "Life Member, Association of Beauty Therapy and Cosmetology, India (since 1995)",
+  "Hairstyling training, SVJ Academy; Make-up Designer, Angatarang Academy; Airbrush Makeup, Temptu"
+ ],
+ "categories": [
+  {
+   "id": "beauty",
+   "title": [
+    "ब्युटी",
+    "Beauty"
+   ],
+   "intro": [
+    "इथे थ्रेडिंग, स्किन व्हायटनिंग आणि पॉलिशिंग अशा रोजच्या ब्युटी सेवा मिळतात. रोजचा दिवस असो वा घरचा कार्यक्रम, या छोट्या गोष्टींमुळे तुम्ही नीटनेटक्या आणि ताज्यातवान्या दिसता. तुम्हाला कोणता आकार आवडतो, तुमची त्वचा कशी प्रतिसाद देते आणि किती वेळ आहे ते सांगा. गरज नसलेलं काहीही न रेटता आम्ही योग्य ते सुचवू. अहमदनगरमधील आमचं लेडीज सलून १९९३ पासून सर्व वयाच्या महिलांची काळजी घेत आहे.",
+    "Here you will find everyday beauty services such as threading, skin whitening and polishing. These small things help you look neat and feel fresh, whether it is a regular working day or a family function. Tell us the shape you like, how your skin reacts and how much time you have. We will suggest what suits you, without pushing anything you do not need. Our ladies’ salon in Ahmednagar has been looking after women of all ages since 1993."
+   ],
+   "groups": [
+    {
+     "title": [
+      "प्रत्येक पावलावर तेज",
+      "Radiance in Every Step"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "स्किन तपासणी",
+        "Skin Analysis"
+       ],
+       "price": [
+        "मोफत*",
+        "Free*"
+       ],
+       "note": [
+        "त्वचा, केस आणि स्काल्पची आरोग्य तपासणी.",
+        "Skin, hair, and scalp health check-up."
+       ]
+      },
+      {
+       "name": [
+        "फेशियल (सर्व त्वचा प्रकार)",
+        "Facials (All Skin Types)"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": [
+        "वेळ: 1 तास 30 मिनिटे",
+        "Duration: 1 hour 30 minutes."
+       ]
+      },
+      {
+       "name": [
+        "बेसिक स्किन क्लीन-अप",
+        "Basic Skin Clean-up"
+       ],
+       "price": [
+        "₹1,000",
+        "₹1,000"
+       ],
+       "note": [
+        "वेळ: 45 मिनिटे",
+        "Duration: 45 minutes."
+       ]
+      },
+      {
+       "name": [
+        "पिंपल्स ट्रीटमेंट",
+        "Acne Treatment"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": [
+        "वेळ: 1 तास",
+        "Duration: 1 hour."
+       ]
+      },
+      {
+       "name": [
+        "फेस डी-टॅन",
+        "Face D-Tan"
+       ],
+       "price": [
+        "₹850",
+        "₹850"
+       ],
+       "note": [
+        "क्लेन्झिंग, एक्सफोलिएशन आणि पोषण.",
+        "Cleansing, exfoliation, and nourishment."
+       ]
+      },
+      {
+       "name": [
+        "हँड पॉलिशिंग",
+        "Hand Polishing"
+       ],
+       "price": [
+        "₹500",
+        "₹500"
+       ],
+       "note": [
+        "मऊ, गुळगुळीत आणि तजेलदार हात.",
+        "Soft, smooth and glowing hands."
+       ]
+      },
+      {
+       "name": [
+        "हाफ लेग पॉलिशिंग",
+        "Half Leg Polishing"
+       ],
+       "price": [
+        "₹500",
+        "₹500"
+       ],
+       "note": [
+        "गुडघ्यापर्यंत गुळगुळीत चमक.",
+        "Smooth shine up to the knees."
+       ]
+      },
+      {
+       "name": [
+        "फुल लेग पॉलिशिंग",
+        "Full Leg Polishing"
+       ],
+       "price": [
+        "₹1,200",
+        "₹1,200"
+       ],
+       "note": [
+        "वरपासून खालपर्यंत रेशमी, तजेलदार पाय.",
+        "Silky, radiant legs from top to toe."
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "प्रिसिजन थ्रेडिंग",
+      "Precision Threading"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "आयब्रो",
+        "Eyebrow"
+       ],
+       "price": [
+        "₹60",
+        "₹60"
+       ],
+       "note": [
+        "वेळ: 10-15 मिनिटे",
+        "Service length 10-15 minutes"
+       ]
+      },
+      {
+       "name": [
+        "अपर लिप",
+        "Upper Lip"
+       ],
+       "price": [
+        "₹60",
+        "₹60"
+       ],
+       "note": [
+        "वेळ: 10 मिनिटे",
+        "Service length 10 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "लोअर लिप",
+        "Lower Lip"
+       ],
+       "price": [
+        "₹60",
+        "₹60"
+       ],
+       "note": [
+        "वेळ: 10 मिनिटे",
+        "Service length 10 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "हनुवटी",
+        "Chin"
+       ],
+       "price": [
+        "₹60",
+        "₹60"
+       ],
+       "note": [
+        "वेळ: 10 मिनिटे",
+        "Service length 10 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "कपाळ",
+        "Forehead"
+       ],
+       "price": [
+        "₹60",
+        "₹60"
+       ],
+       "note": [
+        "वेळ: 10 मिनिटे",
+        "Service length 10 minutes"
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "स्किन व्हायटनिंग",
+      "Skin Whitening"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "चेहरा",
+        "Face"
+       ],
+       "price": [
+        "₹650",
+        "₹650"
+       ],
+       "note": [
+        "चेहरा उजळ आणि ताजातवाना करा.",
+        "Brighten and refresh your face."
+       ]
+      },
+      {
+       "name": [
+        "हात",
+        "Hands"
+       ],
+       "price": [
+        "₹750",
+        "₹750"
+       ],
+       "note": [
+        "हातांना तेज द्या.",
+        "Glow up your hands."
+       ]
+      },
+      {
+       "name": [
+        "हाफ/फुल लेग",
+        "Half/Full legs"
+       ],
+       "price": [
+        "₹750/₹1,500",
+        "₹750/₹1,500"
+       ],
+       "note": [
+        "गुळगुळीत, तजेलदार पाय.",
+        "Smooth, radiant legs."
+       ]
+      },
+      {
+       "name": [
+        "फुल बॉडी",
+        "Full body"
+       ],
+       "price": [
+        "₹3,500",
+        "₹3,500"
+       ],
+       "note": [
+        "डोक्यापासून पायापर्यंत तेज.",
+        "All-over glow, head to toe."
+       ]
+      },
+      {
+       "name": [
+        "फूट ब्लीच",
+        "Foot Bleach"
+       ],
+       "price": [
+        "₹500",
+        "₹500"
+       ],
+       "note": [
+        "ताजे, एकसारख्या रंगाचे पाय.",
+        "Fresh, even-toned feet."
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "परिपूर्ण तयारी",
+      "Prepping for Perfection"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "बॉडी डी-टॅन",
+        "Body D-Tan"
+       ],
+       "price": [
+        "₹4,500",
+        "₹4,500"
+       ],
+       "note": [
+        "नैसर्गिक तेज परत आणते",
+        "Restores natural glow"
+       ]
+      },
+      {
+       "name": [
+        "बॉडी ब्लीच",
+        "Body Bleach"
+       ],
+       "price": [
+        "₹3,500",
+        "₹3,500"
+       ],
+       "note": [
+        "त्वचा उजळ करते आणि टॅन कमी करते",
+        "Lightens skin and removes tan"
+       ]
+      },
+      {
+       "name": [
+        "बॉडी स्पा",
+        "Body Spa"
+       ],
+       "price": [
+        "₹5,000",
+        "₹5,000"
+       ],
+       "note": [
+        "स्क्रब, मसाज, स्टीम आणि रॅप",
+        "Includes scrub, massage, steam, and wrap"
+       ]
+      },
+      {
+       "name": [
+        "बॉडी पॉलिशिंग",
+        "Body Polishing"
+       ],
+       "price": [
+        "₹2,500",
+        "₹2,500"
+       ],
+       "note": [
+        "गुळगुळीत आणि तजेलदार त्वचा",
+        "Smooth and radiant skin"
+       ]
+      },
+      {
+       "name": [
+        "बॅक पॉलिशिंग",
+        "Back Polishing"
+       ],
+       "price": [
+        "₹300",
+        "₹300"
+       ],
+       "note": [
+        "वेळ: 30 मिनिटे",
+        "Service length 30 minutes"
+       ]
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "/img/facial-1-1cf1.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/eyebrow-222b.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/facial-4-5be2.webp",
+     "alt": "pricing-image"
+    }
+   ],
+   "details": [
+    {
+     "id": "skin-analysis",
+     "title": [
+      "स्किन तपासणी",
+      "Skin Analysis"
+     ],
+     "text": [
+      "संध्यादीपमधील ॲडव्हान्स AI Skin Analyzer-ने त्वचेची गरज जाणून घ्या. सुरकुत्या, पिगमेंटेशन, पोअर्स, बारीक रेषा, पोत आणि ओलावा अशा दिसणाऱ्या तक्रारींचं विश्लेषण होतं. त्वचेची स्थिती समजून योग्य ट्रीटमेंट निवडायला सविस्तर तपासणी मदत करते. AI Skin Analysis सर्वांसाठी पूर्णपणे मोफत आहे, ट्रीटमेंट घेण्याचं बंधन नाही.",
+      "Discover your skin’s needs with our advanced AI Skin Analyzer at Sandhyadeep Beauty Parlour. This technology analyses visible skin concerns such as wrinkles, pigmentation, pores, fine lines, skin texture and hydration levels. Get a detailed skin assessment to help understand your skin condition and choose suitable skincare treatments. AI Skin Analysis is absolutely FREE for everyone, with no obligation to book a treatment. Visit Sandhyadeep for a personalised skin assessment using AI-based skin analysis technology."
+     ]
+    },
+    {
+     "id": "facials-all-skin-types",
+     "title": [
+      "फेशियल (सर्व त्वचा प्रकार)",
+      "Facials (All Skin Types)"
+     ],
+     "text": [
+      "आमची फेशियल्स साधारण, कोरडी, तेलकट आणि मिश्र अशा सर्व त्वचांसाठी आहेत. त्वचा स्वच्छ करणं, अशुद्धी काढणं, ओलावा वाढवणं आणि पोषण यात मदत होते. ताज्या, गुळगुळीत आणि निरोगी दिसणाऱ्या त्वचेसाठी प्रत्येक फेशियल गरजेनुसार निवडलं जातं.",
+      "Our professional facial treatments are suitable for all skin types, including normal, dry, oily and combination skin. These facials help cleanse the skin, remove surface impurities, improve hydration and nourish the skin. Each facial is selected according to individual skin needs to support a fresh, smooth and healthy-looking complexion. At Sandhyadeep Beauty Parlour, Ahmednagar, we focus on personalised skincare and professional facial techniques for a refreshing experience."
+     ]
+    },
+    {
+     "id": "basic-skin-clean-up",
+     "title": [
+      "बेसिक स्किन क्लीन-अप",
+      "Basic Skin Clean-up"
+     ],
+     "text": [
+      "बेसिक क्लीन-अप ही झटपट ट्रीटमेंट त्वचा खोलवर स्वच्छ करून घाण, जास्तीचं तेल आणि मृत पेशी काढते, चेहरा ताजा दिसतो. नियमित काळजीसाठी किंवा कार्यक्रमाआधी उत्तम. प्रत्येक क्लीन-अप त्वचा प्रकारानुसार, स्वच्छ केलेल्या बेडवर केलं जातं.",
+      "A basic skin clean-up is a quick, refreshing treatment that deep cleanses the skin and removes dirt, excess oil and dead surface cells, leaving your face looking fresher. It is ideal as part of a regular skin-care routine or before a function. At Sandhyadeep Beauty Parlour, every clean-up is matched to your skin type and done on a freshly cleaned treatment bed. Walk in for a simple glow boost with professional care."
+     ]
+    },
+    {
+     "id": "acne-treatment",
+     "title": [
+      "पिंपल्स ट्रीटमेंट",
+      "Acne Treatment"
+     ],
+     "text": [
+      "पिंपल्सना अंदाज नव्हे, सौम्य आणि काळजीपूर्वक उपचार हवेत. ट्रीटमेंटमध्ये खोलवर क्लेन्झिंग, पोअर्सचा साठा कमी करणं आणि त्वचा शांत करणं, सोबत घरच्या काळजीचं मार्गदर्शन. त्वचा आणि तक्रार समजून उपचार ठरतात, साधनं आधी निर्जंतुक केली जातात. परिणाम व्यक्तीनुसार वेगळे; किती सेशन लागतील ते सांगू.",
+      "Acne and breakouts need careful, gentle care rather than guesswork. Our acne treatment focuses on deep cleansing, reducing congestion and calming the skin, along with guidance on home care to help prevent new breakouts. Each treatment is planned after understanding your skin type and concerns, and tools are sanitised before use to protect acne-prone skin. Results vary from person to person, and we will advise how many sessions your skin may need."
+     ]
+    },
+    {
+     "id": "face-d-tan",
+     "title": [
+      "फेस डी-टॅन",
+      "Face D-Tan"
+     ],
+     "text": [
+      "उन्हामुळे चेहरा निस्तेज आणि टॅन दिसतो. फेस डी-टॅनमध्ये क्लेन्झिंग, एक्सफोलिएशन आणि पोषणाने टॅन कमी होऊन रंग उजळ आणि एकसारखा दिसतो. बहुतेक त्वचांना चालतं; लग्न, कार्यक्रम आणि सुट्ट्यांआधी लोकप्रिय. प्रत्येक क्लायंटसाठी स्वच्छ ॲप्लिकेटर.",
+      "Sun exposure can leave the face looking dull and tanned. Our face D-tan treatment combines cleansing, exfoliation and nourishment to help remove tan, brighten the skin tone and restore a fresh, even look. It suits most skin types and is popular before weddings, functions and holidays. Products are chosen to suit your skin type, and clean applicators are used for every client."
+     ]
+    },
+    {
+     "id": "eyebrow-and-face-threading",
+     "title": [
+      "आयब्रो व फेस थ्रेडिंग",
+      "Eyebrow & Face Threading"
+     ],
+     "text": [
+      "थ्रेडिंगने भुवया, अपर लिप, लोअर लिप, हनुवटी आणि कपाळाला स्वच्छ, अचूक आकार मिळतो. रसायनविरहित, झटपट पद्धत, संवेदनशील त्वचेसह बहुतेकांना योग्य. चेहऱ्याला साजेसा आकार, प्रत्येक क्लायंटसाठी नवा धागा.",
+      "Threading gives clean, precisely shaped results for eyebrows, upper lip, lower lip, chin and forehead. It is a quick, chemical-free way of removing unwanted facial hair and is suitable for most skin types, including sensitive skin. Our trained beauticians shape the eyebrows to suit your face, using a fresh thread for every client. Drop in for neat, defined brows and a smooth face in just a few minutes."
+     ]
+    },
+    {
+     "id": "eyebrow-shaping-and-face-hair-removal",
+     "title": [
+      "आयब्रो शेपिंग व फेस हेअर रिमूव्हल",
+      "Eyebrow Shaping & Face Hair Removal"
+     ],
+     "text": [
+      "भुवया, अपर व लोअर लिप, नाक, हनुवटी, साईड लॉक्स आणि फुल फेस. चेहऱ्याला साजेसा भुवयांचा आकार, आरामदायी आणि स्वच्छ सेवा. नियमित ग्रूमिंग किंवा कार्यक्रमाआधी उत्तम; साधनं प्रत्येक वेळी निर्जंतुक.",
+      "Get perfectly shaped eyebrows and smooth, hair-free skin with our shaping and face hair removal services, covering eyebrows, upper and lower lip, nose, chin, side locks and full face. Our beauticians match the brow shape to your face and keep the skin comfortable and clean throughout. It is ideal for regular grooming or before an occasion, with quick service times and tools that are cleaned and sanitised between clients."
+     ]
+    },
+    {
+     "id": "skin-whitening-treatments",
+     "title": [
+      "स्किन व्हायटनिंग ट्रीटमेंट",
+      "Skin Whitening Treatments"
+     ],
+     "text": [
+      "चेहरा, हात, पाय, अंडरआर्म, डोळ्याखाली आणि फुल बॉडीचा रंग उजळ व एकसारखा दिसायला मदत. फेस, हँड, लेग, फुल बॉडी व्हायटनिंग आणि फूट ब्लीच; अंडरआर्म आणि डोळ्याखालचं व्हायटनिंग Chemical Peel-ने. त्वचा तपासून उपचार ठरतात; परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार. आधी त्वचेची संवेदनशीलता विचारतो.",
+      "Our skin whitening treatments help brighten and even out the look of the face, hands, legs, underarms, under-eyes and full body. We offer whitening for the face, hands, legs and full body, plus foot bleach, and underarm and under-eye whitening are done with a chemical peel, to address tan, dullness and darker patches. Each treatment is planned after checking your skin, and results vary with skin type and the number of sessions. We discuss your skin and any sensitivities first, so the right product is chosen for you."
+     ]
+    },
+    {
+     "id": "body-d-tan",
+     "title": [
+      "बॉडी डी-टॅन",
+      "Body D-Tan"
+     ],
+     "text": [
+      "ऊन आणि प्रवासामुळे शरीर टॅन आणि असमान दिसतं. बॉडी डी-टॅन टॅन कमी करून ताजं तेज परत आणते; लग्न, सण आणि सुट्ट्यांआधी लोकप्रिय. आधी त्वचा स्वच्छ करतो, उत्पादनं आरामानुसार. प्रत्येक क्लायंटसाठी स्वच्छ टॉवेल आणि बेड.",
+      "Sun exposure and outdoor travel can leave the body looking tanned and uneven. Our body D-tan treatment helps remove tan and restores a fresh, natural glow, and it is popular before weddings, festivals and holidays. The skin is cleansed and prepared first, and the products are chosen for your comfort. Fresh towels and a cleaned treatment bed are used for every client."
+     ]
+    },
+    {
+     "id": "body-bleach",
+     "title": [
+      "बॉडी ब्लीच",
+      "Body Bleach"
+     ],
+     "text": [
+      "बॉडी ब्लीच त्वचेचा रंग उजळ करून टॅन कमी करायला मदत करते. लग्न, कार्यक्रम आणि फोटोशूटआधी लोकप्रिय. सुरू करण्याआधी त्वचा तपासतो आणि संवेदनशीलता विचारतो. काही त्रास असल्यास आधी सांगा.",
+      "Body bleach lightens the skin tone and helps reduce tan, giving the skin a brighter and more even look. It is a popular choice before weddings, functions and photoshoots. We check your skin and ask about sensitivities before starting, and choose products to suit your comfort. Please tell us about any skin sensitivities beforehand."
+     ]
+    },
+    {
+     "id": "body-spa",
+     "title": [
+      "बॉडी स्पा",
+      "Body Spa"
+     ],
+     "text": [
+      "स्क्रब, मसाज, स्टीम आणि रॅपसह संपूर्ण रिलॅक्सिंग बॉडी स्पा. निस्तेज त्वचा एक्सफोलिएट होते, शरीर सैलावतं, त्वचा मऊ आणि ताजी होते. शांत वातावरण, प्रत्येक क्लायंटसाठी स्वच्छ लिनन आणि बेड.",
+      "Unwind with our body spa, a complete relaxing treatment that includes scrub, massage, steam and wrap. It exfoliates dull skin, relaxes the body and leaves the skin soft and refreshed. It is a perfect treat before an occasion or simply a way to relax. It is delivered in a calm setting with fresh linen and a cleaned treatment bed for every client."
+     ]
+    },
+    {
+     "id": "body-polishing",
+     "title": [
+      "बॉडी पॉलिशिंग",
+      "Body Polishing"
+     ],
+     "text": [
+      "बॉडी पॉलिशिंग मृत पेशी काढून त्वचा गुळगुळीत, मऊ आणि तजेलदार करते. लग्न, सण किंवा कार्यक्रमाआधी किंवा नियमित काळजीसाठी उत्तम. आधी त्वचा स्वच्छ करून प्रशिक्षित व्यावसायिक ट्रीटमेंट करतात.",
+      "Body polishing exfoliates the skin to remove dead cells and leaves it smooth, soft and radiant. It is ideal before weddings, festivals or events, or as a regular body-care treatment. The skin is cleansed and prepared first, and the treatment is carried out by trained professionals."
+     ]
+    },
+    {
+     "id": "hand-polishing",
+     "title": [
+      "हँड पॉलिशिंग",
+      "Hand Polishing"
+     ],
+     "text": ""
+    },
+    {
+     "id": "back-polishing",
+     "title": [
+      "बॅक पॉलिशिंग",
+      "Back Polishing"
+     ],
+     "text": ""
+    }
+   ],
+   "faqs": [
+    [
+     [
+      "तुम्ही स्किन तपासणी करता का?",
+      "Do you offer a skin analysis?"
+     ],
+     [
+      "हो, त्वचा, केस आणि स्काल्पची तपासणी मोफत* आहे.",
+      "Yes, a skin, hair and scalp check-up is free*."
+     ]
+    ],
+    [
+     [
+      "फेशियलला किती वेळ लागतो?",
+      "How long does a facial take?"
+     ],
+     [
+      "सुमारे १ तास ३० मिनिटे. किंमत ₹1,500.",
+      "About 1 hour 30 minutes. The price is ₹1,500."
+     ]
+    ],
+    [
+     [
+      "क्लीन-अप आणि फेशियलमध्ये काय फरक आहे?",
+      "What is the difference between a clean-up and a facial?"
+     ],
+     [
+      "बेसिक क्लीन-अप कमी वेळाचं, सुमारे ४५ मिनिटांचं आहे आणि किंमत ₹1,000.",
+      "A basic clean-up is shorter, about 45 minutes, and costs ₹1,000."
+     ]
+    ],
+    [
+     [
+      "पिंपल्ससाठी ट्रीटमेंट आहे का?",
+      "Do you have a treatment for acne?"
+     ],
+     [
+      "हो. एक सेशन सुमारे १ तासाचं आणि किंमत ₹1,500.",
+      "Yes. A session takes about 1 hour and costs ₹1,500."
+     ]
+    ],
+    [
+     [
+      "आयब्रो थ्रेडिंगला किती वेळ लागतो?",
+      "How long does eyebrow threading take?"
+     ],
+     [
+      "सुमारे १० ते १५ मिनिटे. किंमत ₹60.",
+      "About 10 to 15 minutes. It costs ₹60."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "waxing",
+   "title": [
+    "वॅक्सिंग",
+    "Waxing"
+   ],
+   "intro": [
+    "इथे शुगर, डी-टॅन, रिका आणि कोरियन वॅक्सच्या पर्यायांसह फेस आणि बॉडी वॅक्सिंग मिळतं. वॅक्सिंग केस मुळापासून काढतं, त्यामुळे शेव्हिंगपेक्षा त्वचा जास्त दिवस गुळगुळीत राहते. काही त्वचा संवेदनशील असते, काही पटकन टॅन होते, म्हणून एकच वॅक्स सगळ्यांना चालत नाही. तुमची त्वचा आणि पूर्वी आलेला लालसरपणा किंवा रॅश याबद्दल सांगा, आम्ही योग्य वॅक्स निवडायला मदत करू. १९९३ पासूनच्या अनुभवासह आरामदायी, काळजीपूर्वक सेवेसाठी अहमदनगरमधील आमच्या लेडीज सलूनला भेट द्या.",
+    "Here you will find face and body waxing, with sugar, D-Tan, Rica and Korean wax to choose from. Waxing removes hair from the root, so your skin stays smooth for longer than with shaving. Some skin is sensitive and some gets tanned easily, so one wax does not suit everyone. Tell us about your skin and any past redness or rash, and we will help you pick the right one. Visit our ladies’ salon in Ahmednagar for comfortable, careful service backed by experience since 1993."
+   ],
+   "groups": [
+    {
+     "title": [
+      "गुळगुळीत आणि निर्दोष",
+      "Smooth & Flawless"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "आयब्रो शेपिंग (वॅक्सने)",
+        "Eyebrow Shaping (with wax)"
+       ],
+       "price": [
+        "₹150",
+        "₹150"
+       ],
+       "note": [
+        "वेळ: 15 मिनिटे",
+        "Service length 15 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "अपर व लोअर लिप",
+        "Upper & Lower Lip"
+       ],
+       "price": [
+        "₹100",
+        "₹100"
+       ],
+       "note": [
+        "वेळ: 10 मिनिटे",
+        "Service length 10 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "नाक / हनुवटी",
+        "Nose/Chin"
+       ],
+       "price": [
+        "₹100",
+        "₹100"
+       ],
+       "note": [
+        "वेळ: 10 मिनिटे",
+        "Service length 10 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "साईड लॉक्स",
+        "Side Locks"
+       ],
+       "price": [
+        "₹300",
+        "₹300"
+       ],
+       "note": [
+        "वेळ: 20 मिनिटे",
+        "Service length 20 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "फुल फेस",
+        "Full Face"
+       ],
+       "price": [
+        "₹750",
+        "₹750"
+       ],
+       "note": [
+        "वेळ: 30 मिनिटे",
+        "Service length 30 Minutes"
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "शुगर वॅक्स",
+      "Sugar & Smooth"
+     ],
+     "intro": [
+      "रोजच्या गुळगुळीतपणासाठी सौम्य शुगर वॅक्स.",
+      "Gentle sugar wax for everyday smoothness."
+     ],
+     "items": [
+      {
+       "name": [
+        "फुल हँड",
+        "Full Hand"
+       ],
+       "price": [
+        "₹300",
+        "₹300"
+       ],
+       "note": [
+        "वेळ: 20 मिनिटे",
+        "Service length 20 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "अंडर आर्म",
+        "Under Arm"
+       ],
+       "price": [
+        "₹100",
+        "₹100"
+       ],
+       "note": [
+        "वेळ: 15-20 मिनिटे",
+        "Service length 15-20 minutes"
+       ]
+      },
+      {
+       "name": [
+        "हाफ लेग",
+        "Half Leg"
+       ],
+       "price": [
+        "₹300",
+        "₹300"
+       ],
+       "note": [
+        "वेळ: 20 मिनिटे",
+        "Service length 20 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "फुल लेग",
+        "Full Leg"
+       ],
+       "price": [
+        "₹650",
+        "₹650"
+       ],
+       "note": [
+        "वेळ: 30 मिनिटे",
+        "Service length 30 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "हाफ बॅक/फ्रंट",
+        "Half Back/Front"
+       ],
+       "price": [
+        "₹250",
+        "₹250"
+       ],
+       "note": [
+        "वेळ: 20 मिनिटे",
+        "Service length 20 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "फुल बॅक/फ्रंट",
+        "Full Back/Front"
+       ],
+       "price": [
+        "₹500",
+        "₹500"
+       ],
+       "note": [
+        "वेळ: 20 मिनिटे",
+        "Service length 20 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "फुल बॉडी",
+        "Full Body"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": [
+        "वेळ: 40-50 मिनिटे",
+        "Service length 40-50 Minutes"
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "डी-टॅन वॅक्स",
+      "D-Tan Delight"
+     ],
+     "intro": [
+      "केस काढतं आणि टॅन कमी करून त्वचा उजळ दिसायला मदत करतं.",
+      "Removes hair and helps reduce tan for a brighter look."
+     ],
+     "items": [
+      {
+       "name": [
+        "फुल हँड",
+        "Full Hand"
+       ],
+       "price": [
+        "₹400",
+        "₹400"
+       ],
+       "note": [
+        "वेळ: 20 मिनिटे",
+        "Service length 20 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "हाफ लेग",
+        "Half Leg"
+       ],
+       "price": [
+        "₹400",
+        "₹400"
+       ],
+       "note": [
+        "वेळ: 20 मिनिटे",
+        "Service length 20 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "फुल लेग",
+        "Full Leg"
+       ],
+       "price": [
+        "₹900",
+        "₹900"
+       ],
+       "note": [
+        "वेळ: 30 मिनिटे",
+        "Service length 30 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "हाफ बॅक/फ्रंट",
+        "Half Back/Front"
+       ],
+       "price": [
+        "₹350",
+        "₹350"
+       ],
+       "note": [
+        "वेळ: 20 मिनिटे",
+        "Service length 20 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "फुल बॅक/फ्रंट",
+        "Full Back/Front"
+       ],
+       "price": [
+        "₹700",
+        "₹700"
+       ],
+       "note": [
+        "वेळ: 20 मिनिटे",
+        "Service length 20 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "फुल बॉडी",
+        "Full Body"
+       ],
+       "price": [
+        "₹2,500",
+        "₹2,500"
+       ],
+       "note": [
+        "वेळ: 40-50 मिनिटे",
+        "Service length 40-50 Minutes"
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "लक्स रिका आणि कोरियन",
+      "Luxe Rica & Korean"
+     ],
+     "intro": [
+      "सौम्य वॅक्स, संवेदनशील त्वचेलाही आरामदायी.",
+      "A gentler wax, comfortable even for sensitive skin."
+     ],
+     "items": [
+      {
+       "name": [
+        "फुल हँड",
+        "Full Hand"
+       ],
+       "price": [
+        "₹550",
+        "₹550"
+       ],
+       "note": [
+        "वेळ: 20 मिनिटे",
+        "Service length 20 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "अंडर आर्म",
+        "Under Arm"
+       ],
+       "price": [
+        "₹200",
+        "₹200"
+       ],
+       "note": [
+        "वेळ: 15-20 मिनिटे",
+        "Service length 15-20 minutes"
+       ]
+      },
+      {
+       "name": [
+        "हाफ लेग",
+        "Half Leg"
+       ],
+       "price": [
+        "₹600",
+        "₹600"
+       ],
+       "note": [
+        "वेळ: 20 मिनिटे",
+        "Service length 20 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "फुल लेग",
+        "Full Leg"
+       ],
+       "price": [
+        "₹1,400",
+        "₹1,400"
+       ],
+       "note": [
+        "वेळ: 30 मिनिटे",
+        "Service length 30 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "हाफ बॅक/फ्रंट",
+        "Half Back/Front"
+       ],
+       "price": [
+        "₹500",
+        "₹500"
+       ],
+       "note": [
+        "वेळ: 20 मिनिटे",
+        "Service length 20 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "फुल बॅक/फ्रंट",
+        "Full Back/Front"
+       ],
+       "price": [
+        "₹750",
+        "₹750"
+       ],
+       "note": [
+        "वेळ: 20 मिनिटे",
+        "Service length 20 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "बिकिनी",
+        "Bikini"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": [
+        "बिकिनीसाठी ब्राझिलियन वॅक्स वापरतो. वेळ ३० मिनिटे",
+        "We use Brazilian wax for bikini. Service length 30 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "फुल बॉडी",
+        "Full Body"
+       ],
+       "price": [
+        "₹3,000",
+        "₹3,000"
+       ],
+       "note": [
+        "वेळ: 40-50 मिनिटे",
+        "Service length 40-50 Minutes"
+       ]
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "/img/img-5174-be02.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/sugar-wax-arm-72d0.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/dtan-wax-body-3456.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/bodywax-0fb4.webp",
+     "alt": "pricing-image"
+    }
+   ],
+   "details": [
+    {
+     "id": "professional-waxing",
+     "title": [
+      "प्रोफेशनल वॅक्सिंग",
+      "Professional Waxing"
+     ],
+     "text": [
+      "शुगर, डी-टॅन, रिका, कोरियन जेल, क्रिस्टल, ब्राझिलियन स्ट्रिपलेस आणि सॉफ्ट पील-ऑफ अशा वॅक्समधून निवडा: हात, पाय, अंडरआर्म, पाठ, बिकिनी आणि फुल बॉडी. त्वचेनुसार वॅक्स सुचवतो. प्रत्येक क्लायंटसाठी नवे सिंगल-यूज स्पॅच्युला, वॅक्समध्ये पुन्हा बुडवत नाही, जागा प्रत्येक वेळी स्वच्छ.",
+      "Choose from a range of professional waxes, including Sugar, D-Tan, Rica, Korean Gel, Crystal, Brazilian Stripless and Soft Peel-off, for smooth skin from hands and legs to underarms, back, bikini area and full body. The right wax is suggested according to your skin type and comfort, and the skin is prepared and cleaned before every session. Fresh, single-use spatulas are used for every client, wax is never double-dipped, and the treatment area is cleaned between clients. Visit Sandhyadeep for gentle, professional waxing."
+     ]
+    },
+    {
+     "id": "d-tan-waxing",
+     "title": [
+      "डी-टॅन वॅक्सिंग",
+      "D-Tan Waxing"
+     ],
+     "text": [
+      "डी-टॅन वॅक्स केस काढतं आणि टॅन कमी करायलाही मदत करतं. हात, पाय किंवा पाठ उन्हाने टॅन होत असेल तर चांगला पर्याय. फुल हँड, हाफ व फुल लेग, बॅक, फ्रंट आणि फुल बॉडीसाठी. परिणाम त्वचेनुसार वेगळे; जास्त टॅनसाठी एकापेक्षा जास्त वेळा लागू शकतं.",
+      "D-Tan wax removes unwanted hair and also helps reduce tan, so the skin looks brighter. It is a good choice if your hands, legs or back get tanned from the sun. It is available for full hands, half and full legs, back, front and full body. Results differ from skin to skin, and strong tan may need more than one sitting."
+     ]
+    },
+    {
+     "id": "rica-and-korean-waxing",
+     "title": [
+      "रिका आणि कोरियन वॅक्सिंग",
+      "Rica and Korean Waxing"
+     ],
+     "text": [
+      "रिका आणि कोरियन वॅक्स सौम्य पर्याय, संवेदनशील त्वचेलाही आरामदायी. हात, अंडरआर्म, पाय, पाठ, फ्रंट, बिकिनी आणि फुल बॉडीसाठी. बिकिनीसाठी ब्राझिलियन वॅक्स. पूर्वी वॅक्सिंगनंतर लालसरपणा किंवा रॅश आला असेल तर सांगा.",
+      "Rica and Korean wax is a gentler option, comfortable even for sensitive skin. It can be used on hands, underarms, legs, back, front, bikini area and full body. For the bikini area we use Brazilian wax. If you have had redness or a rash after waxing before, do tell us, so we can choose with care."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     [
+      "कोणत्या प्रकारचे वॅक्स आहेत?",
+      "Which types of wax are available?"
+     ],
+     [
+      "शुगर, डी-टॅन, रिका, कोरियन जेल, क्रिस्टल, ब्राझिलियन स्ट्रिपलेस आणि सॉफ्ट पील-ऑफ.",
+      "Sugar, D-Tan, Rica, Korean Gel, Crystal, Brazilian Stripless and Soft Peel-off."
+     ]
+    ],
+    [
+     [
+      "फुल लेग वॅक्सिंगला किती वेळ लागतो?",
+      "How long does full leg waxing take?"
+     ],
+     [
+      "सुमारे ३० मिनिटे. शुगर वॅक्स ₹650, डी-टॅन वॅक्स ₹900 आणि रिका किंवा कोरियन वॅक्स ₹1,400.",
+      "About 30 minutes. It costs ₹650 with sugar wax, ₹900 with D-Tan wax and ₹1,400 with Rica or Korean wax."
+     ]
+    ],
+    [
+     [
+      "फुल बॉडी वॅक्सिंगची किंमत किती?",
+      "What is the price of full body waxing?"
+     ],
+     [
+      "फुल बॉडी: शुगर वॅक्स ₹1,500, डी-टॅन वॅक्स ₹2,500 आणि रिका किंवा कोरियन वॅक्स ₹3,000. सुमारे ४० ते ५० मिनिटे लागतात.",
+      "Full body costs ₹1,500 with sugar wax, ₹2,500 with D-Tan wax and ₹3,000 with Rica or Korean wax. It takes about 40 to 50 minutes."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "aesthetics",
+   "title": [
+    "ॲस्थेटिक्स",
+    "Aesthetics"
+   ],
+   "intro": [
+    "इथे निस्तेजपणा, पिंपल्स, टॅन, काळे डाग आणि बारीक रेषा यांसाठी फेशियल, ॲडव्हान्स स्किन ट्रीटमेंट आणि स्किन पील मिळतात. प्रत्येक त्वचा वेगळी वागते, म्हणून मैत्रिणीला जे चाललं ते तुम्हाला चालेलच असं नाही. काहीही सुचवण्याआधी आम्ही तुमचा त्वचा प्रकार, तक्रार आणि दिनक्रम पाहतो. कार्यक्रमाआधी ताजं तेज हवं असो वा काही महिन्यांची नियमित काळजी, अहमदनगरमधील आमच्या लेडीज सलूनमध्ये साधा आणि प्रामाणिक सल्ला मिळेल. अनुभव १९९३ पासून.",
+    "Here you will find facials, advanced skin treatments and skin peels for concerns such as dullness, pimples, tan, dark spots and fine lines. Every skin behaves differently, so what works for a friend may not be the right choice for you. We look at your skin type, your concern and your daily routine before suggesting anything. Whether you want a fresh glow before a function or regular care over a few months, you get simple advice and honest guidance at our ladies’ salon in Ahmednagar, with experience since 1993."
+   ],
+   "groups": [
+    {
+     "title": [
+      "स्किन सायन्स स्टुडिओ",
+      "Skin Science Studio"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "Dermaplaning",
+        "Dermaplaning"
+       ],
+       "price": [
+        "₹1,000",
+        "₹1,000"
+       ],
+       "note": [
+        "सौम्य एक्सफोलिएशन आणि चेहऱ्यावरील बारीक लव काढणे",
+        "Gentle Exfoliation & Peach Fuzz Removal"
+       ]
+      },
+      {
+       "name": [
+        "Hydra Facial",
+        "Hydra-Facial"
+       ],
+       "price": [
+        "₹2,500",
+        "₹2,500"
+       ],
+       "note": [
+        "खोलवर हायड्रेशन आणि अँटीऑक्सिडंट संरक्षण.",
+        "Provides deep hydration and antioxidant protection."
+       ]
+      },
+      {
+       "name": [
+        "Collagen फेशियल",
+        "Collagen Facial"
+       ],
+       "price": [
+        "₹3,000",
+        "₹3,000"
+       ],
+       "note": [
+        "बारीक रेषा कमी करते",
+        "Reduces fine lines"
+       ]
+      },
+      {
+       "name": [
+        "Meso फेशियल",
+        "Meso Facial"
+       ],
+       "price": [
+        "₹3,000",
+        "₹3,000"
+       ],
+       "note": [
+        "त्वचेचा पृष्ठभाग आणि पोत सुधारतो.",
+        "Resurfaces the skin and improves its texture."
+       ]
+      },
+      {
+       "name": [
+        "Carbon Peel फेशियल (Black Doll / Hollywood Facial)",
+        "Carbon Peel Facial (Black Doll / Hollywood Facial)"
+       ],
+       "price": [
+        "₹3,000",
+        "₹3,000"
+       ],
+       "note": [
+        "निस्तेज त्वचा, बारीक रेषा आणि मोठ्या पोअर्ससाठी उत्तम.",
+        "Ideal for dull skin, fine lines, and enlarged pores."
+       ]
+      },
+      {
+       "name": [
+        "BB Glow फेशियल",
+        "BB Glow Facial"
+       ],
+       "price": [
+        "₹3,000",
+        "₹3,000"
+       ],
+       "note": [
+        "गुळगुळीत, निर्दोष त्वचेसाठी सेमी-परमनंट ग्लो ट्रीटमेंट.",
+        "A semi-permanent glow treatment for smooth, flawless skin."
+       ]
+      },
+      {
+       "name": [
+        "4 Layer फेशियल",
+        "4 Layer Facial"
+       ],
+       "price": [
+        "₹3,000",
+        "₹3,000"
+       ],
+       "note": [
+        "टिकणाऱ्या तेजासाठी चार थरांची काळजी.",
+        "Four layers of care for a lasting glow."
+       ]
+      },
+      {
+       "name": [
+        "Korean Glass फेशियल",
+        "Korean Glass Facial"
+       ],
+       "price": [
+        "₹3,000",
+        "₹3,000"
+       ],
+       "note": [
+        "काचेसारख्या स्वच्छ चमकीसाठी.",
+        "For a clear, glass-like shine."
+       ]
+      },
+      {
+       "name": [
+        "Rice Water फेशियल",
+        "Rice Water Facial"
+       ],
+       "price": [
+        "₹3,000",
+        "₹3,000"
+       ],
+       "note": [
+        "तांदळाच्या पाण्याने त्वचा उजळ आणि मऊ.",
+        "Brightens and softens with rice water goodness."
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "फ्युचर फेशियल्स",
+      "Facial Future Formula"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "सर्जिकल फेस क्लीन-अप",
+        "Surgical Face Clean-up"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": [
+        "खास तंत्राने पिंपल्सची खोलवर साफसफाई",
+        "Deeper cleaning of acne with special techniques"
+       ]
+      },
+      {
+       "name": [
+        "Diamond Derma Abrasion",
+        "Diamond Derma Abrasion"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": [
+        "ॲडव्हान्स डर्मल एक्सफोलिएशन.",
+        "Advanced dermal exfoliation."
+       ]
+      },
+      {
+       "name": [
+        "Micro Derma Abrasion",
+        "Micro Derma Abrasion"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": [
+        "शस्त्रक्रियेविना मृत त्वचा काढणे",
+        "Non-invasive dead skin removal"
+       ]
+      },
+      {
+       "name": [
+        "Fibro-Blast ट्रीटमेंट",
+        "Fibro-Blast Treatment"
+       ],
+       "price": [
+        "₹1,500 पासून",
+        "From ₹1,500"
+       ],
+       "note": [
+        "सुरकुत्या आणि स्ट्रेच मार्क्स कमी करते",
+        "Reduces wrinkles and stretch marks"
+       ]
+      },
+      {
+       "name": [
+        "Silk-Collagen Thread / Patch",
+        "Silk-Collagen Thread / Patch"
+       ],
+       "price": [
+        "₹2,500",
+        "₹2,500"
+       ],
+       "note": [
+        "त्वचा लिफ्ट आणि घट्ट करते",
+        "Lifts & tighten the skin"
+       ]
+      },
+      {
+       "name": [
+        "Micro-needling",
+        "Micro-needling"
+       ],
+       "price": [
+        "₹2,500",
+        "₹2,500"
+       ],
+       "note": [
+        "कोलेजनला चालना देऊन त्वचा गुळगुळीत",
+        "Smoother skin through collagen stimulation"
+       ]
+      },
+      {
+       "name": [
+        "RF Skin Tightening",
+        "RF Skin Tightening"
+       ],
+       "price": [
+        "₹2,500",
+        "₹2,500"
+       ],
+       "note": [
+        "स्नायू घट्ट करणारी ट्रीटमेंट",
+        "Muscle Firming Treatment"
+       ]
+      },
+      {
+       "name": [
+        "Hydra Clean-up",
+        "Hydra Clean-up"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": [
+        "हायड्रेशनसह खोलवर क्लेन्झिंग.",
+        "Deep cleansing with a boost of hydration."
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "ग्लो आणि ॲक्ने पील",
+      "Glow & Acne Peels"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "Acne Clear",
+        "Acne Clear"
+       ],
+       "price": [
+        "₹1,800",
+        "₹1,800"
+       ],
+       "note": [
+        "पिंपल्स आणि ॲक्ने होणाऱ्या त्वचेसाठी",
+        "For pimples and acne-prone skin"
+       ]
+      },
+      {
+       "name": [
+        "तेलकट त्वचा आणि पिंपल्स",
+        "Oily Skin & Pimple"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": [
+        "तेल नियंत्रित करते आणि बंद पोअर्स मोकळे करते",
+        "Controls oil and clears blocked pores"
+       ]
+      },
+      {
+       "name": [
+        "Party Glow",
+        "Party Glow"
+       ],
+       "price": [
+        "₹1,800",
+        "₹1,800"
+       ],
+       "note": [
+        "कार्यक्रमाआधी झटपट तेज",
+        "Instant glow before events"
+       ]
+      },
+      {
+       "name": [
+        "Fresh Glow",
+        "Fresh Glow"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": [
+        "मऊ, ताजी आणि तजेलदार त्वचा",
+        "Soft, fresh and glowing skin"
+       ]
+      },
+      {
+       "name": [
+        "कोरडी व निस्तेज त्वचा ब्राइटनिंग",
+        "Dry & Dull Skin Brightening"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": [
+        "कोरडी, निस्तेज त्वचा आणि हलक्या डागांसाठी",
+        "For dry, dull skin and light spots"
+       ]
+      },
+      {
+       "name": [
+        "स्किन ब्राइटनिंग",
+        "Skin Brightening"
+       ],
+       "price": [
+        "₹2,000",
+        "₹2,000"
+       ],
+       "note": [
+        "उजळ, एकसारखी दिसणारी त्वचा",
+        "Brighter, even-looking skin"
+       ]
+      },
+      {
+       "name": [
+        "Seanergy Peel",
+        "Seanergy Peel"
+       ],
+       "price": [
+        "₹3,000",
+        "₹3,000"
+       ],
+       "note": ""
+      },
+      {
+       "name": [
+        "AHA Peel",
+        "AHA Peel"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": ""
+      },
+      {
+       "name": [
+        "BHA Peel",
+        "BHA Peel"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": ""
+      },
+      {
+       "name": [
+        "Glycolic Acid Peel",
+        "Glycolic Acid Peel"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": ""
+      }
+     ]
+    },
+    {
+     "title": [
+      "पिगमेंटेशन आणि काळ्या भागांचे पील",
+      "Pigmentation & Dark Area Peels"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "टॅन आणि पिगमेंटेशन",
+        "Tan & Pigmentation"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": [
+        "उन्हाचा टॅन, असमान रंग आणि काळ्या डागांसाठी",
+        "For sun tan, uneven tone and dark spots"
+       ]
+      },
+      {
+       "name": [
+        "काळे डाग कमी करणे",
+        "Dark Spot Lightening"
+       ],
+       "price": [
+        "₹1,800",
+        "₹1,800"
+       ],
+       "note": [
+        "हट्टी काळे डाग फिकट करायला मदत",
+        "Helps fade stubborn dark spots"
+       ]
+      },
+      {
+       "name": [
+        "पिगमेंटेशन करेक्शन",
+        "Pigmentation Correction"
+       ],
+       "price": [
+        "₹1,800",
+        "₹1,800"
+       ],
+       "note": [
+        "चट्टेदार रंग एकसारखा करते",
+        "Evens out patchy skin tone"
+       ]
+      },
+      {
+       "name": [
+        "Melasma ट्रीटमेंट",
+        "Melasma Treatment"
+       ],
+       "price": [
+        "₹2,000",
+        "₹2,000"
+       ],
+       "note": [
+        "Melasma-चे चट्टे फिकट करायला मदत",
+        "Helps lighten melasma patches"
+       ]
+      },
+      {
+       "name": [
+        "डोळ्याखालील काळी वर्तुळं",
+        "Dark Eye Circles"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": [
+        "डोळ्याखालची काळी त्वचा उजळ करते",
+        "Lightens dark skin under the eyes"
+       ]
+      },
+      {
+       "name": [
+        "काळ्या ओठांची ट्रीटमेंट",
+        "Dark Lips Treatment"
+       ],
+       "price": [
+        "₹1,800",
+        "₹1,800"
+       ],
+       "note": [
+        "काळे, निस्तेज ओठ उजळ करते",
+        "Lightens dark, dull lips"
+       ]
+      },
+      {
+       "name": [
+        "अंडरआर्म लाइटनिंग",
+        "Underarm Lightening"
+       ],
+       "price": [
+        "₹2,200",
+        "₹2,200"
+       ],
+       "note": [
+        "काळे अंडरआर्म उजळ करते",
+        "Lightens dark underarms"
+       ]
+      },
+      {
+       "name": [
+        "काळे कोपर/गुडघे/घोटे",
+        "Dark Elbows/Knees/Ankles"
+       ],
+       "price": [
+        "₹1,000",
+        "₹1,000"
+       ],
+       "note": [
+        "काळे, खरखरीत डाग उजळ करते.",
+        "Lightens dark, rough patches."
+       ]
+      },
+      {
+       "name": [
+        "इंटिमेट एरिया लाइटनिंग",
+        "Intimate Area Lightening"
+       ],
+       "price": [
+        "₹2,500",
+        "₹2,500"
+       ],
+       "note": [
+        "इंटिमेट भागातील काळी त्वचा सौम्यपणे उजळ करते",
+        "Gently lightens dark skin in the intimate area"
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "तीळ काढणे आणि टोचणे",
+      "Mole Removal & Piercing"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "तीळ काढणे",
+        "Mole Removal"
+       ],
+       "price": [
+        "₹500 – ₹2,500",
+        "₹500 – ₹2,500"
+       ],
+       "note": ""
+      },
+      {
+       "name": [
+        "चामखीळ आणि स्किन टॅग काढणे",
+        "Wart & Skin Tag Removal"
+       ],
+       "price": [
+        "₹500 पासून",
+        "From ₹500"
+       ],
+       "note": ""
+      },
+      {
+       "name": [
+        "नाक टोचणे",
+        "Nose Piercing"
+       ],
+       "price": [
+        "₹500",
+        "₹500"
+       ],
+       "note": ""
+      },
+      {
+       "name": [
+        "कान टोचणे",
+        "Ear Piercing"
+       ],
+       "price": [
+        "₹1,000",
+        "₹1,000"
+       ],
+       "note": ""
+      },
+      {
+       "name": [
+        "टॅटू काढणे",
+        "Tattoo removal"
+       ],
+       "price": [
+        "₹500",
+        "₹500"
+       ],
+       "note": [
+        "प्रति चौरस इंच, प्रति सिटिंग",
+        "Per square inch, per sitting"
+       ]
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "/img/facial-2-8295.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/facial-3-da6d.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/glow-acne-peel-face-69d3.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/chemical-peel-cropped-dad6.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/skintag-mole-removing-c300.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/ear-piercing-sandhyadeep-5be3.webp",
+     "alt": "Ear piercing with a piercing gun at a beauty parlour"
+    }
+   ],
+   "details": [
+    {
+     "id": "dermaplaning",
+     "title": [
+      "Dermaplaning",
+      "Dermaplaning"
+     ],
+     "text": [
+      "Dermaplaning मृत त्वचेचा वरचा थर आणि बारीक लव सौम्यपणे काढतं, त्वचा गुळगुळीत आणि उजळ होते. झटपट, शस्त्रक्रियेविना. प्रत्येक क्लायंटसाठी नवं सिंगल-यूज ब्लेड आणि आफ्टरकेअर सल्ला. सगळ्यांना योग्य नसतं, म्हणून आधी त्वचा तपासतो.",
+      "Dermaplaning gently exfoliates the top layer of dead skin and removes fine peach fuzz, leaving the skin smooth, bright and ready for makeup or skincare. It is a quick, non-invasive treatment, popular before events and as a glow-boosting add-on to facials. A fresh, single-use blade is used for every client, and we advise suitable aftercare. It is not suitable for everyone, so we assess your skin first."
+     ]
+    },
+    {
+     "id": "hydrafacial",
+     "title": [
+      "Hydra Facial",
+      "HydraFacial"
+     ],
+     "text": [
+      "Hydra Facial खास उपकरणाने त्वचा क्लेन्झ, एक्सफोलिएट आणि हायड्रेट करणारं मल्टी-स्टेप फेशियल आहे. त्वचा ताजी आणि तजेलदार होते, सहसा डाउनटाइम नाही. निस्तेजपणा, कोरडेपणा आणि बंद पोअर्ससाठी उपयोगी. आधी त्वचा तपासतो.",
+      "HydraFacial is a multi-step facial that cleanses, exfoliates and hydrates the skin using a specialised device, leaving it fresh, hydrated and glowing, usually with little to no downtime. It suits most skin types and helps with dullness, dryness and congested pores. At Sandhyadeep, your skin is assessed first and the treatment is planned for your skin type."
+     ]
+    },
+    {
+     "id": "collagen-facial",
+     "title": [
+      "Collagen फेशियल",
+      "Collagen Facial"
+     ],
+     "text": [
+      "Collagen फेशियल बारीक रेषा कमी दिसायला, ओलावा वाढवायला आणि त्वचा घट्ट, भरदार आणि तरुण दिसायला मदत करतं. प्रौढ किंवा निस्तेज त्वचेसाठी रिलॅक्सिंग, पोषक ट्रीटमेंट. काय अपेक्षा ठेवावी ते आधी सांगतो.",
+      "A collagen facial helps reduce the look of fine lines, improve hydration and give the skin a firmer, plumper and more youthful appearance. It is a relaxing, nourishing treatment that suits mature or dull-looking skin. We choose products and techniques to suit your skin type and explain what to expect before we begin."
+     ]
+    },
+    {
+     "id": "meso-facial",
+     "title": [
+      "Meso फेशियल",
+      "Meso Facial"
+     ],
+     "text": [
+      "Meso फेशियल त्वचेच्या पृष्ठभागावर पोषक घटक देऊन पोत सुधारतं. निस्तेज, असमान किंवा खरखरीत त्वचेसाठी उपयोगी. आधी त्वचा तपासून पद्धत ठरवतो. परिणाम त्वचा प्रकार आणि सेशननुसार.",
+      "A meso facial is designed to improve skin texture and help resurface the skin by delivering nourishing ingredients to the skin’s surface. It can help with dull, uneven or rough-looking skin. We assess your skin first, plan the right approach and explain the steps before we begin. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "carbon-peel-facial",
+     "title": [
+      "Carbon Peel फेशियल",
+      "Carbon Peel Facial"
+     ],
+     "text": [
+      "Carbon Peel फेशियल निस्तेज त्वचा, बारीक रेषा आणि मोठ्या पोअर्ससाठी उत्तम. त्वचा ताजी, गुळगुळीत आणि उजळ दिसते. आधी त्वचा तपासतो आणि नंतरच्या काळजीचं मार्गदर्शन देतो. परिणाम त्वचा प्रकार आणि सेशननुसार.",
+      "The carbon peel facial is best suited to dull skin, fine lines and enlarged pores. It helps refresh the surface of the skin and gives a smoother, brighter look. Our trained professionals check your skin first and give guidance on caring for your skin afterwards. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "bb-glow-facial",
+     "title": [
+      "BB Glow फेशियल",
+      "BB Glow Facial"
+     ],
+     "text": [
+      "BB Glow ही सेमी-परमनंट ग्लो ट्रीटमेंट रंग एकसारखा करून निस्तेजपणा कमी करते आणि मेकअपसारखी तेजस्वी छटा देते. आधी कन्सल्टेशन, प्रत्येक क्लायंटसाठी नवं सिंगल-यूज नीडल कार्ट्रिज. परिणाम वेगवेगळे आणि हळूहळू कमी होतो.",
+      "BB Glow is a semi-permanent glow treatment that helps even out skin tone, improve the look of dullness and give a smooth, radiant, makeup-like finish. It is popular before weddings and special occasions. A consultation helps us check whether it suits your skin, and a fresh, single-use needle cartridge is used for every client. Results vary and fade gradually over time."
+     ]
+    },
+    {
+     "id": "surgical-face-clean-up",
+     "title": [
+      "सर्जिकल फेस क्लीन-अप",
+      "Surgical Face Clean-up"
+     ],
+     "text": [
+      "सर्जिकल फेस क्लीन-अप हट्टी ब्लॅकहेड्स, व्हाईटहेड्स आणि बंद पोअर्ससाठी खोलवर साफसफाई आहे. नाव असं असलं तरी ही शस्त्रक्रिया नाही. साधनं आधी निर्जंतुक करतो आणि नंतर त्वचा शांत करतो.",
+      "A surgical face clean-up is a deeper cleansing treatment designed for stubborn blackheads, whiteheads and congested pores. Despite its name, it is a non-surgical beauty treatment. Using special techniques, it clears pores more thoroughly than a regular clean-up and helps acne-prone skin look clearer. Because it involves extraction, tools are sanitised before use and the skin is soothed afterwards."
+     ]
+    },
+    {
+     "id": "diamond-derma-abrasion",
+     "title": [
+      "Diamond Derma Abrasion",
+      "Diamond Derma Abrasion"
+     ],
+     "text": [
+      "Diamond Derma Abrasion शस्त्रक्रियेविना मृत पेशी काढून खरखरीतपणा कमी करतं आणि निस्तेज त्वचा उजळ करतं. टॅन, असमान पोत आणि बंद पोअर्ससाठी उपयोगी. आधी त्वचा तपासतो; प्रत्येक त्वचा स्थितीसाठी योग्य नाही.",
+      "Diamond derma abrasion is an advanced, non-invasive exfoliation treatment that gently removes dead skin cells to smooth rough texture and brighten dull skin. It can help improve the look of tan, uneven texture and clogged pores. We assess your skin first, clean the area before and after, and guide you on aftercare. It is not suitable for every skin condition."
+     ]
+    },
+    {
+     "id": "micro-derma-abrasion",
+     "title": [
+      "Micro Derma Abrasion",
+      "Micro Derma Abrasion"
+     ],
+     "text": [
+      "Micro Derma Abrasion पृष्ठभागावरील मृत पेशी काढून त्वचा गुळगुळीत, ताजी आणि एकसारखी करतं. निस्तेज, खरखरीत किंवा टॅन त्वचेसाठी. त्वचा तपासून प्रशिक्षित व्यावसायिक करतात, आफ्टरकेअर सांगतो.",
+      "Micro derma abrasion is a non-invasive treatment that removes dead skin cells from the surface, helping the skin look smoother, fresher and more even. It suits dull, rough or tanned skin and prepares the skin to make the most of your skincare routine. Trained professionals perform it after checking your skin, and we advise on aftercare."
+     ]
+    },
+    {
+     "id": "fibro-blast-treatment",
+     "title": [
+      "Fibro-Blast ट्रीटमेंट",
+      "Fibro-Blast Treatment"
+     ],
+     "text": [
+      "Fibro-Blast ही ॲडव्हान्स Skin Tightening ट्रीटमेंट ठराविक भागांवरील सुरकुत्या आणि स्ट्रेच मार्क्स कमी दिसायला मदत करते. आधी योग्य कन्सल्टेशन गरजेचं. सिंगल-यूज टिप्स, स्वच्छ जागा. परिणाम वेगवेगळे; एकापेक्षा जास्त सेशन लागू शकतात.",
+      "Fibro-blast treatment is an advanced skin-tightening treatment that helps reduce the look of wrinkles and stretch marks on targeted areas. It needs a proper consultation to check that it suits you. Single-use tips and a cleaned treatment area are used for every client, and we give clear aftercare guidance. Results vary, and more than one session may be advised."
+     ]
+    },
+    {
+     "id": "silk-collagen-thread-patch",
+     "title": [
+      "Silk-Collagen Thread / Patch",
+      "Silk-Collagen Thread / Patch"
+     ],
+     "text": [
+      "Silk-Collagen Thread किंवा Patch त्वचा लिफ्ट आणि घट्ट दिसायला मदत करतो. बारीक रेषा आणि सैलपणासारख्या वयाच्या सुरुवातीच्या खुणांसाठी. आधी त्वचा आणि अपेक्षा समजून घेतो. परिणाम व्यक्तीनुसार.",
+      "The Silk-Collagen Thread or Patch treatment is designed to help lift and tighten the look of the skin. It suits areas showing early signs of ageing, such as fine lines and loss of firmness. We assess your skin and goals first and explain what to expect. Results vary from person to person."
+     ]
+    },
+    {
+     "id": "micro-needling",
+     "title": [
+      "Micro-needling",
+      "Micro-needling"
+     ],
+     "text": [
+      "Micro-needling त्वचेतील नैसर्गिक कोलेजनला चालना देऊन बारीक रेषा, पिंपल्सचे व्रण आणि खरखरीत पोत सुधारायला मदत करतं. आधी तपासणी आणि आफ्टरकेअर महत्त्वाचं. प्रत्येक क्लायंटसाठी नवं सिंगल-यूज नीडल कार्ट्रिज. परिणाम हळूहळू आणि व्यक्तीनुसार.",
+      "Micro-needling stimulates the skin’s natural collagen production to help improve the look of fine lines, acne marks and rough texture, leaving the skin smoother. It needs careful assessment and aftercare, so we first understand your skin and your concerns. Because micro-needling breaks the skin’s surface, a fresh, single-use needle cartridge is used for every client. Results build gradually and vary from person to person."
+     ]
+    },
+    {
+     "id": "rf-skin-tightening",
+     "title": [
+      "RF Skin Tightening",
+      "RF Skin Tightening"
+     ],
+     "text": [
+      "RF Skin Tightening सैल त्वचा घट्ट आणि उचललेली दिसायला मदत करणारी स्नायू घट्ट करणारी ट्रीटमेंट आहे. तपासणीनंतर प्रशिक्षित व्यावसायिक करतात; ॲप्लिकेटर प्रत्येक वेळी स्वच्छ. परिणाम हळूहळू; जास्त सेशन लागू शकतात.",
+      "RF skin tightening is a muscle-firming treatment that helps improve the look of loose or sagging skin and supports a firmer, more lifted appearance. It is performed by trained professionals after a skin assessment, and the applicator is cleaned between clients. Results build over time, and more than one session may be advised."
+     ]
+    },
+    {
+     "id": "acne-clear",
+     "title": [
+      "Acne Clear",
+      "Acne Clear"
+     ],
+     "text": [
+      "वापरलेलं पील: Arzeliac पील. पिंपल्स आणि ॲक्ने होणारी त्वचा शांत करतं, पोअर्स स्वच्छ ठेवतं. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "Peel used: Arzeliac peel. This treatment helps calm pimples and acne-prone skin and keeps the pores clearer. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "oily-skin-and-pimple",
+     "title": [
+      "तेलकट त्वचा आणि पिंपल्स",
+      "Oily Skin & Pimple"
+     ],
+     "text": [
+      "वापरलेलं पील: Salicylic 30 पील. पोअर्स आतून स्वच्छ करतं; तेलकट, पिंपल्सची त्वचा स्वच्छ आणि गुळगुळीत होते. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "Peel used: Salicylic 30 peel. It cleans deep inside the pores, helping oily, pimple-prone skin look clearer and feel smoother. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "party-glow",
+     "title": [
+      "Party Glow",
+      "Party Glow"
+     ],
+     "text": [
+      "वापरलेलं पील: Party Peel. निस्तेज त्वचेला झटपट तेज; पार्टी आणि लग्नाआधी लोकप्रिय. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "Peel used: Party peel. A quick peel that freshens dull skin and gives an instant glow, popular before parties and weddings. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "fresh-glow",
+     "title": [
+      "Fresh Glow",
+      "Fresh Glow"
+     ],
+     "text": [
+      "वापरलेलं पील: Pumpkin leave-on पील. ताज्या, मऊ आणि तजेलदार त्वचेसाठी सौम्य पील. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "Peel used: Pumpkin leave-on peel. A gentle peel for anyone who simply wants fresh, soft and glowing skin. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "dry-and-dull-skin-brightening",
+     "title": [
+      "कोरडी व निस्तेज त्वचा ब्राइटनिंग",
+      "Dry & Dull Skin Brightening"
+     ],
+     "text": [
+      "वापरलेलं पील: Lactic 40 पील. कोरड्या, निस्तेज, हलके डाग असलेल्या त्वचेसाठी. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "Peel used: Lactic 40 peel. Made for dry, dull skin with light spots. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "tan-and-pigmentation",
+     "title": [
+      "टॅन आणि पिगमेंटेशन",
+      "Tan & Pigmentation"
+     ],
+     "text": [
+      "वापरलेलं पील: Glycolic + Lactic कॉम्बिनेशन पील. टॅन, असमान रंग आणि काळ्या डागांसाठी; त्वचा गुळगुळीत आणि उजळ. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "Peel used: Glycolic + Lactic combination peel. Helps with sun tan, uneven skin tone and dark spots, leaving the skin smoother and brighter. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "dark-spot-lightening",
+     "title": [
+      "काळे डाग कमी करणे",
+      "Dark Spot Lightening"
+     ],
+     "text": [
+      "वापरलेलं पील: Kojic Forte पील. हट्टी काळे डाग फिकट करून त्वचा उजळ करायला मदत. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "Peel used: Kojic Forte peel. Helps fade stubborn dark spots and brighten the skin. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "pigmentation-correction",
+     "title": [
+      "पिगमेंटेशन करेक्शन",
+      "Pigmentation Correction"
+     ],
+     "text": [
+      "वापरलेलं पील: Modified Jessner पील. चट्टेदार, पिगमेंटेड त्वचा एकसारखी आणि ताजी करायला मदत. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "Peel used: Modified Jessner peel. Helps even out patchy, pigmented skin and refresh the skin surface. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "melasma-treatment",
+     "title": [
+      "Melasma ट्रीटमेंट",
+      "Melasma Treatment"
+     ],
+     "text": [
+      "वापरलेलं पील: Pyruvic पील. Melasma-चे चट्टे फिकट करायला मदत. उन्हाने Melasma परत येऊ शकतो, म्हणून पीलनंतर सन प्रोटेक्शन खूप महत्त्वाचं. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "Peel used: Pyruvic peel. Helps lighten melasma patches. Melasma can come back with sun exposure, so sun protection after the peel is very important. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "skin-brightening",
+     "title": [
+      "स्किन ब्राइटनिंग",
+      "Skin Brightening"
+     ],
+     "text": [
+      "वापरलेलं पील: Glutathione पील. त्वचा उजळ, ताजी आणि एकसारखी दिसायला मदत. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "Peel used: Glutathione peel. Helps the skin look brighter, fresher and more even in tone. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "dark-circles",
+     "title": [
+      "काळी वर्तुळं",
+      "Dark Circles"
+     ],
+     "text": [
+      "वापरलेलं पील: Under Eye पील. डोळ्याखालच्या नाजूक त्वचेसाठी; काळी वर्तुळं हळूहळू कमी करायला मदत. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "Peel used: Under Eye peel. Made for the thin skin under the eyes and helps lighten dark circles gradually. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "dark-lips-treatment",
+     "title": [
+      "काळ्या ओठांची ट्रीटमेंट",
+      "Dark Lips Treatment"
+     ],
+     "text": [
+      "वापरलेलं पील: SGC पील. काळे, निस्तेज ओठ उजळ आणि एकसारख्या रंगाचे करायला मदत. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "Peel used: SGC peel. Helps lighten dark, dull lips and gives them a softer, more even colour. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "underarm-lightening",
+     "title": [
+      "अंडरआर्म लाइटनिंग",
+      "Underarm Lightening"
+     ],
+     "text": [
+      "वापरलेलं पील: Underarm पील. काळे अंडरआर्म उजळ करायला मदत. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "Peel used: Underarm peel. Helps lighten dark underarms for a clean, even skin tone. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "dark-elbows-knees-ankles",
+     "title": [
+      "काळे कोपर/गुडघे/घोटे",
+      "Dark Elbows/Knees/Ankles"
+     ],
+     "text": [
+      "वापरलेलं पील: Jessner पील. मृत त्वचा काढून कोपर, गुडघे आणि घोट्यांचा काळेपणा कमी करायला मदत. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "Peel used: Jessner peel. It exfoliates dead skin and helps reduce darkness on the elbows, knees and ankles. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "intimate-area-lightening",
+     "title": [
+      "इंटिमेट एरिया लाइटनिंग",
+      "Intimate Area Lightening"
+     ],
+     "text": [
+      "वापरलेलं पील: Pink पील. इंटिमेट भागातील काळी त्वचा सौम्यपणे उजळ करतं. प्रशिक्षित व्यावसायिक खाजगीत करतात. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "Peel used: Pink peel. Gently lightens dark skin in the intimate area. It is done privately by a trained professional. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
+     ]
+    },
+    {
+     "id": "mole-wart-and-skin-tag-removal",
+     "title": [
+      "तीळ, चामखीळ व स्किन टॅग काढणे",
+      "Mole, Wart & Skin Tag Removal"
+     ],
+     "text": [
+      "RF (रेडिओ फ्रिक्वेन्सी) मशीनने तीळ, चेहऱ्यावरील चामखीळ आणि मान, अंडरआर्म व चेहऱ्यावरील लोंबणारे स्किन टॅग काढतो. जवळजवळ वेदनारहित, डाउनटाइम अगदी कमी, सुरक्षित आणि स्वच्छतेने. तिळाचा आकार किंवा रंग बदलत असेल किंवा रक्त येत असेल तर काढण्याआधी त्वचारोगतज्ज्ञांना दाखवा.",
+      "We remove moles, warts on the face, and hanging skin tags on the neck, underarms and face with an RF (radio frequency) machine. It is almost painless, with very little downtime, and the work is done safely and hygienically. If a mole is changing in size or colour, or is bleeding, please show it to a dermatologist before getting it removed."
+     ]
+    },
+    {
+     "id": "nose-and-ear-piercing",
+     "title": [
+      "नाक व कान टोचणे",
+      "Nose & Ear Piercing"
+     ],
+     "text": [
+      "पिअर्सिंग गन आणि निर्जंतुक स्टड्सने जवळजवळ वेदनारहित नाक व कान टोचतो. झटपट आणि नीटनेटकं; नंतरची काळजी समजावून सांगतो.",
+      "We do almost painless nose and ear piercing with a piercing gun, using sterilised studs. It is quick and neat, and we explain how to care for the piercing afterwards."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     [
+      "निस्तेज त्वचेसाठी कोणतं फेशियल निवडू?",
+      "Which facial can I choose for dull skin?"
+     ],
+     [
+      "Hydra Facial खोलवर हायड्रेशन देतं. निस्तेज त्वचा, बारीक रेषा आणि मोठ्या पोअर्ससाठी Carbon Peel फेशियल योग्य आहे.",
+      "Hydra-Facial gives deep hydration. Carbon Peel Facial is suited to dull skin, fine lines and large pores."
+     ]
+    ],
+    [
+     [
+      "पिंपल्स आणि तेलकट त्वचेसाठी काय घेऊ?",
+      "What can I take for pimples and oily skin?"
+     ],
+     [
+      "खोलवर साफसफाईसाठी सर्जिकल फेस क्लीन-अप, किंवा Acne Clear आणि तेलकट त्वचा व पिंपल्स पील निवडू शकता.",
+      "You can choose Surgical Face Clean-up for deeper cleaning of acne, or the Acne Clear and Oily Skin & Pimple peels."
+     ]
+    ],
+    [
+     [
+      "टॅन आणि काळ्या डागांसाठी ट्रीटमेंट आहे का?",
+      "Do you have treatments for tan and dark spots?"
+     ],
+     [
+      "हो. टॅन व पिगमेंटेशन, काळे डाग, चट्टेदार रंग आणि Melasma-साठी पील आहेत.",
+      "Yes. We offer peels for tan and pigmentation, dark spots, patchy skin tone and melasma."
+     ]
+    ],
+    [
+     [
+      "बारीक रेषा आणि सैल त्वचेसाठी कोणत्या ट्रीटमेंट आहेत?",
+      "Which treatments are for fine lines and loose skin?"
+     ],
+     [
+      "Collagen फेशियल, Micro-needling, RF Skin Tightening, Fibro-Blast आणि Silk-Collagen Thread / Patch.",
+      "Collagen Facial, Micro-needling, RF Skin Tightening, Fibro-Blast and Silk-Collagen Thread / Patch."
+     ]
+    ],
+    [
+     [
+      "लवकरच कार्यक्रम आहे. काय करू?",
+      "I have an event soon. What can I try?"
+     ],
+     [
+      "कार्यक्रमाआधी झटपट तेजासाठी Party Glow पील आहे.",
+      "The Party Glow peel is meant for an instant glow before events."
+     ]
+    ],
+    [
+     [
+      "Chemical Peel-ला किती वेळ लागतो?",
+      "How long does a chemical peel take?"
+     ],
+     [
+      "जास्तीत जास्त ३० मिनिटे.",
+      "A chemical peel takes 30 minutes at most."
+     ]
+    ],
+    [
+     [
+      "डीप ट्रीटमेंट पुन्हा कधी करू शकते?",
+      "How soon can I repeat a deep treatment?"
+     ],
+     [
+      "किमान २१ दिवसांच्या अंतरानंतरच.",
+      "Only after a gap of at least 21 days."
+     ]
+    ],
+    [
+     [
+      "चेहऱ्याव्यतिरिक्त काळ्या भागांवर उपचार करता का?",
+      "Do you treat dark areas other than the face?"
+     ],
+     [
+      "हो, काळे ओठ, अंडरआर्म आणि इंटिमेट भागासाठी पर्याय आहेत.",
+      "Yes, we have options for dark lips, underarms and the intimate area."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "hair",
+   "title": [
+    "केस",
+    "Hair"
+   ],
+   "intro": [
+    "प्रत्येकीचे केस वेगळे असतात, म्हणून आम्ही स्काल्प आणि केसांचा प्रकार पाहून सुरुवात करतो. मोफत AI Scalp Analysis-मुळे काहीही सुचवण्याआधी केसांना काय हवंय ते समजतं. हेअरकट आणि हेअर स्पापासून कलर, स्मूदनिंग आणि स्ट्रेटनिंगपर्यंत, तुमच्या केसांना आणि दिनक्रमाला साजेसा सल्ला मिळतो. कोरडेपणा, फ्रिझ, केसगळती किंवा निस्तेज रंग यांची कारणं वेगवेगळी असू शकतात. तुम्ही केस कसे धुता आणि स्टाइल करता याबद्दल बोलतो आणि परिणाम टिकावा म्हणून घरची काळजीही सांगतो. अहमदनगरमधील आमचं लेडीज सलून १९९३ पासून केसांची काळजी घेत आहे.",
+    "Every head of hair is different, so we begin with your scalp and hair type. A free AI scalp analysis helps us see what your hair needs before we suggest anything. From haircuts and hair spa to colour, smoothening and straightening, you get advice that suits your hair and daily routine. Dryness, frizz, hair fall or dull colour can each have a different reason. We talk about how you wash and style your hair, and also tell you how to look after it at home, so the results stay longer. Our ladies’ salon in Ahmednagar has been caring for hair since 1993."
+   ],
+   "groups": [
+    {
+     "title": [
+      "क्राउन केअर",
+      "Crown Care"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "AI मशीनने स्काल्प तपासणी",
+        "Scalp Analysis with AI Machine"
+       ],
+       "price": [
+        "मोफत",
+        "Free"
+       ],
+       "note": [
+        "वेळ: 20 मिनिटे",
+        "Duration: 20 minutes."
+       ]
+      },
+      {
+       "name": [
+        "शॅम्पू व कंडिशनिंग",
+        "Shampoo & Conditioning"
+       ],
+       "price": [
+        "₹300",
+        "₹300"
+       ],
+       "note": [
+        "वेळ: 30 मिनिटे",
+        "Duration: 30 minutes."
+       ]
+      },
+      {
+       "name": [
+        "डीप कंडिशनिंग स्पा",
+        "Deep Conditioning Spa"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": [
+        "वेळ: 1 तास 30 मिनिटे",
+        "Duration: 1 hour 30 minutes."
+       ]
+      },
+      {
+       "name": [
+        "अँटी-डँड्रफ ट्रीटमेंट",
+        "Anti-Dandruff Treatment"
+       ],
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
+       "note": [
+        "वेळ: 1 तास 30 मिनिटे",
+        "Duration: 1 hour 30 minutes."
+       ]
+      },
+      {
+       "name": [
+        "ऑइल हेड मसाज",
+        "Oil Head Massage"
+       ],
+       "price": [
+        "₹750",
+        "₹750"
+       ],
+       "note": [
+        "वेळ: 30 मिनिटे",
+        "Duration: 30 minutes."
+       ]
+      },
+      {
+       "name": [
+        "हेअर वॉश व डीप कंडिशनिंग",
+        "Hair Wash with Deep Conditioning"
+       ],
+       "price": [
+        "₹500",
+        "₹500"
+       ],
+       "note": [
+        "वेळ: 45 मिनिटे",
+        "Service length 45 minutes"
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "हेअरकट",
+      "Crown Craft"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "वन लेंथ ट्रिमिंग",
+        "One Length Trimming"
+       ],
+       "price": [
+        "₹300",
+        "₹300"
+       ],
+       "note": [
+        "वेळ: 20 मिनिटे",
+        "Service length 20 minutes"
+       ]
+      },
+      {
+       "name": [
+        "बोल्ड बॉब",
+        "Bold Bobs"
+       ],
+       "price": [
+        "₹550 पासून",
+        "From ₹550"
+       ],
+       "note": [
+        "वेळ: 30 मिनिटे",
+        "Service length 30 minutes"
+       ]
+      },
+      {
+       "name": [
+        "स्टेप्स व लेयर्स",
+        "Steps & Layers"
+       ],
+       "price": [
+        "₹550",
+        "₹550"
+       ],
+       "note": [
+        "वेळ: 40 मिनिटे",
+        "Service length 40 Minutes"
+       ]
+      },
+      {
+       "name": [
+        "फ्रिंज",
+        "Fringes"
+       ],
+       "price": [
+        "₹250 पासून",
+        "From ₹250"
+       ],
+       "note": [
+        "वेळ: 20 मिनिटे",
+        "Service length 20 minutes"
+       ]
+      },
+      {
+       "name": [
+        "फ्रंट लेयर्स",
+        "Front Layers"
+       ],
+       "price": [
+        "₹250 पासून",
+        "From ₹250"
+       ],
+       "note": [
+        "वेळ: 30 मिनिटे",
+        "Service length 30 minutes"
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "हेअर टेक्नॉलॉजी",
+      "Hair Technology"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "Hair Botox",
+        "Hair Botox"
+       ],
+       "price": [
+        "₹2,000 पासून",
+        "From ₹2,000"
+       ],
+       "note": [
+        "वेळ: 2 तास",
+        "Service length 2 Hours"
+       ]
+      },
+      {
+       "name": [
+        "हेअर स्ट्रेटनिंग",
+        "Hair Straightening"
+       ],
+       "price": [
+        "₹3,500 पासून",
+        "From ₹3,500"
+       ],
+       "note": [
+        "वेळ: किमान 4 तास",
+        "Service length at least 4 Hours"
+       ]
+      },
+      {
+       "name": [
+        "हेअर स्मूदनिंग",
+        "Hair Smoothening"
+       ],
+       "price": [
+        "₹3,500 पासून",
+        "From ₹3,500"
+       ],
+       "note": [
+        "वेळ: किमान 4 तास",
+        "Service length at least 4 Hours"
+       ]
+      },
+      {
+       "name": [
+        "Hair Aqua Protein",
+        "Hair Aqua Protein"
+       ],
+       "price": [
+        "₹4,000 पासून",
+        "From ₹4,000"
+       ],
+       "note": [
+        "वेळ: केसांची लांबी आणि घनता यावर अवलंबून",
+        "Service length depends upon hair length & density"
+       ]
+      },
+      {
+       "name": [
+        "हेअर एक्स्टेन्शन",
+        "Hair Extensions"
+       ],
+       "price": [
+        "₹5,000 पासून",
+        "From ₹5,000"
+       ],
+       "note": [
+        "वेळ: कामावर अवलंबून",
+        "Service length depends upon work"
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "हेअर स्टायलिंग",
+      "Glide & Glam"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "ब्लो ड्राय",
+        "Blow Drying"
+       ],
+       "price": [
+        "₹500",
+        "₹500"
+       ],
+       "note": [
+        "वेळ: 30 मिनिटे",
+        "Service length 30 minutes"
+       ]
+      },
+      {
+       "name": [
+        "थर्मल स्ट्रेटनिंग",
+        "Thermal Straightening"
+       ],
+       "price": [
+        "₹500 पासून",
+        "From ₹500"
+       ],
+       "note": [
+        "वेळ: 30 मिनिटे",
+        "Service length 30 minutes"
+       ]
+      },
+      {
+       "name": [
+        "हेअर क्रिम्पिंग",
+        "Hair Crimping"
+       ],
+       "price": [
+        "₹500 पासून",
+        "From ₹500"
+       ],
+       "note": [
+        "वेळ: 30 मिनिटे",
+        "Service length 30 minutes"
+       ]
+      },
+      {
+       "name": [
+        "टाँग कर्ल्स",
+        "Hair Tong Curls"
+       ],
+       "price": [
+        "₹750 पासून",
+        "From ₹750"
+       ],
+       "note": [
+        "वेळ: 30 मिनिटे",
+        "Service length 30 minutes"
+       ]
+      },
+      {
+       "name": [
+        "हेअर डू / स्टायलिंग",
+        "Hair Do / Styling"
+       ],
+       "price": [
+        "₹750 पासून",
+        "From ₹750"
+       ],
+       "note": [
+        "वेळ: 30 मिनिटे",
+        "Service length 30 minutes"
+       ]
+      },
+      {
+       "name": [
+        "५ हेअर शिमर्स",
+        "5 Hair Shimmers"
+       ],
+       "price": [
+        "₹250",
+        "₹250"
+       ],
+       "note": [
+        "वेळ: 15 मिनिटे",
+        "Service length 15 minutes"
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "हेअर कलर",
+      "Hue & Shine"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "ग्लोबल नॅचरल कलर",
+        "Global Natural Colour"
+       ],
+       "price": [
+        "₹2,500 पासून",
+        "From ₹2,500"
+       ],
+       "note": [
+        "वेळ: 1 तास 30 मिनिटे",
+        "Service length 1 Hour 30 minutes"
+       ]
+      },
+      {
+       "name": [
+        "ग्लोबल फॅशन कलर",
+        "Global Fashion Colour"
+       ],
+       "price": [
+        "₹3,000 पासून",
+        "From ₹3,000"
+       ],
+       "note": [
+        "वेळ: 1 तास 30 मिनिटे",
+        "Service length 1 Hour 30 minutes"
+       ]
+      },
+      {
+       "name": [
+        "कलर रिफ्रेशिंग",
+        "Colour Refreshing"
+       ],
+       "price": [
+        "₹2,500",
+        "₹2,500"
+       ],
+       "note": [
+        "फिकट झालेल्या रंगाला पुन्हा चमक.",
+        "Brings back shine and life to faded colour."
+       ]
+      },
+      {
+       "name": [
+        "रूट टच-अप",
+        "Root Touch-up"
+       ],
+       "price": [
+        "₹1,100 पासून",
+        "From ₹1,100"
+       ],
+       "note": [
+        "वेळ: 1 तास",
+        "Service length 1 Hour"
+       ]
+      },
+      {
+       "name": [
+        "Balayage",
+        "Balayage"
+       ],
+       "price": [
+        "₹2,500 पासून",
+        "From ₹2,500"
+       ],
+       "note": [
+        "वेळ: 1 तास 30 मिनिटे",
+        "Service length 1 Hour 30 minutes"
+       ]
+      },
+      {
+       "name": [
+        "हेअर हायलाइट्स",
+        "Hair Highlights"
+       ],
+       "price": [
+        "₹3,500 पासून",
+        "From ₹3,500"
+       ],
+       "note": [
+        "वेळ: 1 तास 30 मिनिटे",
+        "Service length 1 Hour 30 minutes"
+       ]
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "/img/hairwash-ab2a.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/haircut-a666.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/straight-hair-7135.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/hairstyle-d690.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/img-5164-e1744839543650-2e11.webp",
+     "alt": "pricing-image"
+    }
+   ],
+   "details": [
+    {
+     "id": "ai-scalp-analysis",
+     "title": [
+      "AI Scalp Analysis",
+      "AI Scalp Analysis"
+     ],
+     "text": [
+      "निरोगी केसांची सुरुवात निरोगी स्काल्पपासून होते. मोफत AI Scalp Analysis सुमारे २० मिनिटांत स्काल्प आणि केसांची स्थिती पाहते; कोरडेपणा, तेलकटपणा किंवा कोंडा समजून योग्य काळजी सुचवता येते. ट्रीटमेंट घेण्याचं बंधन नाही.",
+      "Healthy hair starts with a healthy scalp. Our free AI scalp analysis checks the condition of your scalp and hair in about 20 minutes, helping us understand concerns such as dryness, oiliness or dandruff and suggest suitable treatments and care. There is no obligation to book a treatment. Visit Sandhyadeep for a quick, informative hair and scalp check-up."
+     ]
+    },
+    {
+     "id": "hair-spa-and-deep-conditioning",
+     "title": [
+      "हेअर स्पा व डीप कंडिशनिंग",
+      "Hair Spa & Deep Conditioning"
+     ],
+     "text": [
+      "प्रोफेशनल शॅम्पू-कंडिशनिंग किंवा डीप कंडिशनिंग स्पाने कोरड्या, निस्तेज, खराब केसांना नवजीवन. पोषण, मऊपणा आणि चमक, स्काल्पला आराम. केसांच्या प्रकारानुसार उत्पादनं; प्रत्येक क्लायंटसाठी स्वच्छ टॉवेल आणि केप.",
+      "Revive dry, dull or damaged hair with a professional shampoo and conditioning session or a deep conditioning hair spa. The treatment nourishes the hair, adds softness and shine and leaves the scalp relaxed. Products are chosen according to your hair type, and clean towels and capes are used for every client."
+     ]
+    },
+    {
+     "id": "hair-wash-with-deep-conditioning",
+     "title": [
+      "हेअर वॉश व डीप कंडिशनिंग",
+      "Hair Wash with Deep Conditioning"
+     ],
+     "text": ""
+    },
+    {
+     "id": "anti-dandruff-treatment",
+     "title": [
+      "अँटी-डँड्रफ ट्रीटमेंट",
+      "Anti-Dandruff Treatment"
+     ],
+     "text": [
+      "कोंडा आणि खाजणारा स्काल्प आत्मविश्वासावर परिणाम करतो. अँटी-डँड्रफ ट्रीटमेंट स्काल्प स्वच्छ करून कोंडा आणि खाज कमी करायला मदत करते, घरच्या काळजीचा सल्लाही. स्काल्प तपासून उपचार; गरजेनुसार जास्त सेशन.",
+      "Dandruff and an itchy scalp can affect your confidence. Our anti-dandruff treatment cleanses the scalp, helps reduce flakes and soothes irritation, with advice on a hair-care routine you can follow at home. The treatment is planned after checking your scalp, using products suited to it. Depending on the condition, more than one session may be recommended."
+     ]
+    },
+    {
+     "id": "oil-head-massage",
+     "title": [
+      "ऑइल हेड मसाज",
+      "Oil Head Massage"
+     ],
+     "text": [
+      "ऑइल हेड मसाज स्काल्पला आराम देतो, ताण कमी करतो आणि केसांना पोषण देतो. ३० मिनिटांची सुखद ट्रीटमेंट, एकटी किंवा स्पाआधी. प्रत्येक क्लायंटसाठी नवा टॉवेल.",
+      "An oil head massage relaxes the scalp, eases tension and nourishes the hair. It is a soothing 30-minute treatment that can be enjoyed on its own or before a hair spa. Gentle massage techniques are used, with a fresh towel for every client."
+     ]
+    },
+    {
+     "id": "haircuts-and-styling-cuts",
+     "title": [
+      "हेअरकट",
+      "Haircuts & Styling Cuts"
+     ],
+     "text": [
+      "वन-लेंथ ट्रिमपासून बोल्ड बॉब, स्टेप्स, लेयर्स आणि फ्रिंजपर्यंत, चेहरा आणि केसांना साजेसे नव्या स्टाइलचे कट. तुम्हाला काय हवं ते ऐकतो, काय शोभेल ते सांगतो. कंगवे, ब्रश आणि कात्र्या प्रत्येक वेळी निर्जंतुक.",
+      "From a simple one-length trim to bold bobs, steps and layers, fringes and front layers, our stylists create haircuts in the latest styles that suit your face shape and hair type. We listen to what you want, advise what will work for you and finish with neat, precise cutting. Combs, brushes and scissors are cleaned and sanitised between clients."
+     ]
+    },
+    {
+     "id": "hair-botox",
+     "title": [
+      "Hair Botox",
+      "Hair Botox"
+     ],
+     "text": [
+      "Hair Botox ही डीप कंडिशनिंग ट्रीटमेंट कोरडे, फ्रिझी केस गुळगुळीत, मऊ आणि चमकदार दिसायला मदत करते. परिणाम धुण्यासोबत हळूहळू कमी होतो. सुमारे दोन तास; केस तपासून प्रशिक्षित व्यावसायिक करतात.",
+      "Hair botox is a deep-conditioning treatment that helps make dry, frizzy hair look smoother, softer and shinier. It suits dull, damaged or frizzy hair, and the results fade gradually with washes. The treatment takes around two hours and is done by trained professionals after checking your hair condition, with proper aftercare advice."
+     ]
+    },
+    {
+     "id": "hair-straightening-and-smoothening",
+     "title": [
+      "हेअर स्ट्रेटनिंग व स्मूदनिंग",
+      "Hair Straightening & Smoothening"
+     ],
+     "text": [
+      "गुळगुळीत, सरळ आणि सांभाळायला सोपे केस. आधी केसांचा प्रकार आणि स्थिती तपासून पद्धत निवडतो आणि आफ्टरकेअर सांगतो. काही तास लागतात, म्हणून आधी बुकिंग करा.",
+      "Get sleek, smooth, easy-to-manage hair with our professional straightening and smoothening treatments. We assess your hair type and condition first, choose a suitable method and guide you on aftercare to help keep the results looking good. These services take a few hours, so we advise booking ahead. They are performed by trained professionals using products suited to your hair."
+     ]
+    },
+    {
+     "id": "hair-aqua-protein",
+     "title": [
+      "Hair Aqua Protein",
+      "Hair Aqua Protein"
+     ],
+     "text": [
+      "Hair Aqua Protein कोरड्या, कमजोर, खराब केसांना ओलावा आणि प्रोटीन देतं, मऊपणा वाढतो. वेळ केसांची लांबी आणि स्थिती यावर अवलंबून. आधी केस तपासतो.",
+      "Hair aqua protein is a nourishing treatment that helps replenish moisture and protein in dry, weak or damaged hair, improving softness and manageability. The time needed depends on your hair length and condition. We assess your hair first and choose the treatment to suit its condition."
+     ]
+    },
+    {
+     "id": "hair-extensions",
+     "title": [
+      "हेअर एक्स्टेन्शन",
+      "Hair Extensions"
+     ],
+     "text": [
+      "हेअर एक्स्टेन्शनने लांबी, घनता किंवा नवा लुक; तुमच्या केसांत नैसर्गिक मिसळतील असे. वेळ आणि परिणाम प्रकार आणि प्रमाणावर अवलंबून, म्हणून आधी गरज समजून घेतो. काळजीचं मार्गदर्शनही.",
+      "Add length, volume or a fresh look with hair extensions, applied by trained professionals to blend naturally with your own hair. The time and result depend on the type and amount of extensions, so we discuss your needs and expectations first. We also guide you on caring for the extensions so they last."
+     ]
+    },
+    {
+     "id": "blow-dry-curls-and-hair-styling",
+     "title": [
+      "ब्लो ड्राय, कर्ल्स व हेअर स्टायलिंग",
+      "Blow Dry, Curls & Hair Styling"
+     ],
+     "text": [
+      "लग्न, पार्टी आणि सणांसाठी ब्लो ड्राय, थर्मल स्ट्रेटनिंग, क्रिम्पिंग, टाँग कर्ल्स आणि हेअर डू. तुमच्या मनातला लुक नीटनेटका करून देतो. साधनं प्रत्येक वेळी स्वच्छ.",
+      "Look party-ready with blow dry, thermal straightening, crimping, tong curls and complete hair-do styling for weddings, parties and festive occasions. Our stylists create the look you have in mind and finish it neatly. Brushes and styling tools are cleaned between clients."
+     ]
+    },
+    {
+     "id": "5-hair-shimmers",
+     "title": [
+      "५ हेअर शिमर्स",
+      "5 Hair Shimmers"
+     ],
+     "text": ""
+    },
+    {
+     "id": "hair-colour",
+     "title": [
+      "हेअर कलर",
+      "Hair Colour"
+     ],
+     "text": [
+      "ग्लोबल नॅचरल व फॅशन कलर, रूट टच-अप, Balayage आणि हायलाइट्स. त्वचेचा रंग आणि केसांना साजेशी शेड निवडायला मदत करतो. कलरआधी ॲलर्जी पॅच टेस्ट सुचवतो; प्रत्येक क्लायंटसाठी नवे ग्लोव्ह्ज आणि स्वच्छ केप.",
+      "Refresh your look with professional hair colour services, including global natural and fashion colour, root touch-ups to cover regrowth, balayage and hair highlights. We help you choose a shade that suits your skin tone and hair type and advise on caring for coloured hair. We recommend an allergy patch test before colouring, and fresh gloves and clean capes are used for every client."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     [
+      "स्मूदनिंग आणि स्ट्रेटनिंगमध्ये काय फरक आहे?",
+      "What is the difference between smoothening and straightening?"
+     ],
+     [
+      "स्मूदनिंगमुळे केस सैल, मऊ आणि सांभाळायला सोपे होतात आणि कुरळेपणा कमी होतो. स्ट्रेटनिंगमुळे केस अगदी सरळ होतात. दोन्हीत नवीन येणारे केस नैसर्गिक पोताचेच येतात.",
+      "Smoothening relaxes your hair, making it soft and easy to manage, and loosens curls. Straightening makes it pin-straight. In both, new hair grows in its natural texture."
+     ]
+    ],
+    [
+     [
+      "स्मूदनिंग किंवा स्ट्रेटनिंगला किती वेळ लागतो?",
+      "How long does smoothening or straightening take?"
+     ],
+     [
+      "किमान ४ तास धरा. लांब किंवा दाट केसांना जास्त वेळ लागतो.",
+      "Plan for at least 4 hours. Long or thick hair takes more time."
+     ]
+    ],
+    [
+     [
+      "Hair Botox म्हणजे स्ट्रेटनिंग का?",
+      "Is Hair Botox the same as straightening?"
+     ],
+     [
+      "नाही. Hair Botox वेगळी ट्रीटमेंट आहे, मुख्यतः कोरड्या, खराब केसांना पोषण देण्यासाठी. ती केस सरळ करण्यासाठी नाही.",
+      "No. Hair Botox is a separate treatment, mainly to nourish dry, damaged hair. It is not meant to make hair straight."
+     ]
+    ],
+    [
+     [
+      "हेअर स्पाला किती वेळ लागतो?",
+      "How long does a hair spa take?"
+     ],
+     [
+      "सुमारे दीड तास.",
+      "About 1.5 hours."
+     ]
+    ],
+    [
+     [
+      "हेअर स्पाचा मऊपणा किती दिवस टिकतो?",
+      "How long does the softness from a hair spa last?"
+     ],
+     [
+      "काही दिवस टिकतो आणि तुमचे केस व काळजी यावर अवलंबून असतो. २१ दिवसांनी पुन्हा स्पा करता येतो.",
+      "It lasts for some days and depends on your hair and how you care for it. The spa can be repeated after 21 days."
+     ]
+    ],
+    [
+     [
+      "मला कोंडा आहे. कोणती ट्रीटमेंट निवडू?",
+      "I have dandruff. Which treatment should I choose?"
+     ],
+     [
+      "आधी स्काल्प तपासतो. अँटी-डँड्रफ ट्रीटमेंट आहे आणि ती तुम्हाला योग्य आहे का ते सांगतो.",
+      "We check your scalp first. We offer an anti-dandruff treatment, and we will tell you if it suits you."
+     ]
+    ],
+    [
+     [
+      "हेअर कलरचे कोणते पर्याय आहेत?",
+      "Which hair colour options do you have?"
+     ],
+     [
+      "रूट टच-अप, नॅचरल आणि फॅशन ग्लोबल कलर, हायलाइट्स आणि Balayage.",
+      "Root touch-up, natural and fashion global colour, highlights and balayage."
+     ]
+    ],
+    [
+     [
+      "बुकिंग कसं करू?",
+      "How do I book?"
+     ],
+     [
+      "+91 94220 86335 वर कॉल किंवा WhatsApp करा.",
+      "Call or WhatsApp us on +91 94220 86335."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "makeup",
+   "title": [
+    "मेकअप",
+    "Makeup"
+   ],
+   "intro": [
+    "तुमचं लग्न असो, पार्टी किंवा खास कार्यक्रम, संध्यादीपमधील मेकअप आर्टिस्ट तुम्हाला शोभेल असा लुक तयार करतात. पार्टीसाठी सॉफ्ट-ग्लॅम, कार्यक्रमांसाठी हाय-डेफिनिशन आणि कायम सुंदर दिसणारा ब्रायडल मेकअप, तुमचे कपडे, त्वचेचा रंग आणि आवडीनुसार. ब्रायडल मेकअपसाठी लवकर बुकिंग करा.",
+    "At Sandhyadeep Beauty Parlour, our makeup artists create a look that suits you, whether it is your wedding day, a party or a special occasion. We offer soft-glam party makeup, high-definition makeup for events and timeless bridal makeup, planned around your outfit, skin tone and preferences. We recommend booking early for bridal makeup."
+   ],
+   "groups": [
+    {
+     "title": [
+      "मेकअप",
+      "Makeup Magic"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "पार्टी मेकअप",
+        "Party Makeup"
+       ],
+       "price": [
+        "₹2,500 पासून",
+        "From ₹2,500"
+       ],
+       "note": [
+        "तुमचं नैसर्गिक सौंदर्य खुलवणारा सॉफ्ट ग्लॅम.",
+        "Soft glam that enhances your natural beauty."
+       ]
+      },
+      {
+       "name": [
+        "स्पेशल इव्हेंट मेकअप",
+        "Special Event"
+       ],
+       "price": [
+        "₹5,000 पासून",
+        "From ₹5,000"
+       ],
+       "note": [
+        "महत्त्वाच्या क्षणांसाठी हाय-डेफिनिशन लुक.",
+        "High-definition elegance for your most important moments."
+       ]
+      },
+      {
+       "name": [
+        "ब्रायडल मेकअप",
+        "Bridal Makeup"
+       ],
+       "price": [
+        "₹10,000 पासून",
+        "From ₹10,000"
+       ],
+       "note": [
+        "तुमच्या खास दिवसासाठी कायम सुंदर दिसणारा लुक.",
+        "Timeless beauty designed for your big day."
+       ]
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "/img/makeup-sandhyadeep.webp",
+     "alt": ""
+    }
+   ],
+   "details": [
+    {
+     "id": "makeup",
+     "title": [
+      "मेकअप",
+      "Makeup"
+     ],
+     "text": [
+      "ब्रायडल मेकअप, सॉफ्ट-ग्लॅम पार्टी मेकअप आणि साखरपुडा, रिसेप्शन व इतर कार्यक्रमांसाठी हाय-डेफिनिशन मेकअप. कपडे, त्वचेचा रंग आणि आवडीनुसार आखणी. ब्रश आणि साधनं प्रत्येक क्लायंटनंतर स्वच्छ आणि निर्जंतुक; उत्पादनं त्वचेनुसार.",
+      "Whether it is your wedding day, a party or a special event, our makeup artists create a look that suits you. We offer bridal makeup, soft-glam party makeup and high-definition makeup for engagements, receptions and other occasions, planned around your outfit, skin tone and preferences. We recommend booking early for bridal makeup. Brushes and tools are cleaned and sanitised between clients, and products are chosen to suit your skin."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     [
+      "कोणत्या प्रकारचे मेकअप करता?",
+      "What types of make-up do you offer?"
+     ],
+     [
+      "पार्टी, स्पेशल इव्हेंट आणि ब्रायडल मेकअप.",
+      "Party, special event and bridal make-up."
+     ]
+    ],
+    [
+     [
+      "पार्टी मेकअपची सुरुवातीची किंमत किती?",
+      "What is the starting price for party make-up?"
+     ],
+     [
+      "₹2,500 पासून.",
+      "It starts from ₹2,500."
+     ]
+    ],
+    [
+     [
+      "ब्रायडल मेकअपची सुरुवातीची किंमत किती?",
+      "What is the starting price for bridal make-up?"
+     ],
+     [
+      "₹10,000 पासून.",
+      "It starts from ₹10,000."
+     ]
+    ],
+    [
+     [
+      "ब्रायडल मेकअप किती आधी बुक करावा?",
+      "How early should I book bridal make-up?"
+     ],
+     [
+      "तारीख ठरवता यावी म्हणून लवकर बुक करा.",
+      "We recommend booking early, so your date can be planned."
+     ]
+    ],
+    [
+     [
+      "लुक माझ्या कपड्यांना जुळेल का?",
+      "Will the look match my outfit?"
+     ],
+     [
+      "हो. कपडे, त्वचेचा रंग आणि आवडीनुसार आखणी करतो.",
+      "Yes. It is planned around your outfit, skin tone and choices."
+     ]
+    ],
+    [
+     [
+      "माझा लुक कसा ठरवू?",
+      "How can I plan my look?"
+     ],
+     [
+      "आम्हाला WhatsApp वर मेसेज करा.",
+      "Send us a message on WhatsApp."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "pmu",
+   "title": [
+    "परमनंट मेकअप (PMU)",
+    "Permanent Makeup (PMU)"
+   ],
+   "intro": [
+    "परमनंट मेकअप भुवया, ओठ, डोळे किंवा स्काल्पवर मऊ, नैसर्गिक दिसणारा रंग देतो. तो धुतल्याने जात नाही, त्यामुळे रोज सकाळचा वेळ वाचतो. विरळ भुवया, ओठांचा असमान रंग किंवा विरळ केसांसाठी उपयोग होतो. आधी आकार आणि शेड तुमच्यासोबत ठरवतो, तुमची संमती मिळाल्यावरच सुरू करतो. आमच्या संस्थापकांनी दुबईत सेमी-परमनंट मेकअप (SPMU) प्रशिक्षण घेतलं आहे.",
+    "Permanent makeup adds soft, natural-looking colour to your brows, lips, eyes or scalp. It does not wash off, so it saves time every morning. It can help with thin brows, uneven lip colour or thinning hair. We first finalise the shape and shade with you, and start only after you approve. Our founder is trained in Semi-Permanent Make Up (SPMU) in Dubai."
+   ],
+   "groups": [
+    {
+     "title": [
+      "PMU आयब्रो",
+      "PMU Eyebrow Defining"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "Microblading",
+        "Microblading"
+       ],
+       "price": [
+        "₹6,000 पासून",
+        "From ₹6,000"
+       ],
+       "note": [
+        "भरदार भुवयांसाठी केसांसारखे नैसर्गिक स्ट्रोक्स.",
+        "Natural, hair-like strokes for fuller brows."
+       ]
+      },
+      {
+       "name": [
+        "Nano Brows",
+        "Nano-brows"
+       ],
+       "price": [
+        "₹6,000 पासून",
+        "From ₹6,000"
+       ],
+       "note": [
+        "रेखीव, खऱ्यासारख्या भुवयांसाठी अतिबारीक काम.",
+        "Ultra-fine detailing for crisp, realistic brows."
+       ]
+      },
+      {
+       "name": [
+        "Ombre Brows",
+        "Ombre Brows"
+       ],
+       "price": [
+        "₹6,000 पासून",
+        "From ₹6,000"
+       ],
+       "note": [
+        "मेकअपसारखं मऊ, धूसर शेडिंग.",
+        "Soft, misty shading with a makeup-like finish."
+       ]
+      },
+      {
+       "name": [
+        "Powder Brows",
+        "Powder Brows"
+       ],
+       "price": [
+        "₹6,000 पासून",
+        "From ₹6,000"
+       ],
+       "note": [
+        "रेखीवपणासाठी पावडरसारखा मऊ परिणाम.",
+        "Airbrushed, powdered effect for smooth definition."
+       ]
+      },
+      {
+       "name": [
+        "Combination Brows",
+        "Combination Brows"
+       ],
+       "price": [
+        "₹6,000 पासून",
+        "From ₹6,000"
+       ],
+       "note": [
+        "स्ट्रोक्स आणि शेडिंगचा सुंदर मेळ.",
+        "A perfect blend of strokes and shading."
+       ]
+      },
+      {
+       "name": [
+        "आयब्रो करेक्शन",
+        "Eyebrow Correction"
+       ],
+       "price": [
+        "₹10,000 पासून",
+        "From ₹10,000"
+       ],
+       "note": [
+        "जुने, असमान, राखाडी, लालसर किंवा न जुळणारे आयब्रो टॅटू दुरुस्त करून स्वच्छ, नैसर्गिक लुक.",
+        "Fixes old, uneven, grey, red, or mismatched brow tattoos for a cleaner, natural look."
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "PMU लिप्स",
+      "PMU Lip Perfection"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "Lip Tint",
+        "Lip Tint"
+       ],
+       "price": [
+        "₹10,000",
+        "₹10,000"
+       ],
+       "note": [
+        "ताज्या, नैसर्गिक लुकसाठी हलका रंग.",
+        "Soft colour for a fresh, natural look."
+       ]
+      },
+      {
+       "name": [
+        "Lip Blush",
+        "Lip Blush"
+       ],
+       "price": [
+        "₹10,000",
+        "₹10,000"
+       ],
+       "note": [
+        "ओठ खुलवणारी हलकी लाली.",
+        "A gentle flush that brightens your lips."
+       ]
+      },
+      {
+       "name": [
+        "Lip Colour",
+        "Lip Colour"
+       ],
+       "price": [
+        "₹10,000",
+        "₹10,000"
+       ],
+       "note": [
+        "गडद, टिकणारा रंग आणि रेखीवपणा.",
+        "Bold, lasting pigment with elegant definition."
+       ]
+      },
+      {
+       "name": [
+        "Lip Liner",
+        "Lip Liner"
+       ],
+       "price": [
+        "₹7,000",
+        "₹7,000"
+       ],
+       "note": [
+        "ओठांच्या कडांना स्वच्छ, रेखीव आकार.",
+        "Clean, refined shaping for perfect contours."
+       ]
+      },
+      {
+       "name": [
+        "Lip Colour Correction",
+        "Lip Colour Correction"
+       ],
+       "price": [
+        "₹15,000",
+        "₹15,000"
+       ],
+       "note": [
+        "असमान किंवा चट्टेदार रंग संतुलित करते.",
+        "Balances uneven or patchy tones."
+       ]
+      },
+      {
+       "name": [
+        "Dark Lip Neutralisation",
+        "Dark Lip Neutralisation"
+       ],
+       "price": [
+        "₹15,000",
+        "₹15,000"
+       ],
+       "note": [
+        "काळसर छटा सौम्य करून उबदार रंगछटा.",
+        "Softens dark tones for a warmer finish."
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "PMU आयलायनर",
+      "PMU Eyeliner"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "Lash Line Enhancement",
+        "Lash Line Enhancement"
+       ],
+       "price": [
+        "₹7,500 पासून",
+        "From ₹7,500"
+       ],
+       "note": [
+        "पापण्या नैसर्गिकरीत्या भरदार दिसाव्यात म्हणून हलकी रेषा.",
+        "Subtle definition for naturally fuller-looking lashes."
+       ]
+      },
+      {
+       "name": [
+        "क्लासिक आयलायनर – वरची पापणी",
+        "Classic Eyeliner – Upper"
+       ],
+       "price": [
+        "₹10,000 पासून",
+        "From ₹10,000"
+       ],
+       "note": [
+        "वरच्या पापणीवर सुंदर रेखीव रेषा.",
+        "Elegant definition along the upper lash line."
+       ]
+      },
+      {
+       "name": [
+        "विंग्ड आयलायनर",
+        "Winged Eyeliner"
+       ],
+       "price": [
+        "₹13,000 पासून",
+        "From ₹13,000"
+       ],
+       "note": [
+        "डोळे रेखीव करणारा अचूक विंग.",
+        "A perfectly sculpted wing for defined eyes."
+       ]
+      },
+      {
+       "name": [
+        "खालचा आयलायनर",
+        "Lower Eyeliner"
+       ],
+       "price": [
+        "₹7,000 पासून",
+        "From ₹7,000"
+       ],
+       "note": [
+        "खालच्या पापणीला मऊ रेखीवपणा.",
+        "Soft definition for the lower lash line."
+       ]
+      },
+      {
+       "name": [
+        "वरचा व खालचा आयलायनर",
+        "Upper & Lower Eyeliner"
+       ],
+       "price": [
+        "₹16,000 पासून",
+        "From ₹16,000"
+       ],
+       "note": [
+        "सुंदर उठावदार डोळ्यांसाठी संतुलित रेषा.",
+        "Balanced definition for beautifully enhanced eyes."
+       ]
+      },
+      {
+       "name": [
+        "स्मोकी / शेडेड आयलायनर",
+        "Smokey / Shaded Eyeliner"
+       ],
+       "price": [
+        "₹15,000 पासून",
+        "From ₹15,000"
+       ],
+       "note": [
+        "स्मोकी आय इफेक्टसाठी मऊ शेडिंग.",
+        "Soft, blended shading for a smokey eye effect."
+       ]
+      },
+      {
+       "name": [
+        "आयलायनर करेक्शन",
+        "Eyeliner Correction"
+       ],
+       "price": [
+        "₹15,000 पासून",
+        "From ₹15,000"
+       ],
+       "note": [
+        "आधी गोंदलेला आयलायनर सुधारणे.",
+        "Refining and correcting previously tattooed eyeliner."
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "Scalp Micro-pigmentation",
+      "Scalp Micro-Pigmentation"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "Hairline Restoration",
+        "Hairline Restoration"
+       ],
+       "price": [
+        "₹10,000 पासून",
+        "From ₹10,000"
+       ],
+       "note": [
+        "नैसर्गिक हेअरलाइन रेखीव करणे.",
+        "Enhancing and redefining the natural hairline."
+       ]
+      },
+      {
+       "name": [
+        "Temple Filling",
+        "Temple Filling"
+       ],
+       "price": [
+        "₹10,000",
+        "₹10,000"
+       ],
+       "note": [
+        "कानशिलाजवळचे विरळ भाग भरणे.",
+        "Filling sparse areas around the temples."
+       ]
+      },
+      {
+       "name": [
+        "केस घनता वाढवणे",
+        "Hair Density Enhancement"
+       ],
+       "price": [
+        "₹18,000",
+        "₹18,000"
+       ],
+       "note": [
+        "भरदार, घनदाट केसांचा आभास.",
+        "Creating the appearance of fuller, denser hair."
+       ]
+      },
+      {
+       "name": [
+        "Crown Area Enhancement",
+        "Crown Area Enhancement"
+       ],
+       "price": [
+        "₹15,000",
+        "₹15,000"
+       ],
+       "note": [
+        "विरळ भागात दिसणारा स्काल्प झाकणे.",
+        "Camouflaging visible scalp in thinning areas."
+       ]
+      },
+      {
+       "name": [
+        "Scar Camouflage",
+        "Scar Camouflage"
+       ],
+       "price": [
+        "₹10,000",
+        "₹10,000"
+       ],
+       "note": [
+        "स्काल्पवरील व्रण नैसर्गिक दिसणाऱ्या पिगमेंटने मिसळवणे.",
+        "Blending visible scalp scars with natural-looking pigment."
+       ]
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "/img/microblading-c6d7.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/untitled-design-659e.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/72985b10-072e-460c-b228-765407a612aa-3f83.webp",
+     "alt": "pricing-image"
+    },
+    {
+     "src": "/img/a63eaacb-c094-4b52-80c5-5b7058a8a973-3627.webp",
+     "alt": "pricing-image"
+    }
+   ],
+   "details": [
+    {
+     "id": "microblading",
+     "title": [
+      "Microblading",
+      "Microblading"
+     ],
+     "text": [
+      "Microblading भरदार, रेखीव भुवयांसाठी केसांसारखे नैसर्गिक स्ट्रोक्स तयार करतं. सेमी-परमनंट असल्याने आकार आणि रंग आधी काळजीपूर्वक ठरवतो. प्रत्येक क्लायंटसाठी नवं सीलबंद सिंगल-यूज ब्लेड. परिणाम वेगवेगळे; टच-अप लागू शकतो.",
+      "Microblading creates natural, hair-like strokes to give fuller, well-defined brows. It is a semi-permanent treatment, so the shape and colour are planned carefully with you before starting. A new, sealed single-use blade is opened for every client, and we give clear aftercare guidance. Results vary, and touch-ups may be advised."
+     ]
+    },
+    {
+     "id": "nano-brows",
+     "title": [
+      "Nano Brows",
+      "Nano Brows"
+     ],
+     "text": [
+      "Nano Brows अतिबारीक कामाने खऱ्या केसांसारख्या रेखीव भुवया तयार करतात. चेहरा आणि नैसर्गिक वाढीनुसार आखणी. प्रत्येक क्लायंटसाठी नवं सीलबंद नीडल कार्ट्रिज.",
+      "Nano brows use ultra-fine detailing to create crisp, realistic, hair-like brows. The look is planned around your face shape and natural brow growth. Every client gets a fresh, sealed single-use needle cartridge, and we give aftercare advice. As with all PMU, results vary and are semi-permanent."
+     ]
+    },
+    {
+     "id": "ombre-brows",
+     "title": [
+      "Ombre Brows",
+      "Ombre Brows"
+     ],
+     "text": [
+      "Ombre Brows हलक्यापासून गडदाकडे जाणारं मऊ शेडिंग देतात, मेकअपसारखा लुक. स्ट्रोक्सपेक्षा सौम्य लुक आवडणाऱ्यांसाठी. आकार आणि शेड आधी ठरवतो.",
+      "Ombre brows give a soft, misty shading that fades gently from light to defined, creating a makeup-like finish. They suit those who prefer a softer look to hair-like strokes. The shape and shade are planned with you first, and the work area is cleaned and covered with fresh barrier protection before we begin."
+     ]
+    },
+    {
+     "id": "powder-brows",
+     "title": [
+      "Powder Brows",
+      "Powder Brows"
+     ],
+     "text": [
+      "Powder Brows पावडर मेकअपसारखा मऊ, एकसारखा रेखीव परिणाम देतात. बहुतेक त्वचांना योग्य; चेहरा आणि आवडत्या रंगानुसार. प्रशिक्षित व्यावसायिक नव्या ग्लोव्ह्जसह करतात.",
+      "Powder brows create an airbrushed, powdered effect for smooth, even definition, much like filled-in brow makeup. They suit most skin types and are planned around your face shape and your preferred colour. The semi-permanent treatment is done by trained professionals wearing fresh gloves, with clear aftercare guidance."
+     ]
+    },
+    {
+     "id": "combination-brows",
+     "title": [
+      "Combination Brows",
+      "Combination Brows"
+     ],
+     "text": [
+      "Combination Brows-मध्ये नैसर्गिक स्ट्रोक्स आणि मऊ शेडिंग एकत्र, भरदार रेखीव भुवया. बरं होण्याची प्रक्रिया आणि आफ्टरकेअर आधी समजावतो.",
+      "Combination brows blend natural hair strokes with soft shading for fuller, well-defined brows with depth. The look is planned with you around your face shape and brow growth. It is a semi-permanent treatment, and we explain healing and aftercare before you decide to go ahead."
+     ]
+    },
+    {
+     "id": "eyebrow-correction",
+     "title": [
+      "आयब्रो करेक्शन",
+      "Eyebrow Correction"
+     ],
+     "text": [
+      "जुन्या, असमान, राखाडी, लालसर किंवा न जुळणाऱ्या आयब्रो कामाने नाराज? करेक्शनने आकार आणि रंग सुधारायचा प्रयत्न होतो. आधी काळजीपूर्वक तपासणी; काय सुधारेल आणि काय नाही ते सांगतो.",
+      "Unhappy with old, uneven, grey, red or mismatched brow work? Eyebrow correction aims to improve the shape and tone of brows that were done earlier. A careful assessment comes first, because the result depends on the existing pigment. We explain what can and cannot be corrected before you decide, and guide you on aftercare."
+     ]
+    },
+    {
+     "id": "lip-tint",
+     "title": [
+      "Lip Tint",
+      "Lip Tint"
+     ],
+     "text": [
+      "PMU Lip Tint ओठांना ताज्या, नैसर्गिक लुकसाठी हलका रंग देतं. शेड त्वचेच्या रंग आणि आवडीनुसार. ओठ प्रत्येकीचे वेगळे बरे होतात, म्हणून आफ्टरकेअर आधी समजावतो.",
+      "PMU lip tint adds a soft colour for a fresh, natural look to the lips. The shade is chosen to suit your skin tone and preference. Because lips heal differently from person to person, we explain healing and aftercare clearly before we begin. Results vary from person to person."
+     ]
+    },
+    {
+     "id": "lip-blush",
+     "title": [
+      "Lip Blush",
+      "Lip Blush"
+     ],
+     "text": [
+      "Lip Blush ओठांना हलकी लाली देऊन नैसर्गिक रूप खुलवतं आणि असमान छटा सौम्य करतं. सेमी-परमनंट PMU ट्रीटमेंट; प्रत्येक क्लायंटसाठी सिंगल-यूज नीडल कार्ट्रिज.",
+      "Lip blush gives the lips a gentle flush of colour that brightens their natural appearance and softens uneven tones. It is a semi-permanent PMU treatment, with the shade planned around your skin tone. A single-use needle cartridge is used for every client, and we guide you on aftercare."
+     ]
+    },
+    {
+     "id": "lip-colour",
+     "title": [
+      "Lip Colour",
+      "Lip Colour"
+     ],
+     "text": [
+      "PMU Lip Colour गडद, टिकणारा रंग आणि रेखीवपणा देतो. शेड आणि आकार आधी तुमच्यासोबत ठरवतो. सेमी-परमनंट; परिणाम व्यक्तीनुसार.",
+      "PMU lip colour adds bold, lasting pigment with elegant definition for those who prefer richer lips. The shade and shape are planned with you before we begin. It is a semi-permanent treatment, and results vary from person to person."
+     ]
+    },
+    {
+     "id": "lip-liner",
+     "title": [
+      "Lip Liner",
+      "Lip Liner"
+     ],
+     "text": [
+      "PMU Lip Liner ओठांच्या कडांना स्वच्छ, रेखीव आकार देतो आणि आकार संतुलित करायला मदत करतो. बरं होण्याच्या काळातील काळजी सांगतो.",
+      "PMU lip liner gives clean, refined shaping to the outline of the lips for well-defined contours. It can also help balance the shape of the lips. The shade is chosen to suit you, and we give aftercare guidance for the healing period."
+     ]
+    },
+    {
+     "id": "lip-colour-correction",
+     "title": [
+      "Lip Colour Correction",
+      "Lip Colour Correction"
+     ],
+     "text": [
+      "Lip Colour Correction ओठांवरील असमान किंवा चट्टेदार रंग संतुलित करतं. परिणाम आधीच्या रंगावर अवलंबून, म्हणून आधी तपासतो.",
+      "Lip colour correction balances uneven or patchy tones on the lips for a more even, harmonious colour. The result depends on the existing colour of the lips, so we assess them first. The treatment is performed by trained professionals, with clear aftercare advice."
+     ]
+    },
+    {
+     "id": "dark-lip-neutralisation",
+     "title": [
+      "Dark Lip Neutralisation",
+      "Dark Lip Neutralisation"
+     ],
+     "text": [
+      "Dark Lip Neutralisation काळसर छटा सौम्य करून उबदार, नैसर्गिक रंगासाठी ओठ तयार करतं. पिगमेंटेशन किती खोल आहे यावर पद्धत ठरते. काय अपेक्षा ठेवावी ते प्रामाणिकपणे सांगतो; जास्त सेशन लागू शकतात.",
+      "Dark lip neutralisation softens dark tones on the lips and prepares them for a warmer, more natural-looking colour. The approach depends on how deep the pigmentation is, so a careful assessment comes first. We tell you honestly what to expect and guide you on aftercare. Results vary, and more than one session may be advised."
+     ]
+    },
+    {
+     "id": "lash-line-enhancement",
+     "title": [
+      "Lash Line Enhancement",
+      "Lash Line Enhancement"
+     ],
+     "text": [
+      "Lash Line Enhancement पापण्यांच्या रेषेवर हलकी रेखीवता देतं, आयलायनर न दिसता पापण्या भरदार दिसतात. डोळ्याजवळ असल्याने जागा काळजीपूर्वक स्वच्छ करतो आणि आफ्टरकेअर स्पष्ट सांगतो.",
+      "Lash line enhancement adds subtle definition along the lash line so the lashes look naturally fuller, without a visible line of eyeliner. It suits those who prefer a natural look. The semi-permanent treatment is planned around your eye shape, and because it is close to the eyes, the area is cleaned carefully and aftercare is explained clearly."
+     ]
+    },
+    {
+     "id": "classic-eyeliner-upper",
+     "title": [
+      "क्लासिक आयलायनर – वरची पापणी",
+      "Classic Eyeliner – Upper"
+     ],
+     "text": [
+      "क्लासिक अपर परमनंट आयलायनर वरच्या पापणीवर सुंदर रेखीव रेषा देतं. जाडी आणि फिनिश तुमच्यासोबत ठरवतो. सेमी-परमनंट.",
+      "Classic upper permanent eyeliner gives elegant definition along the upper lash line, so your eyes look defined from the moment you wake up. The thickness and finish are planned with you. It is semi-permanent and performed by trained professionals, with clear aftercare advice."
+     ]
+    },
+    {
+     "id": "winged-eyeliner",
+     "title": [
+      "विंग्ड आयलायनर",
+      "Winged Eyeliner"
+     ],
+     "text": [
+      "परमनंट विंग्ड आयलायनर डोळे उठावदार करणारा, रोज सारखाच आकाराचा विंग. लांबी आणि कोन डोळ्याच्या आकारानुसार.",
+      "Permanent winged eyeliner creates a sculpted wing that lifts and defines the eyes, with the same shape every day. The length and angle are planned carefully around your eye shape. The semi-permanent treatment is carried out carefully, with aftercare guidance for the healing period."
+     ]
+    },
+    {
+     "id": "lower-eyeliner",
+     "title": [
+      "खालचा आयलायनर",
+      "Lower Eyeliner"
+     ],
+     "text": [
+      "परमनंट लोअर आयलायनर खालच्या पापणीला मऊ रेखीवपणा देतं. डोळे नैसर्गिक दिसावेत म्हणून सहसा हलकी रेषा.",
+      "Permanent lower eyeliner adds soft definition to the lower lash line for a balanced, defined eye look. A light touch is usually chosen so that the eyes look natural. The semi-permanent treatment is planned with you and performed by trained professionals, who explain aftercare."
+     ]
+    },
+    {
+     "id": "upper-and-lower-eyeliner",
+     "title": [
+      "वरचा व खालचा आयलायनर",
+      "Upper & Lower Eyeliner"
+     ],
+     "text": [
+      "वरचा आणि खालचा परमनंट आयलायनर डोळ्याभोवती संतुलित रेखीवपणा. आकार आणि गडदपणा डोळ्याच्या आकारानुसार.",
+      "Upper and lower permanent eyeliner gives balanced definition all around the eyes for a beautifully enhanced look. The shape and intensity are planned with you based on your eye shape. The semi-permanent treatment is carried out by trained professionals, with clear aftercare guidance."
+     ]
+    },
+    {
+     "id": "smokey-shaded-eyeliner",
+     "title": [
+      "स्मोकी / शेडेड आयलायनर",
+      "Smokey / Shaded Eyeliner"
+     ],
+     "text": [
+      "स्मोकी किंवा शेडेड परमनंट आयलायनर मेकअपसारखा स्मोकी आय इफेक्ट देतं. शेडिंग किती हलकं किंवा गडद ते तुम्ही ठरवा; अपेक्षित लुक आधी दाखवतो.",
+      "Smokey or shaded permanent eyeliner uses soft, blended shading for a smokey-eye effect that looks like makeup. You can choose how subtle or bold the shading should be. The semi-permanent treatment is planned around your eye shape, and we show you the intended look before we begin."
+     ]
+    },
+    {
+     "id": "eyeliner-correction",
+     "title": [
+      "आयलायनर करेक्शन",
+      "Eyeliner Correction"
+     ],
+     "text": [
+      "आयलायनर करेक्शन आधी गोंदलेल्या असमान, फिकट किंवा न जुळणाऱ्या आयलायनरची सुधारणा करतं. आधी काळजीपूर्वक तपासणी; काय सुधारेल ते सांगतो.",
+      "Eyeliner correction refines and corrects eyeliner that was tattooed earlier, such as uneven lines or faded or mismatched colour. The result depends on the existing work, so a careful assessment comes first. We explain what can be improved before you decide, and give clear aftercare guidance."
+     ]
+    },
+    {
+     "id": "hairline-restoration",
+     "title": [
+      "Hairline Restoration",
+      "Hairline Restoration"
+     ],
+     "text": [
+      "Scalp Micro-pigmentation केसांसारखे बारीक ठिपके देऊन हेअरलाइन नैसर्गिक रेखीव करतं. मागे सरकलेल्या किंवा असमान हेअरलाइनसाठी. आधी सविस्तर कन्सल्टेशन. परिणाम वेगवेगळे.",
+      "Scalp micro-pigmentation can enhance and redefine a natural-looking hairline by adding tiny pigment dots that mimic the look of hair. It helps those with a receding or uneven hairline. A detailed consultation and a natural design come first, and aftercare is explained clearly. Results vary."
+     ]
+    },
+    {
+     "id": "temple-filling",
+     "title": [
+      "Temple Filling",
+      "Temple Filling"
+     ],
+     "text": [
+      "Temple Filling-मध्ये कानशिलाजवळचे विरळ भाग भरले जातात, केस एकसारखे दिसतात. रंग आणि रचना तुमच्या केसांशी जुळवतो. सिंगल-यूज नीडल कार्ट्रिज.",
+      "Temple filling uses scalp micro-pigmentation to fill sparse areas around the temples so that the hair looks more even and natural. The design and colour are matched to your existing hair. A single-use needle cartridge is used for every client, and we give clear aftercare guidance."
+     ]
+    },
+    {
+     "id": "hair-density-enhancement",
+     "title": [
+      "केस घनता वाढवणे",
+      "Hair Density Enhancement"
+     ],
+     "text": [
+      "विरळ भागांत बारीक ठिपके देऊन भरदार केसांचा आभास. नवीन केस येत नाहीत, पण दाट दिसू शकतात. किती सेशन लागतील ते कन्सल्टेशनमध्ये सांगतो.",
+      "Hair density enhancement creates the appearance of fuller, denser hair by adding tiny pigment dots across thinning areas. It does not grow new hair, but it can make the hair look thicker. A consultation comes first, and we explain how many sessions may be needed and how to care for the scalp afterwards."
+     ]
+    },
+    {
+     "id": "crown-area-enhancement",
+     "title": [
+      "Crown Area Enhancement",
+      "Crown Area Enhancement"
+     ],
+     "text": [
+      "क्राउनवरील विरळ भागातील दिसणारा स्काल्प झाकून केस सर्व बाजूंनी भरदार दिसतात. रंग आणि पॅटर्न नैसर्गिक केसांशी जुळवतो.",
+      "Crown area enhancement camouflages visible scalp in thinning areas at the crown so the hair looks fuller from every angle. The colour and pattern are matched to your natural hair. We explain how the result will look and guide you on aftercare. Results vary."
+     ]
+    },
+    {
+     "id": "scar-camouflage",
+     "title": [
+      "Scar Camouflage",
+      "Scar Camouflage"
+     ],
+     "text": [
+      "Scar Camouflage स्काल्पवरील व्रण आसपासच्या केसांत मिसळवतो, कमी दिसतात. परिणाम व्रणाच्या प्रकारावर अवलंबून.",
+      "Scar camouflage uses scalp micro-pigmentation to blend visible scalp scars with the surrounding natural hair so they are less noticeable. The result depends on the type of scar, so we assess it first. The treatment is performed carefully, with aftercare guidance."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     [
+      "दुखतं का?",
+      "Does it hurt?"
+     ],
+     [
+      "आधी नंबिंग क्रीम लावतो, त्यामुळे बहुतेकांना फक्त सौम्य त्रास जाणवतो.",
+      "A numbing cream is applied first, so most people feel only mild discomfort."
+     ]
+    ],
+    [
+     [
+      "किती दिवस टिकतं?",
+      "How long does it last?"
+     ],
+     [
+      "एकदम नाहीसं होत नाही. रंग हळूहळू फिकट होतो आणि १ ते २ वर्षांत बराच कमी होतो. हे त्वचा, ऊन आणि रोजच्या काळजीवर अवलंबून असतं. टच-अपमुळे रंग ताजा राहतो.",
+      "It does not disappear all at once. The colour starts fading slowly, and fades quite a lot over 1 to 2 years. This depends on your skin, sun exposure and daily care. A touch-up keeps the colour fresh."
+     ]
+    ],
+    [
+     [
+      "बरं व्हायला किती वेळ लागतो?",
+      "How long does healing take?"
+     ],
+     [
+      "साधारण एक आठवडा, कधी १० दिवसांपर्यंत. रंग आधी गडद दिसतो, मग सौम्य होतो. जागा स्वच्छ ठेवा, खाजवू किंवा खपली काढू नका आणि कडक ऊन टाळा.",
+      "Usually about a week, sometimes up to 10 days. The colour looks darker at first and then softens. Keep the area clean, do not scratch or peel it, and avoid strong sun."
+     ]
+    ],
+    [
+     [
+      "कोणी आधी डॉक्टरांचा सल्ला घ्यावा?",
+      "Who should check with a doctor first?"
+     ],
+     [
+      "गरोदर किंवा स्तनपान करणाऱ्या, मधुमेह किंवा त्वचा संसर्ग असलेल्या, रक्त पातळ करणारी औषधं घेणाऱ्या किंवा उठावदार व्रण येणाऱ्या महिलांनी.",
+      "Anyone who is pregnant or breastfeeding, has diabetes or a skin infection, takes blood-thinning medicine, or gets raised scars."
+     ]
+    ],
+    [
+     [
+      "कोणत्या आयब्रो स्टाइल निवडता येतात?",
+      "Which eyebrow styles can I choose?"
+     ],
+     [
+      "Microblading, Nano Brows, Ombre Brows, Powder Brows किंवा Combination Brows.",
+      "You can choose microblading, nano brows, ombre brows, powder brows or combination brows."
+     ]
+    ],
+    [
+     [
+      "जुने किंवा न जुळणारे आयब्रो टॅटू दुरुस्त होतात का?",
+      "Can old or mismatched brow tattoos be corrected?"
+     ],
+     [
+      "हो, आयब्रो करेक्शन करतो. आधी भुवया तपासतो आणि काय शक्य आहे ते सांगतो.",
+      "Yes, we offer eyebrow correction. We check your brows first and then tell you what is possible."
+     ]
+    ],
+    [
+     [
+      "काळे किंवा असमान ओठ सुधारता येतात का?",
+      "Can dark or uneven lips be improved?"
+     ],
+     [
+      "Lip Colour Correction आणि Dark Lip Neutralisation आहे, तसंच Lip Tint, Lip Blush आणि Lip Liner.",
+      "We offer lip colour correction and dark lip neutralisation, along with lip tint, lip blush and lip liner."
+     ]
+    ],
+    [
+     [
+      "विरळ केस किंवा स्काल्पवरील व्रणांसाठी उपयोग होतो का?",
+      "Can it help with thinning hair or scalp scars?"
+     ],
+     [
+      "Scalp Micro-pigmentation हेअरलाइन, कानशिलं, क्राउन, केस घनता आणि व्रण झाकण्यासाठी वापरतात. केस भरदार दिसतात पण नवीन केस येत नाहीत.",
+      "Scalp micro-pigmentation is used for the hairline, temples, crown, hair density and scar camouflage. It gives a fuller look but does not grow new hair."
+     ]
+    ],
+    [
+     [
+      "बुकिंग कसं करू?",
+      "How do I book?"
+     ],
+     [
+      "+91 94220 86335 वर कॉल किंवा WhatsApp करा.",
+      "Call or WhatsApp us on +91 94220 86335."
+     ]
+    ]
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "name": [
+    "ब्युटी ॲस्थेटिक्स कोर्स",
+    "Beauty Aesthetics Course"
+   ],
+   "fee": "₹20,000",
+   "duration": [
+    "कालावधी: ५ दिवस",
+    "Duration: 5 Days"
+   ],
+   "text": [
+    [
+     "प्रोफेशनल ब्युटी ॲस्थेटिक्स शिका.",
+     "Learn professional beauty aesthetics."
+    ],
+    [
+     "स्किन ॲनालिसिस, ॲडव्हान्स फेशियल तंत्र आणि प्रोफेशनल स्किन ट्रीटमेंट.",
+     "Covers skin analysis, advanced facial techniques and professional skin treatments."
+    ],
+    [
+     "त्वचा प्रकार, ट्रीटमेंट निवड आणि क्लायंट कन्सल्टेशन समजून घ्या.",
+     "Understand different skin types, treatment selection and client consultation."
+    ],
+    [
+     "आत्मविश्वासाने ब्युटी व ॲस्थेटिक सेवा देण्याचं प्रॅक्टिकल कौशल्य.",
+     "Develop practical skills to perform beauty and aesthetic services confidently."
+    ],
+    [
+     "ब्युटी क्षेत्रात करिअर करू इच्छिणाऱ्यांसाठी उत्तम.",
+     "Ideal for aspiring beauty professionals."
+    ]
+   ],
+   "points": [
+    [
+     "प्रॅक्टिकल प्रशिक्षण समाविष्ट",
+     "Practical Training Included"
+    ],
+    [
+     "हँड्स-ऑन प्रॅक्टिकल आणि लाईव्ह डेमो",
+     "Hands-on Practical Training & Live Demonstrations"
+    ],
+    [
+     "स्किन ॲनालिसिस आणि ट्रीटमेंट प्रोटोकॉल",
+     "Skin Analysis & Treatment Protocols"
+    ]
+   ]
+  },
+  {
+   "name": [
+    "फेशियल ट्रीटमेंट डिझायनिंग कोर्स",
+    "Facial Treatment Designing Course"
+   ],
+   "fee": "₹5,000",
+   "duration": [
+    "कालावधी: ३ दिवस",
+    "Duration: 3 Days"
+   ],
+   "text": [
+    [
+     "त्वचेच्या गरजेनुसार प्रोफेशनल फेशियल डिझाइन करायला शिका.",
+     "Learn to design professional facial treatments according to skin needs."
+    ],
+    [
+     "स्किन ॲनालिसिस, त्वचा प्रकार आणि सामान्य तक्रारी समजून घ्या.",
+     "Understand skin analysis, skin types and common skin concerns."
+    ],
+    [
+     "फेशियल प्रोटोकॉल, ट्रीटमेंट निवड आणि प्रॉडक्ट ज्ञान.",
+     "Learn facial protocols, treatment selection and product knowledge."
+    ],
+    [
+     "प्रोफेशनल फेशियल तंत्र आणि कस्टमायझेशन.",
+     "Explore professional facial techniques and treatment customisation."
+    ],
+    [
+     "क्लायंटसाठी वैयक्तिक फेशियल आखण्याचं कौशल्य.",
+     "Develop skills to plan personalised facial treatments for clients."
+    ]
+   ],
+   "points": [
+    [
+     "प्रॅक्टिकल प्रशिक्षण समाविष्ट",
+     "Practical Training Included"
+    ],
+    [
+     "हँड्स-ऑन फेशियल डेमो",
+     "Hands-on Facial Treatment Demonstrations"
+    ],
+    [
+     "स्किन ॲनालिसिस आणि वैयक्तिक फेशियल प्रोटोकॉल",
+     "Skin Analysis & Personalised Facial Protocols"
+    ]
+   ]
+  },
+  {
+   "name": [
+    "MASTER WAXOLOGY™ – प्रोफेशनल वॅक्सिंग स्पेशालिस्ट कोर्स",
+    "MASTER WAXOLOGY™ – Professional Waxing Specialist Course"
+   ],
+   "fee": "₹5,000",
+   "duration": [
+    "कालावधी: ५ दिवस",
+    "Duration: 5 days"
+   ],
+   "text": [
+    [
+     "सखोल हँड्स-ऑन प्रशिक्षणाने प्रोफेशनल वॅक्सिंगमध्ये प्राविण्य.",
+     "Master the art of professional waxing with comprehensive hands-on training."
+    ],
+    [
+     "प्रोफेशनल वॅक्सचे प्रकार आणि योग्य वापर.",
+     "Learn about different types of professional wax and their appropriate uses."
+    ],
+    [
+     "फेस आणि बॉडी वॅक्सिंग तंत्र, खास पद्धतींसह.",
+     "The course covers waxing techniques for the face and body, including specialised methods."
+    ],
+    [
+     "क्लायंट तयारी, स्वच्छता, सुरक्षा आणि प्रोफेशनल प्रोटोकॉल.",
+     "Understand client preparation, hygiene, safety, and professional waxing protocols."
+    ],
+    [
+     "गुळगुळीत, परिणामकारक सेवा देण्याचा आत्मविश्वास.",
+     "Develop confidence in delivering smooth, effective, and professional waxing services."
+    ]
+   ],
+   "points": [
+    [
+     "प्रोफेशनल वॅक्सिंग तंत्र",
+     "Professional Waxing Techniques"
+    ],
+    [
+     "हँड्स-ऑन प्रॅक्टिकल प्रशिक्षण",
+     "Hands-on Practical Training"
+    ],
+    [
+     "अनेक प्रकारचे वॅक्स आणि वापर",
+     "Multiple Wax Types & Applications"
+    ],
+    [
+     "स्वच्छता, सुरक्षा आणि वॅक्सपूर्व/नंतरची काळजी",
+     "Hygiene, Safety & Pre/Post Wax Care"
+    ]
+   ]
+  },
+  {
+   "name": [
+    "प्रोफेशनल आयब्रो डिझायनिंग कोर्स",
+    "Professional Eyebrow Designing Course"
+   ],
+   "fee": "₹5,000",
+   "duration": [
+    "कालावधी: ५ दिवस",
+    "Duration: 5 Days"
+   ],
+   "text": [
+    [
+     "प्रोफेशनल आयब्रो डिझायनिंग आणि शेपिंग शिका.",
+     "Master the art of professional eyebrow designing and shaping."
+    ],
+    [
+     "आयब्रो मॅपिंग, सिमेट्री आणि चेहऱ्यानुसार डिझाइन.",
+     "Learn eyebrow mapping, symmetry and face-shape-based designing."
+    ],
+    [
+     "प्रोफेशनल थ्रेडिंग आणि वॅक्सिंग तंत्र.",
+     "Explore professional eyebrow threading and waxing techniques."
+    ],
+    [
+     "ब्रो शेपिंग, अचूकता आणि कस्टम डिझाइन.",
+     "Understand brow shaping, precision and customised eyebrow designs."
+    ],
+    [
+     "वेगवेगळ्या क्लायंटसाठी परफेक्ट आकाराच्या भुवया घडवा.",
+     "Develop the skills to create perfectly shaped eyebrows for different clients."
+    ]
+   ],
+   "points": [
+    [
+     "प्रोफेशनल आयब्रो मॅपिंग आणि डिझायनिंग",
+     "Professional Eyebrow Mapping & Designing"
+    ],
+    [
+     "आयब्रो थ्रेडिंग आणि वॅक्सिंग तंत्र",
+     "Eyebrow Threading & Waxing Techniques"
+    ],
+    [
+     "ब्रो शेपिंग आणि सिमेट्री",
+     "Brow Shaping & Symmetry"
+    ],
+    [
+     "हँड्स-ऑन प्रॅक्टिकल प्रशिक्षण",
+     "Hands-on Practical Training"
+    ]
+   ]
+  },
+  {
+   "name": [
+    "हेअर केमिकल ट्रीटमेंट्स कोर्स",
+    "Hair Chemical Treatments Course"
+   ],
+   "fee": "₹15,000",
+   "duration": [
+    "कालावधी: ५ दिवस",
+    "Duration: 5 days"
+   ],
+   "text": [
+    [
+     "संरचित प्रशिक्षणाने हेअर केमिकल ट्रीटमेंटचं प्रोफेशनल कौशल्य.",
+     "Develop professional skills in hair chemical treatments through structured training."
+    ],
+    [
+     "केसांची रचना, हेअर ॲनालिसिस आणि केमिकल प्रोसेसिंगची मूलतत्त्वं.",
+     "Learn the fundamentals of hair structure, hair analysis, and chemical processing."
+    ],
+    [
+     "प्रोफेशनल हेअर केमिकल प्रॉडक्ट्स आणि वापर.",
+     "Understand professional hair chemical products and their applications."
+    ],
+    [
+     "स्मूदनिंग, स्ट्रेटनिंग, रिबॉन्डिंग आणि इतर तंत्रं.",
+     "Explore hair-smoothing, straightening, rebonding, and other chemical treatment techniques."
+    ],
+    [
+     "सुरक्षित वापर, केस तपासणी आणि आवश्यक खबरदारी.",
+     "Learn safe application methods, hair assessment, and essential precautions."
+    ]
+   ],
+   "points": [
+    [
+     "केसांची रचना आणि केमिकल ॲनालिसिस",
+     "Hair Structure & Chemical Analysis"
+    ],
+    [
+     "प्रोफेशनल केमिकल ट्रीटमेंट तंत्र",
+     "Professional Chemical Treatment Techniques"
+    ],
+    [
+     "स्मूदनिंग, स्ट्रेटनिंग आणि रिबॉन्डिंग",
+     "Smoothening, Straightening & Rebonding"
+    ],
+    [
+     "हँड्स-ऑन प्रॅक्टिकल प्रशिक्षण",
+     "Hands-on Practical Training"
+    ]
+   ]
+  },
+  {
+   "name": [
+    "PMU कोर्स",
+    "PMU Course"
+   ],
+   "fee": "₹25,000",
+   "duration": [
+    "कालावधी: ५ दिवस",
+    "Duration: 5 days"
+   ],
+   "text": [
+    [
+     "हँड्स-ऑन प्रशिक्षणासह परमनंट मेकअप (PMU) शिका.",
+     "Learn permanent makeup (PMU) with hands-on training."
+    ],
+    [
+     "मशीनने आयब्रो PMU आणि Microblading.",
+     "Eyebrow PMU using machine, and microblading."
+    ],
+    [
+     "Lip Blushing.",
+     "Lip blushing."
+    ],
+    [
+     "स्किन ॲनालिसिस, रंग व पिगमेंट निवड आणि सुरक्षित प्रक्रिया.",
+     "Skin analysis, colour and pigment choice, and safe procedure."
+    ]
+   ],
+   "points": [
+    [
+     "आयब्रो PMU – मशीन आणि Microblading",
+     "Eyebrow PMU – Machine & Microblading"
+    ],
+    [
+     "Lip Blushing",
+     "Lip Blushing"
+    ],
+    [
+     "हँड्स-ऑन प्रॅक्टिकल प्रशिक्षण",
+     "Hands-on Practical Training"
+    ]
+   ]
+  }
+ ],
+ "courseFaqs": [
+  [
+   [
+    "नवीन व्यक्ती कोर्सला येऊ शकते का?",
+    "Can a beginner join?"
+   ],
+   [
+    "हो. अनुभवाची गरज नाही.",
+    "Yes. No experience needed."
+   ]
+  ],
+  [
+   [
+    "सर्टिफिकेट मिळेल का?",
+    "Will I get a certificate?"
+   ],
+   [
+    "हो, दीपा भागवत, संध्यादीप यांच्याकडून.",
+    "Yes, from Deepaa Bhagwat, Sandhyadeep."
+   ]
+  ],
+  [
+   [
+    "एका बॅचमध्ये किती विद्यार्थी असतात?",
+    "How many students are in a batch?"
+   ],
+   [
+    "जास्तीत जास्त २०.",
+    "Maximum 20."
+   ]
+  ],
+  [
+   [
+    "प्रॅक्टिकल प्रशिक्षण असतं का?",
+    "Is practical training included?"
+   ],
+   [
+    "हो, प्रत्येक कोर्समध्ये प्रॅक्टिकल आहे.",
+    "Yes, every course has hands-on practice."
+   ]
+  ],
+  [
+   [
+    "पुढच्या बॅचला प्रवेश कसा घेऊ?",
+    "How do I join the next batch?"
+   ],
+   [
+    "9422086335 वर WhatsApp करा.",
+    "Message us on WhatsApp 9422086335."
+   ]
+  ],
+  [
+   [
+    "क्लास कुठे होतात?",
+    "Where are the classes held?"
+   ],
+   [
+    "संध्यादीप, 5595, सांगळे गल्ली, नालेगाव रोड, अहमदनगर (अहिल्यानगर).",
+    "At Sandhyadeep, 5595, Sangale Galli, Nalegaon Road, Ahmednagar (Ahilyanagar)."
+   ]
+  ],
+  [
+   [
+    "कोर्स फी किती आहे?",
+    "What are the course fees?"
+   ],
+   [
+    "₹5,000 ते ₹25,000. प्रत्येक फी वर दिली आहे.",
+    "From ₹5,000 to ₹25,000. Each fee is listed above."
+   ]
+  ]
+ ],
+ "goodToKnow": [
+  [
+   "कोण येऊ शकतं: नवीन शिकणारे येऊ शकतात. आधीचा अनुभव आवश्यक नाही.",
+   "Who can join: Beginners are welcome. No earlier experience needed."
+  ],
+  [
+   "सर्टिफिकेट: दीपा भागवत, संध्यादीप यांचं सर्टिफिकेट.",
+   "Certificate: You receive a certificate from Deepaa Bhagwat, Sandhyadeep."
+  ],
+  [
+   "बॅच: छोट्या बॅच, जास्तीत जास्त २० विद्यार्थी.",
+   "Batch size: Small batches, maximum 20 students."
+  ],
+  [
+   "प्रशिक्षक: दीपा भागवत, ब्युटी व ॲस्थेटिक्समध्ये ३५+ वर्षे. CIDESCO आंतरराष्ट्रीय डिप्लोमा (ब्युटी थेरपी, मीडिया मेक-अप). २२ वर्षे ABTC परीक्षक आणि National Assessor, B&WSSC. Advance PRO Semi-Permanent Make Up (SPMU) कोर्स, ४८ तास, Naturopathy Touch, दुबई (2026). संध्यादीप, १९९३ पासून.",
+   "Your trainer: Deepaa Bhagwat, 35+ years in beauty and aesthetics. CIDESCO international diplomas (Beauty Therapy, Media Make-up). ABTC examiner for 22 years and National Assessor, B&WSSC. Advance PRO Semi-Permanent Make Up (SPMU) course, 48 hours, Naturopathy Touch, Dubai (2026). Sandhyadeep, since 1993."
+  ]
+ ],
+ "faqs": [
+  [
+   [
+    "अहिल्यानगर (अहमदनगर) मध्ये संध्यादीप ब्युटी पार्लर कुठे आहे?",
+    "Where is Sandhyadeep Beauty Parlour located in Ahilyanagar (Ahmednagar)?"
+   ],
+   [
+    "संध्यादीप ब्युटी पार्लर अहिल्यानगर (पूर्वीचं अहमदनगर), महाराष्ट्र येथे आहे. १९९३ मध्ये दीपा भागवत यांनी स्थापन केलेलं संध्यादीप ब्युटी सेवा, ॲडव्हान्स स्किन आणि ॲस्थेटिक ट्रीटमेंट, हेअर केअर, मेकअप आणि परमनंट मेकअप (PMU) सेवा देतं.",
+    "Sandhyadeep Beauty Parlour is located in Ahilyanagar (formerly Ahmednagar), Maharashtra. Established in 1993 by Deepaa Bhagwat, Sandhyadeep offers professional beauty services, advanced skin and aesthetic treatments, hair care, makeup and Permanent Makeup (PMU) services."
+   ]
+  ],
+  [
+   [
+    "संध्यादीपमध्ये कोणत्या ब्युटी आणि सलून सेवा मिळतात?",
+    "What Beauty and Salon Services Does Sandhyadeep Offer in Ahilyanagar?"
+   ],
+   [
+    "संध्यादीपमध्ये फेशियल, स्किनकेअर, बॉडी वॅक्सिंग, आयब्रो थ्रेडिंग, ब्लीचिंग, हेअर केअर, पार्टी मेकअप आणि खास ब्युटी ट्रीटमेंट मिळतात. वैयक्तिक लक्ष, स्वच्छता आणि दर्जेदार काळजी यावर भर.",
+    "Sandhyadeep Beauty Parlour offers a comprehensive range of professional beauty services in Ahilyanagar, including facials, skincare, body waxing, eyebrow threading, bleaching, hair care, party makeup and specialised beauty treatments. We focus on personalised services, professional hygiene and quality care to enhance your natural beauty."
+   ]
+  ],
+  [
+   [
+    "कोणत्या ॲडव्हान्स स्किन आणि ॲस्थेटिक ट्रीटमेंट आहेत?",
+    "What Advanced Skin and Aesthetic Treatments Are Available at Sandhyadeep?"
+   ],
+   [
+    "Medi-Facial, Hydra Facial, Dermaplaning, Chemical Peel, Carbon Peel, ॲक्ने ट्रीटमेंट, स्किन रिज्युव्हिनेशन आणि रेडिओ फ्रिक्वेन्सीने Skin Tightening. त्वचा तपासून ट्रीटमेंट निवडली जाते.",
+    "Sandhyadeep specialises in advanced skin and aesthetic treatments in Ahilyanagar, including Medi-Facials, HydraFacial, dermaplaning, chemical peels, carbon peel, acne treatments, skin rejuvenation and skin tightening using Radio Frequency technology. Treatments are selected according to individual skin type, concerns and requirements following a professional skin assessment."
+   ]
+  ],
+  [
+   [
+    "प्रोफेशनल फेशियल आणि Medi-Facial मिळतात का?",
+    "Does Sandhyadeep Offer Professional Facials and Medi-Facials in Ahilyanagar?"
+   ],
+   [
+    "हो. प्रोफेशनल फेशियल, ॲडव्हान्स फेशियल, Medi-Facial, Hydra Facial आणि कोरियन स्किनकेअर ट्रीटमेंट. त्वचा प्रकार, स्थिती आणि उद्देशानुसार निवड.",
+    "Yes. Sandhyadeep offers professional facials, advanced facials, Medi-Facials, HydraFacial and Korean skincare treatments in Ahilyanagar. Each facial treatment is selected according to individual skin type, skin condition and skincare goals to improve hydration, skin texture and overall skin radiance."
+   ]
+  ],
+  [
+   [
+    "पिंपल्स ट्रीटमेंट आणि स्किन रिज्युव्हिनेशन कुठे मिळेल?",
+    "Where Can I Get Professional Acne Treatment and Skin Rejuvenation in Ahilyanagar?"
+   ],
+   [
+    "पिंपल्स, पिगमेंटेशन, असमान पोत, निस्तेजपणा आणि इतर तक्रारींसाठी संध्यादीपमध्ये प्रोफेशनल ट्रीटमेंट आहेत: ॲक्ने केअर, Chemical Peel, Carbon Peel, Dermaplaning. त्वचा तपासून योग्य ट्रीटमेंट ठरते.",
+    "Sandhyadeep provides professional skin treatments for acne, pigmentation, uneven skin texture, dullness and other common skin concerns. Available treatments include acne care, chemical peels, carbon peel, dermaplaning and skin rejuvenation procedures. A professional skin assessment helps determine the most suitable treatment according to individual skin needs."
+   ]
+  ],
+  [
+   [
+    "कोणत्या हेअर केअर आणि हेअर ट्रीटमेंट आहेत?",
+    "What Professional Hair Care and Hair Treatments Are Available at Sandhyadeep?"
+   ],
+   [
+    "शॅम्पू-कंडिशनिंग, केसांचं पोषण, अँटी-डँड्रफ आणि खास हेअर केअर. केस आणि स्काल्पच्या गरजेनुसार.",
+    "Sandhyadeep offers professional hair care services in Ahilyanagar, including shampoo and conditioning, hair nourishment, anti-dandruff treatments and specialised hair care solutions. Our services are designed to maintain healthy-looking, manageable and well-conditioned hair according to individual hair and scalp requirements."
+   ]
+  ],
+  [
+   [
+    "कोणत्या परमनंट मेकअप (PMU) सेवा आहेत?",
+    "What Permanent Makeup (PMU) Services Are Available at Sandhyadeep?"
+   ],
+   [
+    "मशीन आयब्रो PMU, Powder Brows, Ombre Brows, Microblading, Lip Blushing, परमनंट Lip Colour आणि Lip Neutralisation.",
+    "Sandhyadeep specialises in professional Permanent Makeup (PMU) services, including machine-based eyebrow PMU, powder brows, ombré brows, microblading, lip blushing, permanent lip colour and lip neutralisation. These specialised cosmetic procedures are designed to enhance natural facial features with carefully selected techniques and pigments."
+   ]
+  ],
+  [
+   [
+    "आयब्रो Microblading आणि परमनंट Lip Blush करता का?",
+    "Does Sandhyadeep Offer Eyebrow Microblading and Permanent Lip Blush Treatment?"
+   ],
+   [
+    "हो. Microblading, मशीन PMU आयब्रो, Nano Blading, Powder आणि Ombre Brows; तसंच परमनंट Lip Blush आणि Lip Neutralisation. प्रत्येक प्रक्रिया कन्सल्टेशनने सुरू होते.",
+    "Yes. Sandhyadeep offers eyebrow microblading, machine-based PMU eyebrows, nano blading, powder brows and ombré brows. We also provide permanent lip blush and lip neutralisation treatments. Each procedure begins with a consultation to understand the client’s requirements, lip or eyebrow condition and desired results."
+   ]
+  ],
+  [
+   [
+    "बॉडी वॅक्सिंग आणि हेअर रिमूव्हल सेवा कोणत्या?",
+    "What Professional Body Waxing and Hair Removal Services Are Available in Ahilyanagar?"
+   ],
+   [
+    "फुल बॉडी, फुल लेग, हाफ लेग, अंडरआर्म, फेस, आयब्रो आणि बिकिनी वॅक्सिंग. रिका, ब्राझिलियन स्ट्रिपलेस, क्रीम, शुगर आणि कोरियन जेल वॅक्स. स्वच्छता आणि वॅक्सपूर्व व नंतरच्या काळजीला प्राधान्य.",
+    "Sandhyadeep offers professional body waxing and hair removal services, including full body waxing, full leg waxing, half leg waxing, underarm waxing, facial waxing, eyebrow waxing and bikini waxing. Wax options include Rica wax, Brazilian stripless wax, cream wax, sugar wax and Korean gel wax. Professional hygiene and appropriate pre- and post-wax care are prioritised."
+   ]
+  ],
+  [
+   [
+    "अपॉइंटमेंट कशी बुक करू?",
+    "How Can I Book an Appointment at Sandhyadeep Beauty Parlour in Ahilyanagar?"
+   ],
+   [
+    "WhatsApp, फोन किंवा वेबसाइटवरून बुक करा. खास स्किन ट्रीटमेंट, परमनंट मेकअप (PMU) आणि इतर प्रोफेशनल सेवांसाठी आधी बुकिंग करा.",
+    "Booking an appointment at Sandhyadeep Beauty Parlour is easy. You can contact us through WhatsApp, phone or our official website to schedule your preferred beauty service or aesthetic treatment. Advance booking is recommended for specialised skin treatments, Permanent Makeup (PMU), and other professional services."
+   ]
+  ],
+  [
+   [
+    "ब्युटी आणि ॲस्थेटिक ट्रीटमेंटसाठी संध्यादीप का निवडावं?",
+    "Why Choose Sandhyadeep Beauty Parlour for Professional Beauty and Aesthetic Treatments?"
+   ],
+   [
+    "१९९३ मध्ये दीपा भागवत यांनी स्थापन केलेल्या संध्यादीपकडे ब्युटी, कॉस्मेटोलॉजी आणि ॲस्थेटिक्सचा तीन दशकांहून अधिक अनुभव आहे. प्रोफेशनल ज्ञान, वैयक्तिक लक्ष, स्वच्छता आणि सतत शिकणं यांतून दर्जेदार सेवा.",
+    "Established in 1993 by Deepaa Bhagwat, Sandhyadeep Beauty Parlour brings over three decades of professional experience in beauty, cosmetology and aesthetics. With expertise in advanced skin treatments, hair care, professional makeup and Permanent Makeup (PMU), Sandhyadeep combines professional knowledge, personalised attention, hygiene and continuous learning to deliver quality beauty services in Ahilyanagar, Maharashtra."
+   ]
+  ]
+ ],
+ "hygiene": [
+  [
+   "आमचे स्वच्छता आणि सुरक्षा नियम",
+   "Our Hygiene & Safety Standards in Ahmednagar (Ahilyanagar)"
+  ],
+  [
+   "प्रत्येक ट्रीटमेंटमध्ये तुमची सुरक्षा सर्वात आधी. आम्ही काय पाळतो ते इथे आहे:",
+   "Your safety comes first in every treatment at Sandhyadeep Beauty Parlour. Here is what we follow, so you know what to expect when you visit:"
+  ],
+  [
+   "साधनं आणि उपकरणं प्रत्येक क्लायंटनंतर स्वच्छ आणि निर्जंतुक केली जातात.",
+   "Tools and equipment are cleaned and sanitised between clients."
+  ],
+  [
+   "वॅक्स स्पॅच्युला, ॲप्लिकेटर, ब्लेड, नीडल कार्ट्रिज आणि ग्लोव्ह्ज अशा सिंगल-यूज वस्तू एकदाच वापरून टाकतो.",
+   "Items meant for single use, such as wax spatulas, applicators, blades, needle cartridges and gloves, are used once and then discarded."
+  ],
+  [
+   "ट्रीटमेंट बेड आणि कामाची जागा प्रत्येक वेळी स्वच्छ; नवे टॉवेल किंवा लिनन.",
+   "Treatment beds and work areas are cleaned between clients, and fresh towels or linen are used."
+  ],
+  [
+   "टीम हात धुते किंवा सॅनिटाइझ करते आणि गरजेच्या ट्रीटमेंटसाठी नवे ग्लोव्ह्ज घालते.",
+   "Our team washes or sanitises their hands and wears fresh gloves for treatments that need them."
+  ],
+  [
+   "पील, हेअर कलर, वॅक्सिंग, Micro-needling आणि PMU आधी त्वचा, ॲलर्जी आणि आरोग्याबद्दल विचारतो; पॅच टेस्ट सुचवू शकतो.",
+   "Before treatments such as peels, hair colour, waxing, micro-needling and PMU, we ask about your skin, allergies and health, and may advise a patch test."
+  ],
+  [
+   "प्रक्रिया, अपेक्षा आणि आफ्टरकेअर आधी समजावतो, मग तुम्ही ठरवा.",
+   "We explain the process, what to expect and the aftercare before you decide to go ahead."
+  ],
+  [
+   "३५+ वर्षांचा अनुभव असलेल्या संस्थापकांच्या नेतृत्वाखाली प्रशिक्षित व्यावसायिक ट्रीटमेंट करतात.",
+   "Treatments are carried out by trained professionals, led by our founder, who has over 35 years of experience."
+  ],
+  [
+   "त्वचेची तक्रार, ॲलर्जी किंवा गरोदरपण असल्यास अपॉइंटमेंटआधी सांगा, म्हणजे ट्रीटमेंट योग्य आहे का ते सांगता येईल.",
+   "If you have a skin condition or an allergy, or if you are pregnant, please tell us before your appointment so we can advise whether a treatment is suitable for you."
+  ]
+ ],
+ "stories": [
+  [
+   "Hiya V",
+   "I had a step with layer cut at Sandhyadeep Beauty Parlour and it was the best, my hair are looking perfect. I come here since last 2 years and have a beautiful haircut each time."
+  ],
+  [
+   "Priya M",
+   "Recently I visit this parlour and it was a really good experience. Deepa Bhagavat mam herself attended me and gave me really good tips about hair care. The ambiance of the parlour was also very relaxing and inviting. Overall, I had a great experience and would highly recommend this beauty parlour to anyone looking for quality beauty services."
+  ],
+  [
+   "Shamim H",
+   "Very nice experiance with sandhyadeep I did my hydra facial treatment very happy staff is also good and caring best parlour in ahilyanagar I am very thankful madam and staff ☺️"
+  ],
+  [
+   "Pragati G",
+   "Very satisfied vith my haircut and hairstyle. Amazing Service and very polite staff I highly recommend Sandyadeep to anyone looking for excellent services and a touch of pampering!"
+  ],
+  [
+   "Kalyani S",
+   "Recently I visited sandhyadeep beauty parlour for facial my all over experience was outstanding. The staff here is friendly and very cooperative . Had good experience. Thank u ."
+  ],
+  [
+   "Prerana N",
+   "All services given here are very very satisfactory. Deepa mam is punctual and very friendly with the clients. Staff is also very good . parlour is always updated with advance techniques. Thank you 😊"
+  ],
+  [
+   "Prerana Jhala",
+   "Recently got hair treatment done at Sandhyadeep and had an amazing experience. The entire procedure and after care was explained before starting the treatment. The staff is very professional and soft spoken.\nThe treatment overall is worth every penny.\nThank you so much to team Sandhyadeep."
+  ],
+  [
+   "Sanober Shaikh",
+   "I recently tried the facial and dend treatment at Sandhyadeep and it was fantastic! My skin feel fresh, glowing and visible brighter. The staff was professional and attentive, ensuring a relaxing experience with high quality products. I highly recommend Sandhyadeep for anyone looking for effective and rejuvenating skin care treatments!\nThank you team Sandhyadeep.."
+  ]
+ ],
+ "certificates": [
+  {
+   "src": "/img/certificate-cidesco-beauty-therapy-1999-d542.webp",
+   "alt": "Deepaa Bhagwat certificate - cidesco beauty therapy 1999"
+  },
+  {
+   "src": "/img/certificate-cidesco-media-makeup-2017-ed61.webp",
+   "alt": "Deepaa Bhagwat certificate - cidesco media makeup 2017"
+  },
+  {
+   "src": "/img/certificate-london-beauty-therapy-1997-a37e.webp",
+   "alt": "Deepaa Bhagwat certificate - london beauty therapy 1997"
+  },
+  {
+   "src": "/img/certificate-cosmoprof-makeup-2016-3766.webp",
+   "alt": "Deepaa Bhagwat certificate - cosmoprof makeup 2016"
+  },
+  {
+   "src": "/img/certificate-dubai-spmu-2026-beef.webp",
+   "alt": "Deepaa Bhagwat certificate - dubai spmu 2026"
+  },
+  {
+   "src": "/img/certificate-i2can-cosmetology-trichology-2024-b0a1.webp",
+   "alt": "Deepaa Bhagwat certificate - i2can cosmetology trichology 2024"
+  },
+  {
+   "src": "/img/certificate-national-assessor-skin-2026-130a.webp",
+   "alt": "Deepaa Bhagwat certificate - national assessor skin 2026"
+  },
+  {
+   "src": "/img/certificate-abtc-life-member-1995-8196.webp",
+   "alt": "Deepaa Bhagwat certificate - abtc life member 1995"
+  },
+  {
+   "src": "/img/certificate-maharashtra-board-beauty-culture-2fa4.webp",
+   "alt": "Deepaa Bhagwat certificate - maharashtra board beauty culture"
+  },
+  {
+   "src": "/img/certificate-svj-bridal-hairstyling-2014-f573.webp",
+   "alt": "Deepaa Bhagwat certificate - svj bridal hairstyling 2014"
+  },
+  {
+   "src": "/img/certificate-svj-hairstyling-2015-769f.webp",
+   "alt": "Deepaa Bhagwat certificate - svj hairstyling 2015"
+  },
+  {
+   "src": "/img/certificate-angatarang-makeup-designer-2006-c9c9.webp",
+   "alt": "Deepaa Bhagwat certificate - angatarang makeup designer 2006"
+  }
+ ],
+ "aboutPhotos": [
+  {
+   "src": "/img/deepaa-bhagwat-sandhyadeep-trust-9984.webp",
+   "alt": "Deepaa Bhagwat, founder of Sandhyadeep Beauty Parlour, smiling in a purple saree"
+  },
+  {
+   "src": "/img/graduation-optimized-2c5b.webp",
+   "alt": "Students of our beauty academy at their course graduation"
+  },
+  {
+   "src": "/img/img-7289-scaled-1-d631.webp",
+   "alt": "Smiling woman in a pink saree holding an award and a framed certificate"
+  },
+  {
+   "src": "/img/20220828-171031-original-486f.webp",
+   "alt": ""
+  },
+  {
+   "src": "/img/img-4541-ff5a.webp",
+   "alt": "Old photo of a woman giving a facial while another woman watches"
+  },
+  {
+   "src": "/img/img-0508-1-scaled-1-32d5.webp",
+   "alt": "Group of women in black blazers posing together on a red carpet"
+  },
+  {
+   "src": "/img/35fcfc5f-a94a-4f12-8f37-9087f3a13ef1-df2b.webp",
+   "alt": ""
+  }
+ ],
+ "gallery": [
+  {
+   "title": [
+    "केस",
+    "Hair"
+   ],
+   "photos": [
+    {
+     "src": "/img/c07a4d3e-b635-4315-835b-c73aa2929e00-56f9.webp",
+     "alt": ""
+    },
+    {
+     "src": "/img/20201124-201820-scaled-1-edbf.webp",
+     "alt": ""
+    },
+    {
+     "src": "/img/af660053-cd41-46dd-8f7f-813169a4668a-535-000000130-c6a6.webp",
+     "alt": ""
+    },
+    {
+     "src": "/img/50028f65-2d42-40a5-8329-1f3b95bb0e9d-535-00000010a-774e.webp",
+     "alt": ""
+    },
+    {
+     "src": "/img/bdcbcad7-e2f0-4adc-a759-1bea76770c19-535-000000167-d19d.webp",
+     "alt": ""
+    },
+    {
+     "src": "/img/img-4913-scaled-e1745090298196-cd60.webp",
+     "alt": ""
+    },
+    {
+     "src": "/img/8a94fc33-0202-43e0-a2a9-6deec1f63ed2-2-65a4.webp",
+     "alt": ""
+    },
+    {
+     "src": "/img/cymera-20191031-203154-2-9188.webp",
+     "alt": ""
+    },
+    {
+     "src": "/img/78ee62a6-e600-4428-a983-7f57cc8eaf01-d60f.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "title": [
+    "त्वचा ट्रीटमेंट",
+    "Skin treatments"
+   ],
+   "photos": [
+    {
+     "src": "/img/img-1335-scaled-e1745090018177-c938.webp",
+     "alt": ""
+    },
+    {
+     "src": "/img/ee4ca21b-047c-4577-b913-7670820e89a0-e174507631292-f22c.webp",
+     "alt": ""
+    },
+    {
+     "src": "/img/img-7358-90aa.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "title": [
+    "आयब्रो व परमनंट मेकअप",
+    "Eyebrows and permanent makeup"
+   ],
+   "photos": [
+    {
+     "src": "/img/img-5022-df11.webp",
+     "alt": ""
+    },
+    {
+     "src": "/img/photo-output-8c2a.webp",
+     "alt": ""
+    },
+    {
+     "src": "/img/img-2107-scaled-e1745090453681-c47f.webp",
+     "alt": ""
+    }
+   ]
+  },
+  {
+   "title": [
+    "विद्यार्थी व इन्स्टिट्यूट",
+    "Students and institute"
+   ],
+   "photos": [
+    {
+     "src": "/img/sandhyadeep-beauty-academy-student-certification-a-dfa8.webp",
+     "alt": "Students of Sandhyadeep Beauty Academy holding their course certificates at a certification ceremony in Ahilyanagar"
+    },
+    {
+     "src": "/img/img-0193-scaled-e1745090365598-ec00.webp",
+     "alt": "Workshop hall with a banner and people taking photos on their phones"
+    },
+    {
+     "src": "/img/img-9088-scaled-1-7417.webp",
+     "alt": "Close-up of a woman getting eye makeup done"
+    },
+    {
+     "src": "/img/05133a6f-1c58-472c-b6f6-9c9ef9f85f0e-e857.webp",
+     "alt": "Woman getting a treatment in a salon, with certificates on the wall"
+    },
+    {
+     "src": "/img/35fcfc5f-a94a-4f12-8f37-9087f3a13ef1-1-91dd.webp",
+     "alt": "Woman having makeup applied, with a banner behind her"
+    },
+    {
+     "src": "/img/img-7294-scaled-1-759c.webp",
+     "alt": "Therapist giving a facial to a woman lying on a bed in a salon"
+    },
+    {
+     "src": "/img/img-0508-1-scaled-1-32d5.webp",
+     "alt": "Group of women in black blazers posing together on a red carpet"
+    },
+    {
+     "src": "/img/img-1335-scaled-e1745090018177-c938.webp",
+     "alt": "Two women in protective glasses giving a laser treatment to a client"
+    },
+    {
+     "src": "/img/img-7116-1-scaled-1-9bbd.webp",
+     "alt": "Group of women posing together in a salon training room"
+    },
+    {
+     "src": "/img/img-6477-scaled-1-9fb0.webp",
+     "alt": "Trainees seated in a circle in a workshop hall wearing yellow stoles"
+    },
+    {
+     "src": "/img/img-6321-scaled-1-4ff7.webp",
+     "alt": "Small group in white coats standing in a hall near a training banner"
+    },
+    {
+     "src": "/img/img-6265-1-scaled-1-c6c7.webp",
+     "alt": "Group in white coats standing around a demo table in a training hall"
+    },
+    {
+     "src": "/img/img-6264-1-scaled-1-d81a.webp",
+     "alt": "Group in white coats standing in a hall near a purple-draped table"
+    },
+    {
+     "src": "/img/img-6405-scaled-1-e00f.webp",
+     "alt": "Women seated around a white table in a meeting hall"
+    },
+    {
+     "src": "/img/img-6272-scaled-1-917e.webp",
+     "alt": "Two women seated at a purple-draped table in a hall"
+    },
+    {
+     "src": "/img/img-6734-scaled-1-b180.webp",
+     "alt": "Trainees seated in rows in a hall facing a workshop stage"
+    },
+    {
+     "src": "/img/img-6690-scaled-1-f5f1.webp",
+     "alt": "Woman lying on a bed for a skin treatment demo at a workshop"
+    },
+    {
+     "src": "/img/img-6796-scaled-1-c50c.webp",
+     "alt": "Woman lying down for a treatment while a trainer works, workshop banner behind"
+    },
+    {
+     "src": "/img/img-6829-scaled-1-c766.webp",
+     "alt": "Table with framed certificates and a purple cloth, with workshop banner"
+    },
+    {
+     "src": "/img/img-6784-scaled-1-a393.webp",
+     "alt": "Trainees seated in a hall facing a skin workshop banner"
+    },
+    {
+     "src": "/img/img-7008-0a20.webp",
+     "alt": "Group of women holding certificates in front of a workshop banner"
+    },
+    {
+     "src": "/img/img-6493-scaled-1-4de2.webp",
+     "alt": "Trainees in white coats seated on chairs and floor watching a demo"
+    },
+    {
+     "src": "/img/img-6533-scaled-1-99ea.webp",
+     "alt": "Trainees in white coats gathered around a trainer in a workshop hall"
+    },
+    {
+     "src": "/img/img-6596-scaled-1-e9c2.webp",
+     "alt": "Therapist in pink gloves treating a woman's face with a handheld device"
+    },
+    {
+     "src": "/img/img-6608-scaled-1-d1b7.webp",
+     "alt": "Therapist using a pen-style device on a client's face during a demo"
+    },
+    {
+     "src": "/img/img-6450-scaled-1-aa18.webp",
+     "alt": "Trainees in white coats seated in a hall facing a workshop banner"
+    },
+    {
+     "src": "/img/img-6678-scaled-1-0314.webp",
+     "alt": "Woman lying on a bed for a skin treatment demo, with workshop banner behind"
+    },
+    {
+     "src": "/img/img-6675-scaled-1-4130.webp",
+     "alt": "Trainees seated in a hall at a skin workshop"
+    },
+    {
+     "src": "/img/img-6674-scaled-1-1d8f.webp",
+     "alt": "Trainees seated and watching a demo at a workshop"
+    },
+    {
+     "src": "/img/img-6659-scaled-1-9223.webp",
+     "alt": "Trainer in a white coat demonstrating a machine treatment on a seated woman"
+    },
+    {
+     "src": "/img/img-6637-scaled-1-ade8.webp",
+     "alt": "Therapists in white coats treating a client during a workshop demo"
+    },
+    {
+     "src": "/img/img-6620-scaled-1-c710.webp",
+     "alt": "Group in white coats gathered around a trainer during a demo"
+    },
+    {
+     "src": "/img/img-6463-scaled-1-415b.webp",
+     "alt": "Trainees in white coats crowded around a client during a demo"
+    },
+    {
+     "src": "/img/img-6607-scaled-1-3ae3.webp",
+     "alt": "Two therapists in pink gloves giving a facial to a client"
+    },
+    {
+     "src": "/img/img-6601-scaled-1-bef2.webp",
+     "alt": "Close-up of a gloved hand using a device on a woman's face"
+    },
+    {
+     "src": "/img/img-6298-scaled-1-39af.webp",
+     "alt": "Skin workshop banner with a table covered in purple cloth"
+    },
+    {
+     "src": "/img/img-6488-scaled-1-33a2.webp",
+     "alt": "Trainees seated around a demo bed at a workshop, with banner behind"
+    },
+    {
+     "src": "/img/img-6464-scaled-1-7cb6.webp",
+     "alt": "Trainees gathered around a client lying down during a demo"
+    },
+    {
+     "src": "/img/img-3700-scaled-1-268a.webp",
+     "alt": "Large group of women holding certificates in a training hall"
+    },
+    {
+     "src": "/img/img-3588-scaled-1-c84c.webp",
+     "alt": "Woman in a red dress standing beside a ring light and a whiteboard"
+    },
+    {
+     "src": "/img/fb-img-1582304305100-91f7.webp",
+     "alt": "Makeup artist with glasses applying makeup on a young woman"
+    }
+   ]
+  }
+ ]
+}
