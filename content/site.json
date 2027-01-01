@@ -1470,7 +1470,10 @@
         "Seanergy Peel",
         "Seanergy Peel"
        ],
-       "price": "",
+       "price": [
+        "₹3,000",
+        "₹3,000"
+       ],
        "note": ""
       },
       {
@@ -1478,7 +1481,10 @@
         "AHA Peel",
         "AHA Peel"
        ],
-       "price": "",
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
        "note": ""
       },
       {
@@ -1486,7 +1492,10 @@
         "BHA Peel",
         "BHA Peel"
        ],
-       "price": "",
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
        "note": ""
       },
       {
@@ -1494,7 +1503,10 @@
         "Glycolic Acid Peel",
         "Glycolic Acid Peel"
        ],
-       "price": "",
+       "price": [
+        "₹1,500",
+        "₹1,500"
+       ],
        "note": ""
       }
      ]
