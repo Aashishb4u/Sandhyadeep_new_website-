@@ -3,6 +3,9 @@ name: Deploy to VPS
 on:
   push:
     branches: [main]
+  # Daily rebuild at 10:05 India time, so scheduled blog posts appear on their date.
+  schedule:
+    - cron: '35 4 * * *'
 
 permissions:
   contents: read
