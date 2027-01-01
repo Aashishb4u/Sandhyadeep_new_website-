@@ -536,7 +536,10 @@
       "हँड पॉलिशिंग",
       "Hand Polishing"
      ],
-     "text": ""
+     "text": [
+      "हँड पॉलिशिंगमध्ये हातांवरची मृत त्वचा हळुवारपणे काढली जाते. हात मऊ, गुळगुळीत आणि ताजेतवाने होतात.",
+      "Hand polishing gently exfoliates the hands to remove dead skin and leaves them soft, smooth and fresh."
+     ]
     },
     {
      "id": "back-polishing",
@@ -544,7 +547,10 @@
       "बॅक पॉलिशिंग",
       "Back Polishing"
      ],
-     "text": ""
+     "text": [
+      "बॅक पॉलिशिंगमध्ये पाठीवरची मृत त्वचा काढून पाठ स्वच्छ केली जाते. त्वचा गुळगुळीत आणि तजेलदार दिसते. लग्न किंवा कार्यक्रमाआधी छान.",
+      "Back polishing exfoliates and cleanses the back, leaving the skin smooth and radiant, lovely before a wedding or function."
+     ]
     }
    ],
    "faqs": [
@@ -2655,7 +2661,10 @@
       "हेअर वॉश व डीप कंडिशनिंग",
       "Hair Wash with Deep Conditioning"
      ],
-     "text": ""
+     "text": [
+      "सौम्य हेअर वॉश आणि त्यानंतर डीप कंडिशनिंग. केस मऊ, गुळगुळीत आणि सांभाळायला सोपे होतात.",
+      "A gentle hair wash followed by deep conditioning, for soft, smooth and manageable hair."
+     ]
     },
     {
      "id": "anti-dandruff-treatment",
@@ -2751,7 +2760,10 @@
       "५ हेअर शिमर्स",
       "5 Hair Shimmers"
      ],
-     "text": ""
+     "text": [
+      "पार्टी आणि कार्यक्रमांसाठी पाच शिमर स्ट्रँड्स तुमच्या हेअरस्टाइलला थोडी चमक देतात.",
+      "Five shimmer strands add a little sparkle to your hairstyle for parties and functions."
+     ]
     },
     {
      "id": "hair-colour",

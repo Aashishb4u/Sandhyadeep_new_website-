@@ -57,7 +57,7 @@ export default async function Home({ params }) {
     </section>
     <section className="spa"><Head title={t(T.reviews)} /><Reviews lang={lang} /></section>
     <section><Head title={t(T.courses)} />
-      <ul className="list panel">{COURSES.map((c, i) => (<li key={c.name[1]}><Link href={`/${lang}/courses/#course-${i + 1}`}><span>{t(c.name)}<small>{t(c.duration)}</small></span><b>{c.fee}</b></Link></li>))}</ul>
+      <ul className="capsules">{COURSES.map((c, i) => (<li key={c.name[1]}><Link href={`/${lang}/courses/#course-${i + 1}`}><span>{t(c.name)}<small>{t(c.duration)}</small></span><b>{c.fee}</b></Link></li>))}</ul>
       <Button alt href={`/${lang}/courses/`}>{t(T.all)}</Button>
     </section>
     <section><Head title={t(T.latest)} /><PostCards posts={postsIn(lang).slice(0, 3)} /></section>

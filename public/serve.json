@@ -1,3 +1,23 @@
 {
-  "redirects": [{ "source": "/courses", "destination": "/mr/courses/", "type": 301 }]
+  "redirects": [
+    { "source": "/treatment-directory", "destination": "/mr/services/", "type": 301 },
+    { "source": "/pricing", "destination": "/mr/services/", "type": 301 },
+    { "source": "/beauty", "destination": "/mr/services/beauty/", "type": 301 },
+    { "source": "/waxing", "destination": "/mr/services/waxing/", "type": 301 },
+    { "source": "/aesthetic", "destination": "/mr/services/aesthetics/", "type": 301 },
+    { "source": "/skin", "destination": "/mr/services/aesthetics/", "type": 301 },
+    { "source": "/hair", "destination": "/mr/services/hair/", "type": 301 },
+    { "source": "/make-up", "destination": "/mr/services/makeup/", "type": 301 },
+    { "source": "/permanent-makeup-pmu", "destination": "/mr/services/pmu/", "type": 301 },
+    { "source": "/courses", "destination": "/mr/courses/", "type": 301 },
+    { "source": "/institute", "destination": "/mr/courses/", "type": 301 },
+    { "source": "/gallery", "destination": "/mr/gallery/", "type": 301 },
+    { "source": "/about-sandhyadeep", "destination": "/mr/about/", "type": 301 },
+    { "source": "/contacts", "destination": "/mr/contact/", "type": 301 },
+    { "source": "/faqs", "destination": "/mr/contact/", "type": 301 },
+    { "source": "/review", "destination": "/mr/", "type": 301 },
+    { "source": "/all-blogs", "destination": "/mr/blog/", "type": 301 },
+    { "source": "/blogs-marathi", "destination": "/mr/blog/", "type": 301 },
+    { "source": "/blogs-english", "destination": "/en/blog/", "type": 301 }
+  ]
 }
