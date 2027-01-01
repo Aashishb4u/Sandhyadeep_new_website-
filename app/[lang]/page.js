@@ -20,7 +20,7 @@ const OFFERS = [
     terms: [['फक्त पहिल्यांदा येणाऱ्या क्लायंटसाठी', 'Valid for first-time clients only'], ['कोणत्याही पेड ब्युटी ट्रीटमेंट किंवा सेवेसोबत', 'Applicable with any paid beauty treatment or service'], ['इतर ऑफरसोबत लागू नाही', 'Cannot be combined with any other offer']] },
   { title: ['तुमचा वाढदिवस, आमची भेट', 'Your Birthday, Our Treat'],
     text: ['दरवर्षी वाढदिवसाला फेस डी-टॅन, Hydra Facial, डी-टॅन हँड वॅक्स, डी-टॅन फुल लेग वॅक्स आणि हेअर स्पा यांच्या एकत्र पॅकेजवर ५०% सूट, शिवाय हेअरकट आणि आयब्रो थ्रेडिंग मोफत.', 'Every year on your birthday, enjoy 50% off one package: Face De-Tan, Hydra Facial, De-Tan Hands Wax, De-Tan Full Leg Wax and Hair Spa together, plus a free haircut and eyebrow threading.'],
-    terms: [['वर्षातून एकदा', 'Valid once every year'], ['वाढदिवसापासून फक्त 7 दिवस', 'Valid for 7 days, starting on your birthday'], ['पाचही ट्रीटमेंट एकाच भेटीत, त्याऐवजी दुसरी ट्रीटमेंट घेता येणार नाही', 'All 5 treatments in one visit, they cannot be exchanged for others'], ['जन्मतारीख दाखवणारं ओळखपत्र आवश्यक', 'A valid ID proof showing date of birth is required'], ['इतर ऑफरसोबत लागू नाही', 'Cannot be combined with any other offer']] },
+    terms: [['वर्षातून एकदा', 'Valid once every year'], ['वाढदिवसाच्या 4 दिवस आधीपासून 3 दिवस नंतरपर्यंत', 'Valid from 4 days before your birthday to 3 days after it'], ['पाचही ट्रीटमेंट एकाच भेटीत, त्याऐवजी दुसरी ट्रीटमेंट घेता येणार नाही', 'All 5 treatments in one visit, they cannot be exchanged for others'], ['जन्मतारीख दाखवणारं ओळखपत्र आवश्यक', 'A valid ID proof showing date of birth is required'], ['इतर ऑफरसोबत लागू नाही', 'Cannot be combined with any other offer']] },
 ];
 
 export default async function Home({ params }) {
