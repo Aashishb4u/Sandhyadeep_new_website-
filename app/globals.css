@@ -66,3 +66,8 @@ section{padding:56px 6vw;scroll-margin-top:60px}
   .actions a,.actions a+a{background:var(--orange)}
   .actions a+a{border-left:1px solid #fff}
 }
+/* Avoid large solid blocks at top and bottom: slim lines only. */
+.banner{background:none;color:var(--pink);height:auto;padding:52px 16px 20px;border-top:8px solid var(--pink)}
+.banner h1{font-size:36px}
+.strip{height:14px;font-size:0}
+@media (max-width:860px){.banner{border-top:0;padding-top:32px}.actions a{padding:11px}}
