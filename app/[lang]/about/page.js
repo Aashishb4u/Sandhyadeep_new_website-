@@ -1,5 +1,5 @@
 import { LANGS, T, meta, SITE, pick } from '@/lib/data';
-import { Banner, Head, Ticks } from '@/components/ui';
+import { Banner, Head, Ticks, Fold } from '@/components/ui';
 import Photos from '@/components/Photos';
 export const dynamicParams = false;
 export const generateStaticParams = () => LANGS.map((lang) => ({ lang }));
@@ -13,12 +13,18 @@ const STORY = [
   ['ब्युटी आणि ॲस्थेटिक्समध्ये ३५ वर्षांहून अधिक आणि संध्यादीपमधून ३३ वर्षांहून अधिक काळ विश्वास जपत दीपा भागवत यांनी प्रतिष्ठा मिळवली आहे. १५ हून अधिक देशांच्या भेटींमधून जागतिक तंत्रांची ओळख झाली आहे. ॲडव्हान्स स्किन ट्रीटमेंट, Medi-Facial, कोरियन स्किनकेअर, परमनंट मेकअप, आयब्रो Microblading आणि Lip Blush ही त्यांची खासियत.', 'With more than 35 years of experience in the beauty and aesthetics industry and over 33 years of building trust through Sandhyadeep, Deepaa Bhagwat has established a respected reputation in professional beauty care. Her journey includes 4 international diplomas and exposure to global beauty techniques gained during visits to over 15 countries. She specialises in advanced skin treatments, medi-facials, Korean skincare, permanent makeup (PMU), eyebrow microblading, lip blush and professional beauty services.'],
 ];
 
+// Headings for STORY paragraphs 2 to 5, which open on a click.
+const MORE = [['आमच्या सेवा', 'What we offer'], ['शिक्षण आणि अनुभव', 'Training and experience'], ['सौंदर्याबद्दल आमचा विचार', 'What beauty means to us'], ['जागतिक ओळख आणि खासियत', 'Global exposure and specialities']];
+const FACTS = [['३५+', 'वर्षांचा अनुभव', '35+', 'years of experience'], ['४', 'आंतरराष्ट्रीय डिप्लोमा', '4', 'international diplomas'], ['१५+', 'देशांना भेटी', '15+', 'countries visited'], ['२२', 'वर्षे ABTC परीक्षक', '22', 'years as ABTC Examiner']];
+
 export default async function About({ params }) {
   const { lang } = await params; const t = (v) => pick(lang, v);
   const [first, ...rest] = SITE.aboutPhotos;
   return (<>
     <Banner title={t(T.about)} />
-    <section className="bio"><img className="pic" src={first.src} alt={first.alt} /><div><Head title={t(T.owner)} sub={t(T.ownerRole)} />{STORY.map((p) => <p key={p[1]} className="para">{t(p)}</p>)}</div></section>
+    <section className="bio"><img className="pic" src={first.src} alt={first.alt} /><div><Head title={t(T.owner)} sub={t(T.ownerRole)} /><p className="para">{t(STORY[0])}</p>
+      <ul className="facts">{FACTS.map(([a, b, c, d]) => <li key={d}><b>{t([a, c])}</b>{t([b, d])}</li>)}</ul></div>
+      <div className="folds two asks">{STORY.slice(1).map((p, i) => <Fold key={p[1]} title={t(MORE[i])}>{t(p)}</Fold>)}</div></section>
     <section><Head title={t(['शिक्षण आणि प्रमाणपत्रं', 'Certificates & qualifications'])} /><div className="panel"><Ticks items={SITE.qualifications} /></div>
       <Photos lang={lang} photos={SITE.certificates} label={t(['प्रमाणपत्र', 'Certificate'])} className="whole" /></section>
     <section><Head title={t(['पुरस्कार आणि आठवणी', 'Awards & achievements'])} /><Photos lang={lang} photos={rest} label={t(['पुरस्कार आणि आठवणी', 'Awards & achievements'])} /></section>
