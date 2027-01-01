@@ -30,6 +30,8 @@ jobs:
           install -m 600 /dev/null ~/.ssh/deploy_key
           printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
           printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          # A connection from a GitHub runner to the VPS can time out, so retry.
+          printf 'ConnectTimeout 20\nConnectionAttempts 5\n' > ~/.ssh/config
           # No --delete: files that exist only on the server (.env, uploads) stay.
           rsync -az --exclude='.git/' --exclude='.github/' --exclude='.env*' \
             -e "ssh -i ~/.ssh/deploy_key -p $PORT" \
