@@ -22,6 +22,6 @@ export default async function About({ params }) {
     <section><Head title={t(['शिक्षण आणि प्रमाणपत्रं', 'Certificates & qualifications'])} /><div className="panel"><Ticks items={SITE.qualifications} /></div>
       <Photos lang={lang} photos={SITE.certificates} label={t(['प्रमाणपत्र', 'Certificate'])} className="whole" /></section>
     <section><Head title={t(['पुरस्कार आणि आठवणी', 'Awards & achievements'])} /><Photos lang={lang} photos={rest} label={t(['पुरस्कार आणि आठवणी', 'Awards & achievements'])} /></section>
-    <section><Head title={t(['क्लायंट्सचे अनुभव', 'Stories of transformation'])} /><div className="stories">{SITE.stories.map(([who, text]) => <blockquote key={who} className="card pad"><p className="quote">“{text}”</p><p><b>{who}</b></p></blockquote>)}</div></section>
+    <section><Head title={t(['क्लायंट्सचे अनुभव', 'Stories of transformation'])} /><div className="stories">{SITE.stories.map(([who, text]) => <blockquote key={who} className="card pad"><p>“{text}”</p><p><b>{who}</b></p></blockquote>)}</div></section>
   </>);
 }

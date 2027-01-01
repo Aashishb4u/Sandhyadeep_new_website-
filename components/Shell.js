@@ -29,11 +29,11 @@ export default function Shell({ lang, children }) {
       <a className="skip" href="#main">{t(T.skip)}</a>
       <header className="top">
         <button className="burger" aria-label={t(T.menu)} aria-expanded={open} onClick={() => setOpen(!open)}><Icon name={open ? 'close' : 'menu'} /></button>
-        <Link href={`/${lang}/`} className="logo"><img src={LOGO} alt={t(T.brand)} /></Link>
+        <Link href={`/${lang}/`} className="logo"><img src={LOGO} alt={t(T.brand)} /><small>{t(T.slogan)}</small></Link>
         {langSwitch}
       </header>
       <aside className="side" onClick={(e) => e.target.closest('a') && setOpen(false)}>
-        <Link href={`/${lang}/`} className="logo big"><img src={LOGO} alt={t(T.brand)} /><small>{t(T.tag)}</small></Link>
+        <Link href={`/${lang}/`} className="logo big"><img src={LOGO} alt={t(T.brand)} /><small>{t(T.slogan)}</small></Link>
         <nav>{MENU.map(([slug, label]) => {
           const href = `/${lang}/${slug ? slug + '/' : ''}`;
           return <Link key={slug} href={href} className={isOn(slug, href) ? 'on' : ''} aria-current={path === href ? 'page' : undefined}>{t(label)}</Link>;
