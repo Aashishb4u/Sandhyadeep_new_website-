@@ -16,7 +16,7 @@ const OFFERS = [
     text: ['पहिल्यांदा येताय? कोणत्याही पेड ब्युटी ट्रीटमेंट किंवा सेवेसोबत आयब्रो शेपिंग मोफत.', 'Visiting us for the first time? Enjoy a complimentary eyebrow shaping with any paid beauty treatment or service.'],
     terms: [['फक्त पहिल्यांदा येणाऱ्या क्लायंटसाठी', 'Valid for first-time clients only'], ['कोणत्याही पेड ब्युटी ट्रीटमेंट किंवा सेवेसोबत', 'Applicable with any paid beauty treatment or service'], ['इतर ऑफरसोबत लागू नाही', 'Cannot be combined with any other offer']] },
   { title: ['तुमचा वाढदिवस, आमची भेट', 'Your Birthday, Our Treat'],
-    text: ['दरवर्षी वाढदिवसाला फेस डी-टॅन, हायड्रा फेशियल, डी-टॅन हँड वॅक्स, डी-टॅन फुल लेग वॅक्स आणि हेअर स्पावर ५०% सूट, शिवाय हेअरकट आणि आयब्रो शेपिंग मोफत.', 'Every year on your birthday, enjoy 50% off on Face De-Tan, Hydra Facial, De-Tan Hands Wax, De-Tan Full Leg Wax and Hair Spa, plus a free haircut and eyebrow shaping.'],
+    text: ['दरवर्षी वाढदिवसाला फेस डी-टॅन, Hydra Facial, डी-टॅन हँड वॅक्स, डी-टॅन फुल लेग वॅक्स आणि हेअर स्पावर ५०% सूट, शिवाय हेअरकट आणि आयब्रो शेपिंग मोफत.', 'Every year on your birthday, enjoy 50% off on Face De-Tan, Hydra Facial, De-Tan Hands Wax, De-Tan Full Leg Wax and Hair Spa, plus a free haircut and eyebrow shaping.'],
     terms: [['वर्षातून एकदा', 'Valid once every year'], ['फक्त क्लायंटच्या वाढदिवसाच्या महिन्यात', "Valid only during the client's birthday month"], ['जन्मतारीख दाखवणारं ओळखपत्र आवश्यक', 'A valid ID proof showing date of birth is required'], ['इतर ऑफरसोबत लागू नाही', 'Cannot be combined with any other offer']] },
 ];
 

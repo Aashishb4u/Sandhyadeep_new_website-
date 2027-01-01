@@ -405,7 +405,7 @@
       "Skin Analysis"
      ],
      "text": [
-      "संध्यादीपमधील ॲडव्हान्स AI स्किन ॲनालायझरने त्वचेची गरज जाणून घ्या. सुरकुत्या, पिगमेंटेशन, पोअर्स, बारीक रेषा, पोत आणि ओलावा अशा दिसणाऱ्या तक्रारींचं विश्लेषण होतं. त्वचेची स्थिती समजून योग्य ट्रीटमेंट निवडायला सविस्तर तपासणी मदत करते. AI स्किन ॲनालिसिस सर्वांसाठी पूर्णपणे मोफत आहे, ट्रीटमेंट घेण्याचं बंधन नाही.",
+      "संध्यादीपमधील ॲडव्हान्स AI Skin Analyzer-ने त्वचेची गरज जाणून घ्या. सुरकुत्या, पिगमेंटेशन, पोअर्स, बारीक रेषा, पोत आणि ओलावा अशा दिसणाऱ्या तक्रारींचं विश्लेषण होतं. त्वचेची स्थिती समजून योग्य ट्रीटमेंट निवडायला सविस्तर तपासणी मदत करते. AI Skin Analysis सर्वांसाठी पूर्णपणे मोफत आहे, ट्रीटमेंट घेण्याचं बंधन नाही.",
       "Discover your skin’s needs with our advanced AI Skin Analyzer at Sandhyadeep Beauty Parlour. This technology analyses visible skin concerns such as wrinkles, pigmentation, pores, fine lines, skin texture and hydration levels. Get a detailed skin assessment to help understand your skin condition and choose suitable skincare treatments. AI Skin Analysis is absolutely FREE for everyone, with no obligation to book a treatment. Visit Sandhyadeep for a personalised skin assessment using AI-based skin analysis technology."
      ]
     },
@@ -482,7 +482,7 @@
       "Skin Whitening Treatments"
      ],
      "text": [
-      "चेहरा, हात, पाय, अंडरआर्म, डोळ्याखाली आणि फुल बॉडीचा रंग उजळ व एकसारखा दिसायला मदत. फेस, हँड, लेग, फुल बॉडी व्हायटनिंग आणि फूट ब्लीच; अंडरआर्म आणि डोळ्याखालचं व्हायटनिंग केमिकल पीलने. त्वचा तपासून उपचार ठरतात; परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार. आधी त्वचेची संवेदनशीलता विचारतो.",
+      "चेहरा, हात, पाय, अंडरआर्म, डोळ्याखाली आणि फुल बॉडीचा रंग उजळ व एकसारखा दिसायला मदत. फेस, हँड, लेग, फुल बॉडी व्हायटनिंग आणि फूट ब्लीच; अंडरआर्म आणि डोळ्याखालचं व्हायटनिंग Chemical Peel-ने. त्वचा तपासून उपचार ठरतात; परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार. आधी त्वचेची संवेदनशीलता विचारतो.",
       "Our skin whitening treatments help brighten and even out the look of the face, hands, legs, underarms, under-eyes and full body. We offer whitening for the face, hands, legs and full body, plus foot bleach, and underarm and under-eye whitening are done with a chemical peel, to address tan, dullness and darker patches. Each treatment is planned after checking your skin, and results vary with skin type and the number of sessions. We discuss your skin and any sensitivities first, so the right product is chosen for you."
      ]
     },
@@ -1127,7 +1127,7 @@
      "items": [
       {
        "name": [
-        "डर्माप्लानिंग",
+        "Dermaplaning",
         "Dermaplaning"
        ],
        "price": [
@@ -1141,7 +1141,7 @@
       },
       {
        "name": [
-        "हायड्रा फेशियल",
+        "Hydra Facial",
         "Hydra-Facial"
        ],
        "price": [
@@ -1155,7 +1155,7 @@
       },
       {
        "name": [
-        "कोलेजन फेशियल",
+        "Collagen फेशियल",
         "Collagen Facial"
        ],
        "price": [
@@ -1169,7 +1169,7 @@
       },
       {
        "name": [
-        "मेसो फेशियल",
+        "Meso फेशियल",
         "Meso Facial"
        ],
        "price": [
@@ -1183,7 +1183,7 @@
       },
       {
        "name": [
-        "कार्बन पील फेशियल",
+        "Carbon Peel फेशियल",
         "Carbon Peel Facial"
        ],
        "price": [
@@ -1197,7 +1197,7 @@
       },
       {
        "name": [
-        "बीबी ग्लो फेशियल",
+        "BB Glow फेशियल",
         "BB Glow Facial"
        ],
        "price": [
@@ -1211,7 +1211,7 @@
       },
       {
        "name": [
-        "४ लेयर फेशियल",
+        "4 Layer फेशियल",
         "4 Layer Facial"
        ],
        "price": [
@@ -1225,7 +1225,7 @@
       },
       {
        "name": [
-        "कोरियन ग्लास फेशियल",
+        "Korean Glass फेशियल",
         "Korean Glass Facial"
        ],
        "price": [
@@ -1239,7 +1239,7 @@
       },
       {
        "name": [
-        "राईस वॉटर फेशियल",
+        "Rice Water फेशियल",
         "Rice Water Facial"
        ],
        "price": [
@@ -1276,7 +1276,7 @@
       },
       {
        "name": [
-        "डायमंड डर्मा अब्रेजन",
+        "Diamond Derma Abrasion",
         "Diamond Derma Abrasion"
        ],
        "price": [
@@ -1290,7 +1290,7 @@
       },
       {
        "name": [
-        "मायक्रो डर्मा अब्रेजन",
+        "Micro Derma Abrasion",
         "Micro Derma Abrasion"
        ],
        "price": [
@@ -1304,7 +1304,7 @@
       },
       {
        "name": [
-        "फायब्रो-ब्लास्ट ट्रीटमेंट",
+        "Fibro-Blast ट्रीटमेंट",
         "Fibro-Blast Treatment"
        ],
        "price": [
@@ -1318,7 +1318,7 @@
       },
       {
        "name": [
-        "सिल्क-कोलेजन थ्रेड / पॅच",
+        "Silk-Collagen Thread / Patch",
         "Silk-Collagen Thread / Patch"
        ],
        "price": [
@@ -1332,7 +1332,7 @@
       },
       {
        "name": [
-        "मायक्रो-नीडलिंग",
+        "Micro-needling",
         "Micro-needling"
        ],
        "price": [
@@ -1346,7 +1346,7 @@
       },
       {
        "name": [
-        "RF स्किन टाईटनिंग",
+        "RF Skin Tightening",
         "RF Skin Tightening"
        ],
        "price": [
@@ -1360,7 +1360,7 @@
       },
       {
        "name": [
-        "हायड्रा क्लीन-अप",
+        "Hydra Clean-up",
         "Hydra Clean-up"
        ],
        "price": [
@@ -1383,7 +1383,7 @@
      "items": [
       {
        "name": [
-        "ॲक्ने क्लिअर",
+        "Acne Clear",
         "Acne Clear"
        ],
        "price": [
@@ -1411,7 +1411,7 @@
       },
       {
        "name": [
-        "पार्टी ग्लो",
+        "Party Glow",
         "Party Glow"
        ],
        "price": [
@@ -1425,7 +1425,7 @@
       },
       {
        "name": [
-        "फ्रेश ग्लो",
+        "Fresh Glow",
         "Fresh Glow"
        ],
        "price": [
@@ -1518,7 +1518,7 @@
       },
       {
        "name": [
-        "मेलाझ्मा ट्रीटमेंट",
+        "Melasma ट्रीटमेंट",
         "Melasma Treatment"
        ],
        "price": [
@@ -1526,7 +1526,7 @@
         "₹2,000"
        ],
        "note": [
-        "मेलाझ्माचे चट्टे फिकट करायला मदत",
+        "Melasma-चे चट्टे फिकट करायला मदत",
         "Helps lighten melasma patches"
        ]
       },
@@ -1694,66 +1694,66 @@
     {
      "id": "dermaplaning",
      "title": [
-      "डर्माप्लानिंग",
+      "Dermaplaning",
       "Dermaplaning"
      ],
      "text": [
-      "डर्माप्लानिंग मृत त्वचेचा वरचा थर आणि बारीक लव सौम्यपणे काढतं, त्वचा गुळगुळीत आणि उजळ होते. झटपट, शस्त्रक्रियेविना. प्रत्येक क्लायंटसाठी नवं सिंगल-यूज ब्लेड आणि आफ्टरकेअर सल्ला. सगळ्यांना योग्य नसतं, म्हणून आधी त्वचा तपासतो.",
+      "Dermaplaning मृत त्वचेचा वरचा थर आणि बारीक लव सौम्यपणे काढतं, त्वचा गुळगुळीत आणि उजळ होते. झटपट, शस्त्रक्रियेविना. प्रत्येक क्लायंटसाठी नवं सिंगल-यूज ब्लेड आणि आफ्टरकेअर सल्ला. सगळ्यांना योग्य नसतं, म्हणून आधी त्वचा तपासतो.",
       "Dermaplaning gently exfoliates the top layer of dead skin and removes fine peach fuzz, leaving the skin smooth, bright and ready for makeup or skincare. It is a quick, non-invasive treatment, popular before events and as a glow-boosting add-on to facials. A fresh, single-use blade is used for every client, and we advise suitable aftercare. It is not suitable for everyone, so we assess your skin first."
      ]
     },
     {
      "id": "hydrafacial",
      "title": [
-      "हायड्रा फेशियल",
+      "Hydra Facial",
       "HydraFacial"
      ],
      "text": [
-      "हायड्रा फेशियल खास उपकरणाने त्वचा क्लेन्झ, एक्सफोलिएट आणि हायड्रेट करणारं मल्टी-स्टेप फेशियल आहे. त्वचा ताजी आणि तजेलदार होते, सहसा डाउनटाइम नाही. निस्तेजपणा, कोरडेपणा आणि बंद पोअर्ससाठी उपयोगी. आधी त्वचा तपासतो.",
+      "Hydra Facial खास उपकरणाने त्वचा क्लेन्झ, एक्सफोलिएट आणि हायड्रेट करणारं मल्टी-स्टेप फेशियल आहे. त्वचा ताजी आणि तजेलदार होते, सहसा डाउनटाइम नाही. निस्तेजपणा, कोरडेपणा आणि बंद पोअर्ससाठी उपयोगी. आधी त्वचा तपासतो.",
       "HydraFacial is a multi-step facial that cleanses, exfoliates and hydrates the skin using a specialised device, leaving it fresh, hydrated and glowing, usually with little to no downtime. It suits most skin types and helps with dullness, dryness and congested pores. At Sandhyadeep, your skin is assessed first and the treatment is planned for your skin type."
      ]
     },
     {
      "id": "collagen-facial",
      "title": [
-      "कोलेजन फेशियल",
+      "Collagen फेशियल",
       "Collagen Facial"
      ],
      "text": [
-      "कोलेजन फेशियल बारीक रेषा कमी दिसायला, ओलावा वाढवायला आणि त्वचा घट्ट, भरदार आणि तरुण दिसायला मदत करतं. प्रौढ किंवा निस्तेज त्वचेसाठी रिलॅक्सिंग, पोषक ट्रीटमेंट. काय अपेक्षा ठेवावी ते आधी सांगतो.",
+      "Collagen फेशियल बारीक रेषा कमी दिसायला, ओलावा वाढवायला आणि त्वचा घट्ट, भरदार आणि तरुण दिसायला मदत करतं. प्रौढ किंवा निस्तेज त्वचेसाठी रिलॅक्सिंग, पोषक ट्रीटमेंट. काय अपेक्षा ठेवावी ते आधी सांगतो.",
       "A collagen facial helps reduce the look of fine lines, improve hydration and give the skin a firmer, plumper and more youthful appearance. It is a relaxing, nourishing treatment that suits mature or dull-looking skin. We choose products and techniques to suit your skin type and explain what to expect before we begin."
      ]
     },
     {
      "id": "meso-facial",
      "title": [
-      "मेसो फेशियल",
+      "Meso फेशियल",
       "Meso Facial"
      ],
      "text": [
-      "मेसो फेशियल त्वचेच्या पृष्ठभागावर पोषक घटक देऊन पोत सुधारतं. निस्तेज, असमान किंवा खरखरीत त्वचेसाठी उपयोगी. आधी त्वचा तपासून पद्धत ठरवतो. परिणाम त्वचा प्रकार आणि सेशननुसार.",
+      "Meso फेशियल त्वचेच्या पृष्ठभागावर पोषक घटक देऊन पोत सुधारतं. निस्तेज, असमान किंवा खरखरीत त्वचेसाठी उपयोगी. आधी त्वचा तपासून पद्धत ठरवतो. परिणाम त्वचा प्रकार आणि सेशननुसार.",
       "A meso facial is designed to improve skin texture and help resurface the skin by delivering nourishing ingredients to the skin’s surface. It can help with dull, uneven or rough-looking skin. We assess your skin first, plan the right approach and explain the steps before we begin. Results vary with skin type and the number of sessions."
      ]
     },
     {
      "id": "carbon-peel-facial",
      "title": [
-      "कार्बन पील फेशियल",
+      "Carbon Peel फेशियल",
       "Carbon Peel Facial"
      ],
      "text": [
-      "कार्बन पील फेशियल निस्तेज त्वचा, बारीक रेषा आणि मोठ्या पोअर्ससाठी उत्तम. त्वचा ताजी, गुळगुळीत आणि उजळ दिसते. आधी त्वचा तपासतो आणि नंतरच्या काळजीचं मार्गदर्शन देतो. परिणाम त्वचा प्रकार आणि सेशननुसार.",
+      "Carbon Peel फेशियल निस्तेज त्वचा, बारीक रेषा आणि मोठ्या पोअर्ससाठी उत्तम. त्वचा ताजी, गुळगुळीत आणि उजळ दिसते. आधी त्वचा तपासतो आणि नंतरच्या काळजीचं मार्गदर्शन देतो. परिणाम त्वचा प्रकार आणि सेशननुसार.",
       "The carbon peel facial is best suited to dull skin, fine lines and enlarged pores. It helps refresh the surface of the skin and gives a smoother, brighter look. Our trained professionals check your skin first and give guidance on caring for your skin afterwards. Results vary with skin type and the number of sessions."
      ]
     },
     {
      "id": "bb-glow-facial",
      "title": [
-      "बीबी ग्लो फेशियल",
+      "BB Glow फेशियल",
       "BB Glow Facial"
      ],
      "text": [
-      "बीबी ग्लो ही सेमी-परमनंट ग्लो ट्रीटमेंट रंग एकसारखा करून निस्तेजपणा कमी करते आणि मेकअपसारखी तेजस्वी छटा देते. आधी कन्सल्टेशन, प्रत्येक क्लायंटसाठी नवं सिंगल-यूज नीडल कार्ट्रिज. परिणाम वेगवेगळे आणि हळूहळू कमी होतो.",
+      "BB Glow ही सेमी-परमनंट ग्लो ट्रीटमेंट रंग एकसारखा करून निस्तेजपणा कमी करते आणि मेकअपसारखी तेजस्वी छटा देते. आधी कन्सल्टेशन, प्रत्येक क्लायंटसाठी नवं सिंगल-यूज नीडल कार्ट्रिज. परिणाम वेगवेगळे आणि हळूहळू कमी होतो.",
       "BB Glow is a semi-permanent glow treatment that helps even out skin tone, improve the look of dullness and give a smooth, radiant, makeup-like finish. It is popular before weddings and special occasions. A consultation helps us check whether it suits your skin, and a fresh, single-use needle cartridge is used for every client. Results vary and fade gradually over time."
      ]
     },
@@ -1771,73 +1771,73 @@
     {
      "id": "diamond-derma-abrasion",
      "title": [
-      "डायमंड डर्मा अब्रेजन",
+      "Diamond Derma Abrasion",
       "Diamond Derma Abrasion"
      ],
      "text": [
-      "डायमंड डर्मा अब्रेजन शस्त्रक्रियेविना मृत पेशी काढून खरखरीतपणा कमी करतं आणि निस्तेज त्वचा उजळ करतं. टॅन, असमान पोत आणि बंद पोअर्ससाठी उपयोगी. आधी त्वचा तपासतो; प्रत्येक त्वचा स्थितीसाठी योग्य नाही.",
+      "Diamond Derma Abrasion शस्त्रक्रियेविना मृत पेशी काढून खरखरीतपणा कमी करतं आणि निस्तेज त्वचा उजळ करतं. टॅन, असमान पोत आणि बंद पोअर्ससाठी उपयोगी. आधी त्वचा तपासतो; प्रत्येक त्वचा स्थितीसाठी योग्य नाही.",
       "Diamond derma abrasion is an advanced, non-invasive exfoliation treatment that gently removes dead skin cells to smooth rough texture and brighten dull skin. It can help improve the look of tan, uneven texture and clogged pores. We assess your skin first, clean the area before and after, and guide you on aftercare. It is not suitable for every skin condition."
      ]
     },
     {
      "id": "micro-derma-abrasion",
      "title": [
-      "मायक्रो डर्मा अब्रेजन",
+      "Micro Derma Abrasion",
       "Micro Derma Abrasion"
      ],
      "text": [
-      "मायक्रो डर्मा अब्रेजन पृष्ठभागावरील मृत पेशी काढून त्वचा गुळगुळीत, ताजी आणि एकसारखी करतं. निस्तेज, खरखरीत किंवा टॅन त्वचेसाठी. त्वचा तपासून प्रशिक्षित व्यावसायिक करतात, आफ्टरकेअर सांगतो.",
+      "Micro Derma Abrasion पृष्ठभागावरील मृत पेशी काढून त्वचा गुळगुळीत, ताजी आणि एकसारखी करतं. निस्तेज, खरखरीत किंवा टॅन त्वचेसाठी. त्वचा तपासून प्रशिक्षित व्यावसायिक करतात, आफ्टरकेअर सांगतो.",
       "Micro derma abrasion is a non-invasive treatment that removes dead skin cells from the surface, helping the skin look smoother, fresher and more even. It suits dull, rough or tanned skin and prepares the skin to make the most of your skincare routine. Trained professionals perform it after checking your skin, and we advise on aftercare."
      ]
     },
     {
      "id": "fibro-blast-treatment",
      "title": [
-      "फायब्रो-ब्लास्ट ट्रीटमेंट",
+      "Fibro-Blast ट्रीटमेंट",
       "Fibro-Blast Treatment"
      ],
      "text": [
-      "फायब्रो-ब्लास्ट ही ॲडव्हान्स स्किन टाईटनिंग ट्रीटमेंट ठराविक भागांवरील सुरकुत्या आणि स्ट्रेच मार्क्स कमी दिसायला मदत करते. आधी योग्य कन्सल्टेशन गरजेचं. सिंगल-यूज टिप्स, स्वच्छ जागा. परिणाम वेगवेगळे; एकापेक्षा जास्त सेशन लागू शकतात.",
+      "Fibro-Blast ही ॲडव्हान्स Skin Tightening ट्रीटमेंट ठराविक भागांवरील सुरकुत्या आणि स्ट्रेच मार्क्स कमी दिसायला मदत करते. आधी योग्य कन्सल्टेशन गरजेचं. सिंगल-यूज टिप्स, स्वच्छ जागा. परिणाम वेगवेगळे; एकापेक्षा जास्त सेशन लागू शकतात.",
       "Fibro-blast treatment is an advanced skin-tightening treatment that helps reduce the look of wrinkles and stretch marks on targeted areas. It needs a proper consultation to check that it suits you. Single-use tips and a cleaned treatment area are used for every client, and we give clear aftercare guidance. Results vary, and more than one session may be advised."
      ]
     },
     {
      "id": "silk-collagen-thread-patch",
      "title": [
-      "सिल्क-कोलेजन थ्रेड / पॅच",
+      "Silk-Collagen Thread / Patch",
       "Silk-Collagen Thread / Patch"
      ],
      "text": [
-      "सिल्क-कोलेजन थ्रेड किंवा पॅच त्वचा लिफ्ट आणि घट्ट दिसायला मदत करतो. बारीक रेषा आणि सैलपणासारख्या वयाच्या सुरुवातीच्या खुणांसाठी. आधी त्वचा आणि अपेक्षा समजून घेतो. परिणाम व्यक्तीनुसार.",
+      "Silk-Collagen Thread किंवा Patch त्वचा लिफ्ट आणि घट्ट दिसायला मदत करतो. बारीक रेषा आणि सैलपणासारख्या वयाच्या सुरुवातीच्या खुणांसाठी. आधी त्वचा आणि अपेक्षा समजून घेतो. परिणाम व्यक्तीनुसार.",
       "The Silk-Collagen Thread or Patch treatment is designed to help lift and tighten the look of the skin. It suits areas showing early signs of ageing, such as fine lines and loss of firmness. We assess your skin and goals first and explain what to expect. Results vary from person to person."
      ]
     },
     {
      "id": "micro-needling",
      "title": [
-      "मायक्रो-नीडलिंग",
+      "Micro-needling",
       "Micro-needling"
      ],
      "text": [
-      "मायक्रो-नीडलिंग त्वचेतील नैसर्गिक कोलेजनला चालना देऊन बारीक रेषा, पिंपल्सचे व्रण आणि खरखरीत पोत सुधारायला मदत करतं. आधी तपासणी आणि आफ्टरकेअर महत्त्वाचं. प्रत्येक क्लायंटसाठी नवं सिंगल-यूज नीडल कार्ट्रिज. परिणाम हळूहळू आणि व्यक्तीनुसार.",
+      "Micro-needling त्वचेतील नैसर्गिक कोलेजनला चालना देऊन बारीक रेषा, पिंपल्सचे व्रण आणि खरखरीत पोत सुधारायला मदत करतं. आधी तपासणी आणि आफ्टरकेअर महत्त्वाचं. प्रत्येक क्लायंटसाठी नवं सिंगल-यूज नीडल कार्ट्रिज. परिणाम हळूहळू आणि व्यक्तीनुसार.",
       "Micro-needling stimulates the skin’s natural collagen production to help improve the look of fine lines, acne marks and rough texture, leaving the skin smoother. It needs careful assessment and aftercare, so we first understand your skin and your concerns. Because micro-needling breaks the skin’s surface, a fresh, single-use needle cartridge is used for every client. Results build gradually and vary from person to person."
      ]
     },
     {
      "id": "rf-skin-tightening",
      "title": [
-      "RF स्किन टाईटनिंग",
+      "RF Skin Tightening",
       "RF Skin Tightening"
      ],
      "text": [
-      "RF स्किन टाईटनिंग सैल त्वचा घट्ट आणि उचललेली दिसायला मदत करणारी स्नायू घट्ट करणारी ट्रीटमेंट आहे. तपासणीनंतर प्रशिक्षित व्यावसायिक करतात; ॲप्लिकेटर प्रत्येक वेळी स्वच्छ. परिणाम हळूहळू; जास्त सेशन लागू शकतात.",
+      "RF Skin Tightening सैल त्वचा घट्ट आणि उचललेली दिसायला मदत करणारी स्नायू घट्ट करणारी ट्रीटमेंट आहे. तपासणीनंतर प्रशिक्षित व्यावसायिक करतात; ॲप्लिकेटर प्रत्येक वेळी स्वच्छ. परिणाम हळूहळू; जास्त सेशन लागू शकतात.",
       "RF skin tightening is a muscle-firming treatment that helps improve the look of loose or sagging skin and supports a firmer, more lifted appearance. It is performed by trained professionals after a skin assessment, and the applicator is cleaned between clients. Results build over time, and more than one session may be advised."
      ]
     },
     {
      "id": "acne-clear",
      "title": [
-      "ॲक्ने क्लिअर",
+      "Acne Clear",
       "Acne Clear"
      ],
      "text": [
@@ -1859,18 +1859,18 @@
     {
      "id": "party-glow",
      "title": [
-      "पार्टी ग्लो",
+      "Party Glow",
       "Party Glow"
      ],
      "text": [
-      "वापरलेलं पील: पार्टी पील. निस्तेज त्वचेला झटपट तेज; पार्टी आणि लग्नाआधी लोकप्रिय. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "वापरलेलं पील: Party Peel. निस्तेज त्वचेला झटपट तेज; पार्टी आणि लग्नाआधी लोकप्रिय. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
       "Peel used: Party peel. A quick peel that freshens dull skin and gives an instant glow, popular before parties and weddings. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
      ]
     },
     {
      "id": "fresh-glow",
      "title": [
-      "फ्रेश ग्लो",
+      "Fresh Glow",
       "Fresh Glow"
      ],
      "text": [
@@ -1925,11 +1925,11 @@
     {
      "id": "melasma-treatment",
      "title": [
-      "मेलाझ्मा ट्रीटमेंट",
+      "Melasma ट्रीटमेंट",
       "Melasma Treatment"
      ],
      "text": [
-      "वापरलेलं पील: Pyruvic पील. मेलाझ्माचे चट्टे फिकट करायला मदत. उन्हाने मेलाझ्मा परत येऊ शकतो, म्हणून पीलनंतर सन प्रोटेक्शन खूप महत्त्वाचं. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
+      "वापरलेलं पील: Pyruvic पील. Melasma-चे चट्टे फिकट करायला मदत. उन्हाने Melasma परत येऊ शकतो, म्हणून पीलनंतर सन प्रोटेक्शन खूप महत्त्वाचं. त्वचा तपासून केलं जातं; सन प्रोटेक्शनसारखा आफ्टरकेअर सल्ला. परिणाम त्वचा प्रकार आणि सेशनच्या संख्येनुसार वेगळे.",
       "Peel used: Pyruvic peel. Helps lighten melasma patches. Melasma can come back with sun exposure, so sun protection after the peel is very important. It is done after a skin assessment, with aftercare advice such as sun protection. Results vary with skin type and the number of sessions."
      ]
     },
@@ -2029,7 +2029,7 @@
       "Which facial can I choose for dull skin?"
      ],
      [
-      "हायड्रा फेशियल खोलवर हायड्रेशन देतं. निस्तेज त्वचा, बारीक रेषा आणि मोठ्या पोअर्ससाठी कार्बन पील फेशियल योग्य आहे.",
+      "Hydra Facial खोलवर हायड्रेशन देतं. निस्तेज त्वचा, बारीक रेषा आणि मोठ्या पोअर्ससाठी Carbon Peel फेशियल योग्य आहे.",
       "Hydra-Facial gives deep hydration. Carbon Peel Facial is suited to dull skin, fine lines and large pores."
      ]
     ],
@@ -2039,7 +2039,7 @@
       "What can I take for pimples and oily skin?"
      ],
      [
-      "खोलवर साफसफाईसाठी सर्जिकल फेस क्लीन-अप, किंवा ॲक्ने क्लिअर आणि तेलकट त्वचा व पिंपल्स पील निवडू शकता.",
+      "खोलवर साफसफाईसाठी सर्जिकल फेस क्लीन-अप, किंवा Acne Clear आणि तेलकट त्वचा व पिंपल्स पील निवडू शकता.",
       "You can choose Surgical Face Clean-up for deeper cleaning of acne, or the Acne Clear and Oily Skin & Pimple peels."
      ]
     ],
@@ -2049,7 +2049,7 @@
       "Do you have treatments for tan and dark spots?"
      ],
      [
-      "हो. टॅन व पिगमेंटेशन, काळे डाग, चट्टेदार रंग आणि मेलाझ्मासाठी पील आहेत.",
+      "हो. टॅन व पिगमेंटेशन, काळे डाग, चट्टेदार रंग आणि Melasma-साठी पील आहेत.",
       "Yes. We offer peels for tan and pigmentation, dark spots, patchy skin tone and melasma."
      ]
     ],
@@ -2059,7 +2059,7 @@
       "Which treatments are for fine lines and loose skin?"
      ],
      [
-      "कोलेजन फेशियल, मायक्रो-नीडलिंग, RF स्किन टाईटनिंग, फायब्रो-ब्लास्ट आणि सिल्क-कोलेजन थ्रेड / पॅच.",
+      "Collagen फेशियल, Micro-needling, RF Skin Tightening, Fibro-Blast आणि Silk-Collagen Thread / Patch.",
       "Collagen Facial, Micro-needling, RF Skin Tightening, Fibro-Blast and Silk-Collagen Thread / Patch."
      ]
     ],
@@ -2069,13 +2069,13 @@
       "I have an event soon. What can I try?"
      ],
      [
-      "कार्यक्रमाआधी झटपट तेजासाठी पार्टी ग्लो पील आहे.",
+      "कार्यक्रमाआधी झटपट तेजासाठी Party Glow पील आहे.",
       "The Party Glow peel is meant for an instant glow before events."
      ]
     ],
     [
      [
-      "केमिकल पीलला किती वेळ लागतो?",
+      "Chemical Peel-ला किती वेळ लागतो?",
       "How long does a chemical peel take?"
      ],
      [
@@ -2112,7 +2112,7 @@
     "Hair"
    ],
    "intro": [
-    "प्रत्येकीचे केस वेगळे असतात, म्हणून आम्ही स्काल्प आणि केसांचा प्रकार पाहून सुरुवात करतो. मोफत AI स्काल्प तपासणीमुळे काहीही सुचवण्याआधी केसांना काय हवंय ते समजतं. हेअरकट आणि हेअर स्पापासून कलर, स्मूदनिंग आणि स्ट्रेटनिंगपर्यंत, तुमच्या केसांना आणि दिनक्रमाला साजेसा सल्ला मिळतो. कोरडेपणा, फ्रिझ, केसगळती किंवा निस्तेज रंग यांची कारणं वेगवेगळी असू शकतात. तुम्ही केस कसे धुता आणि स्टाइल करता याबद्दल बोलतो आणि परिणाम टिकावा म्हणून घरची काळजीही सांगतो. अहमदनगरमधील आमचं लेडीज सलून १९९३ पासून केसांची काळजी घेत आहे.",
+    "प्रत्येकीचे केस वेगळे असतात, म्हणून आम्ही स्काल्प आणि केसांचा प्रकार पाहून सुरुवात करतो. मोफत AI Scalp Analysis-मुळे काहीही सुचवण्याआधी केसांना काय हवंय ते समजतं. हेअरकट आणि हेअर स्पापासून कलर, स्मूदनिंग आणि स्ट्रेटनिंगपर्यंत, तुमच्या केसांना आणि दिनक्रमाला साजेसा सल्ला मिळतो. कोरडेपणा, फ्रिझ, केसगळती किंवा निस्तेज रंग यांची कारणं वेगवेगळी असू शकतात. तुम्ही केस कसे धुता आणि स्टाइल करता याबद्दल बोलतो आणि परिणाम टिकावा म्हणून घरची काळजीही सांगतो. अहमदनगरमधील आमचं लेडीज सलून १९९३ पासून केसांची काळजी घेत आहे.",
     "Every head of hair is different, so we begin with your scalp and hair type. A free AI scalp analysis helps us see what your hair needs before we suggest anything. From haircuts and hair spa to colour, smoothening and straightening, you get advice that suits your hair and daily routine. Dryness, frizz, hair fall or dull colour can each have a different reason. We talk about how you wash and style your hair, and also tell you how to look after it at home, so the results stay longer. Our ladies’ salon in Ahmednagar has been caring for hair since 1993."
    ],
    "groups": [
@@ -2297,7 +2297,7 @@
      "items": [
       {
        "name": [
-        "हेअर बोटॉक्स",
+        "Hair Botox",
         "Hair Botox"
        ],
        "price": [
@@ -2339,7 +2339,7 @@
       },
       {
        "name": [
-        "हेअर ॲक्वा प्रोटीन",
+        "Hair Aqua Protein",
         "Hair Aqua Protein"
        ],
        "price": [
@@ -2525,7 +2525,7 @@
       },
       {
        "name": [
-        "बालायाज",
+        "Balayage",
         "Balayage"
        ],
        "price": [
@@ -2580,11 +2580,11 @@
     {
      "id": "ai-scalp-analysis",
      "title": [
-      "AI स्काल्प तपासणी",
+      "AI Scalp Analysis",
       "AI Scalp Analysis"
      ],
      "text": [
-      "निरोगी केसांची सुरुवात निरोगी स्काल्पपासून होते. मोफत AI स्काल्प तपासणी सुमारे २० मिनिटांत स्काल्प आणि केसांची स्थिती पाहते; कोरडेपणा, तेलकटपणा किंवा कोंडा समजून योग्य काळजी सुचवता येते. ट्रीटमेंट घेण्याचं बंधन नाही.",
+      "निरोगी केसांची सुरुवात निरोगी स्काल्पपासून होते. मोफत AI Scalp Analysis सुमारे २० मिनिटांत स्काल्प आणि केसांची स्थिती पाहते; कोरडेपणा, तेलकटपणा किंवा कोंडा समजून योग्य काळजी सुचवता येते. ट्रीटमेंट घेण्याचं बंधन नाही.",
       "Healthy hair starts with a healthy scalp. Our free AI scalp analysis checks the condition of your scalp and hair in about 20 minutes, helping us understand concerns such as dryness, oiliness or dandruff and suggest suitable treatments and care. There is no obligation to book a treatment. Visit Sandhyadeep for a quick, informative hair and scalp check-up."
      ]
     },
@@ -2643,11 +2643,11 @@
     {
      "id": "hair-botox",
      "title": [
-      "हेअर बोटॉक्स",
+      "Hair Botox",
       "Hair Botox"
      ],
      "text": [
-      "हेअर बोटॉक्स ही डीप कंडिशनिंग ट्रीटमेंट कोरडे, फ्रिझी केस गुळगुळीत, मऊ आणि चमकदार दिसायला मदत करते. परिणाम धुण्यासोबत हळूहळू कमी होतो. सुमारे दोन तास; केस तपासून प्रशिक्षित व्यावसायिक करतात.",
+      "Hair Botox ही डीप कंडिशनिंग ट्रीटमेंट कोरडे, फ्रिझी केस गुळगुळीत, मऊ आणि चमकदार दिसायला मदत करते. परिणाम धुण्यासोबत हळूहळू कमी होतो. सुमारे दोन तास; केस तपासून प्रशिक्षित व्यावसायिक करतात.",
       "Hair botox is a deep-conditioning treatment that helps make dry, frizzy hair look smoother, softer and shinier. It suits dull, damaged or frizzy hair, and the results fade gradually with washes. The treatment takes around two hours and is done by trained professionals after checking your hair condition, with proper aftercare advice."
      ]
     },
@@ -2665,11 +2665,11 @@
     {
      "id": "hair-aqua-protein",
      "title": [
-      "हेअर ॲक्वा प्रोटीन",
+      "Hair Aqua Protein",
       "Hair Aqua Protein"
      ],
      "text": [
-      "हेअर ॲक्वा प्रोटीन कोरड्या, कमजोर, खराब केसांना ओलावा आणि प्रोटीन देतं, मऊपणा वाढतो. वेळ केसांची लांबी आणि स्थिती यावर अवलंबून. आधी केस तपासतो.",
+      "Hair Aqua Protein कोरड्या, कमजोर, खराब केसांना ओलावा आणि प्रोटीन देतं, मऊपणा वाढतो. वेळ केसांची लांबी आणि स्थिती यावर अवलंबून. आधी केस तपासतो.",
       "Hair aqua protein is a nourishing treatment that helps replenish moisture and protein in dry, weak or damaged hair, improving softness and manageability. The time needed depends on your hair length and condition. We assess your hair first and choose the treatment to suit its condition."
      ]
     },
@@ -2710,7 +2710,7 @@
       "Hair Colour"
      ],
      "text": [
-      "ग्लोबल नॅचरल व फॅशन कलर, रूट टच-अप, बालायाज आणि हायलाइट्स. त्वचेचा रंग आणि केसांना साजेशी शेड निवडायला मदत करतो. कलरआधी ॲलर्जी पॅच टेस्ट सुचवतो; प्रत्येक क्लायंटसाठी नवे ग्लोव्ह्ज आणि स्वच्छ केप.",
+      "ग्लोबल नॅचरल व फॅशन कलर, रूट टच-अप, Balayage आणि हायलाइट्स. त्वचेचा रंग आणि केसांना साजेशी शेड निवडायला मदत करतो. कलरआधी ॲलर्जी पॅच टेस्ट सुचवतो; प्रत्येक क्लायंटसाठी नवे ग्लोव्ह्ज आणि स्वच्छ केप.",
       "Refresh your look with professional hair colour services, including global natural and fashion colour, root touch-ups to cover regrowth, balayage and hair highlights. We help you choose a shade that suits your skin tone and hair type and advise on caring for coloured hair. We recommend an allergy patch test before colouring, and fresh gloves and clean capes are used for every client."
      ]
     }
@@ -2738,11 +2738,11 @@
     ],
     [
      [
-      "हेअर बोटॉक्स म्हणजे स्ट्रेटनिंग का?",
+      "Hair Botox म्हणजे स्ट्रेटनिंग का?",
       "Is Hair Botox the same as straightening?"
      ],
      [
-      "नाही. हेअर बोटॉक्स वेगळी ट्रीटमेंट आहे, मुख्यतः कोरड्या, खराब केसांना पोषण देण्यासाठी. ती केस सरळ करण्यासाठी नाही.",
+      "नाही. Hair Botox वेगळी ट्रीटमेंट आहे, मुख्यतः कोरड्या, खराब केसांना पोषण देण्यासाठी. ती केस सरळ करण्यासाठी नाही.",
       "No. Hair Botox is a separate treatment, mainly to nourish dry, damaged hair. It is not meant to make hair straight."
      ]
     ],
@@ -2782,7 +2782,7 @@
       "Which hair colour options do you have?"
      ],
      [
-      "रूट टच-अप, नॅचरल आणि फॅशन ग्लोबल कलर, हायलाइट्स आणि बालायाज.",
+      "रूट टच-अप, नॅचरल आणि फॅशन ग्लोबल कलर, हायलाइट्स आणि Balayage.",
       "Root touch-up, natural and fashion global colour, highlights and balayage."
      ]
     ],
@@ -2818,7 +2818,7 @@
      "items": [
       {
        "name": [
-        "मायक्रोब्लेडिंग",
+        "Microblading",
         "Microblading"
        ],
        "price": [
@@ -2832,7 +2832,7 @@
       },
       {
        "name": [
-        "नॅनो ब्रोज",
+        "Nano Brows",
         "Nano-brows"
        ],
        "price": [
@@ -2846,7 +2846,7 @@
       },
       {
        "name": [
-        "ओम्ब्रे ब्रोज",
+        "Ombre Brows",
         "Ombre Brows"
        ],
        "price": [
@@ -2860,7 +2860,7 @@
       },
       {
        "name": [
-        "पावडर ब्रोज",
+        "Powder Brows",
         "Powder Brows"
        ],
        "price": [
@@ -2874,7 +2874,7 @@
       },
       {
        "name": [
-        "कॉम्बिनेशन ब्रोज",
+        "Combination Brows",
         "Combination Brows"
        ],
        "price": [
@@ -2911,7 +2911,7 @@
      "items": [
       {
        "name": [
-        "लिप टिंट",
+        "Lip Tint",
         "Lip Tint"
        ],
        "price": [
@@ -2925,7 +2925,7 @@
       },
       {
        "name": [
-        "लिप ब्लश",
+        "Lip Blush",
         "Lip Blush"
        ],
        "price": [
@@ -2939,7 +2939,7 @@
       },
       {
        "name": [
-        "लिप कलर",
+        "Lip Colour",
         "Lip Colour"
        ],
        "price": [
@@ -2953,7 +2953,7 @@
       },
       {
        "name": [
-        "लिप लायनर",
+        "Lip Liner",
         "Lip Liner"
        ],
        "price": [
@@ -2967,7 +2967,7 @@
       },
       {
        "name": [
-        "लिप कलर करेक्शन",
+        "Lip Colour Correction",
         "Lip Colour Correction"
        ],
        "price": [
@@ -2981,7 +2981,7 @@
       },
       {
        "name": [
-        "डार्क लिप न्यूट्रलायझेशन",
+        "Dark Lip Neutralisation",
         "Dark Lip Neutralisation"
        ],
        "price": [
@@ -3004,7 +3004,7 @@
      "items": [
       {
        "name": [
-        "लॅश लाइन एन्हान्समेंट",
+        "Lash Line Enhancement",
         "Lash Line Enhancement"
        ],
        "price": [
@@ -3104,14 +3104,14 @@
     },
     {
      "title": [
-      "स्काल्प मायक्रो-पिगमेंटेशन",
+      "Scalp Micro-pigmentation",
       "Scalp Micro-Pigmentation"
      ],
      "intro": "",
      "items": [
       {
        "name": [
-        "हेअरलाइन रिस्टोरेशन",
+        "Hairline Restoration",
         "Hairline Restoration"
        ],
        "price": [
@@ -3125,7 +3125,7 @@
       },
       {
        "name": [
-        "टेम्पल फिलिंग",
+        "Temple Filling",
         "Temple Filling"
        ],
        "price": [
@@ -3153,7 +3153,7 @@
       },
       {
        "name": [
-        "क्राउन एरिया एन्हान्समेंट",
+        "Crown Area Enhancement",
         "Crown Area Enhancement"
        ],
        "price": [
@@ -3167,7 +3167,7 @@
       },
       {
        "name": [
-        "स्कार कॅमोफ्लाज",
+        "Scar Camouflage",
         "Scar Camouflage"
        ],
        "price": [
@@ -3204,55 +3204,55 @@
     {
      "id": "microblading",
      "title": [
-      "मायक्रोब्लेडिंग",
+      "Microblading",
       "Microblading"
      ],
      "text": [
-      "मायक्रोब्लेडिंग भरदार, रेखीव भुवयांसाठी केसांसारखे नैसर्गिक स्ट्रोक्स तयार करतं. सेमी-परमनंट असल्याने आकार आणि रंग आधी काळजीपूर्वक ठरवतो. प्रत्येक क्लायंटसाठी नवं सीलबंद सिंगल-यूज ब्लेड. परिणाम वेगवेगळे; टच-अप लागू शकतो.",
+      "Microblading भरदार, रेखीव भुवयांसाठी केसांसारखे नैसर्गिक स्ट्रोक्स तयार करतं. सेमी-परमनंट असल्याने आकार आणि रंग आधी काळजीपूर्वक ठरवतो. प्रत्येक क्लायंटसाठी नवं सीलबंद सिंगल-यूज ब्लेड. परिणाम वेगवेगळे; टच-अप लागू शकतो.",
       "Microblading creates natural, hair-like strokes to give fuller, well-defined brows. It is a semi-permanent treatment, so the shape and colour are planned carefully with you before starting. A new, sealed single-use blade is opened for every client, and we give clear aftercare guidance. Results vary, and touch-ups may be advised."
      ]
     },
     {
      "id": "nano-brows",
      "title": [
-      "नॅनो ब्रोज",
+      "Nano Brows",
       "Nano Brows"
      ],
      "text": [
-      "नॅनो ब्रोज अतिबारीक कामाने खऱ्या केसांसारख्या रेखीव भुवया तयार करतात. चेहरा आणि नैसर्गिक वाढीनुसार आखणी. प्रत्येक क्लायंटसाठी नवं सीलबंद नीडल कार्ट्रिज.",
+      "Nano Brows अतिबारीक कामाने खऱ्या केसांसारख्या रेखीव भुवया तयार करतात. चेहरा आणि नैसर्गिक वाढीनुसार आखणी. प्रत्येक क्लायंटसाठी नवं सीलबंद नीडल कार्ट्रिज.",
       "Nano brows use ultra-fine detailing to create crisp, realistic, hair-like brows. The look is planned around your face shape and natural brow growth. Every client gets a fresh, sealed single-use needle cartridge, and we give aftercare advice. As with all PMU, results vary and are semi-permanent."
      ]
     },
     {
      "id": "ombre-brows",
      "title": [
-      "ओम्ब्रे ब्रोज",
+      "Ombre Brows",
       "Ombre Brows"
      ],
      "text": [
-      "ओम्ब्रे ब्रोज हलक्यापासून गडदाकडे जाणारं मऊ शेडिंग देतात, मेकअपसारखा लुक. स्ट्रोक्सपेक्षा सौम्य लुक आवडणाऱ्यांसाठी. आकार आणि शेड आधी ठरवतो.",
+      "Ombre Brows हलक्यापासून गडदाकडे जाणारं मऊ शेडिंग देतात, मेकअपसारखा लुक. स्ट्रोक्सपेक्षा सौम्य लुक आवडणाऱ्यांसाठी. आकार आणि शेड आधी ठरवतो.",
       "Ombre brows give a soft, misty shading that fades gently from light to defined, creating a makeup-like finish. They suit those who prefer a softer look to hair-like strokes. The shape and shade are planned with you first, and the work area is cleaned and covered with fresh barrier protection before we begin."
      ]
     },
     {
      "id": "powder-brows",
      "title": [
-      "पावडर ब्रोज",
+      "Powder Brows",
       "Powder Brows"
      ],
      "text": [
-      "पावडर ब्रोज पावडर मेकअपसारखा मऊ, एकसारखा रेखीव परिणाम देतात. बहुतेक त्वचांना योग्य; चेहरा आणि आवडत्या रंगानुसार. प्रशिक्षित व्यावसायिक नव्या ग्लोव्ह्जसह करतात.",
+      "Powder Brows पावडर मेकअपसारखा मऊ, एकसारखा रेखीव परिणाम देतात. बहुतेक त्वचांना योग्य; चेहरा आणि आवडत्या रंगानुसार. प्रशिक्षित व्यावसायिक नव्या ग्लोव्ह्जसह करतात.",
       "Powder brows create an airbrushed, powdered effect for smooth, even definition, much like filled-in brow makeup. They suit most skin types and are planned around your face shape and your preferred colour. The semi-permanent treatment is done by trained professionals wearing fresh gloves, with clear aftercare guidance."
      ]
     },
     {
      "id": "combination-brows",
      "title": [
-      "कॉम्बिनेशन ब्रोज",
+      "Combination Brows",
       "Combination Brows"
      ],
      "text": [
-      "कॉम्बिनेशन ब्रोजमध्ये नैसर्गिक स्ट्रोक्स आणि मऊ शेडिंग एकत्र, भरदार रेखीव भुवया. बरं होण्याची प्रक्रिया आणि आफ्टरकेअर आधी समजावतो.",
+      "Combination Brows-मध्ये नैसर्गिक स्ट्रोक्स आणि मऊ शेडिंग एकत्र, भरदार रेखीव भुवया. बरं होण्याची प्रक्रिया आणि आफ्टरकेअर आधी समजावतो.",
       "Combination brows blend natural hair strokes with soft shading for fuller, well-defined brows with depth. The look is planned with you around your face shape and brow growth. It is a semi-permanent treatment, and we explain healing and aftercare before you decide to go ahead."
      ]
     },
@@ -3270,77 +3270,77 @@
     {
      "id": "lip-tint",
      "title": [
-      "लिप टिंट",
+      "Lip Tint",
       "Lip Tint"
      ],
      "text": [
-      "PMU लिप टिंट ओठांना ताज्या, नैसर्गिक लुकसाठी हलका रंग देतं. शेड त्वचेच्या रंग आणि आवडीनुसार. ओठ प्रत्येकीचे वेगळे बरे होतात, म्हणून आफ्टरकेअर आधी समजावतो.",
+      "PMU Lip Tint ओठांना ताज्या, नैसर्गिक लुकसाठी हलका रंग देतं. शेड त्वचेच्या रंग आणि आवडीनुसार. ओठ प्रत्येकीचे वेगळे बरे होतात, म्हणून आफ्टरकेअर आधी समजावतो.",
       "PMU lip tint adds a soft colour for a fresh, natural look to the lips. The shade is chosen to suit your skin tone and preference. Because lips heal differently from person to person, we explain healing and aftercare clearly before we begin. Results vary from person to person."
      ]
     },
     {
      "id": "lip-blush",
      "title": [
-      "लिप ब्लश",
+      "Lip Blush",
       "Lip Blush"
      ],
      "text": [
-      "लिप ब्लश ओठांना हलकी लाली देऊन नैसर्गिक रूप खुलवतं आणि असमान छटा सौम्य करतं. सेमी-परमनंट PMU ट्रीटमेंट; प्रत्येक क्लायंटसाठी सिंगल-यूज नीडल कार्ट्रिज.",
+      "Lip Blush ओठांना हलकी लाली देऊन नैसर्गिक रूप खुलवतं आणि असमान छटा सौम्य करतं. सेमी-परमनंट PMU ट्रीटमेंट; प्रत्येक क्लायंटसाठी सिंगल-यूज नीडल कार्ट्रिज.",
       "Lip blush gives the lips a gentle flush of colour that brightens their natural appearance and softens uneven tones. It is a semi-permanent PMU treatment, with the shade planned around your skin tone. A single-use needle cartridge is used for every client, and we guide you on aftercare."
      ]
     },
     {
      "id": "lip-colour",
      "title": [
-      "लिप कलर",
+      "Lip Colour",
       "Lip Colour"
      ],
      "text": [
-      "PMU लिप कलर गडद, टिकणारा रंग आणि रेखीवपणा देतो. शेड आणि आकार आधी तुमच्यासोबत ठरवतो. सेमी-परमनंट; परिणाम व्यक्तीनुसार.",
+      "PMU Lip Colour गडद, टिकणारा रंग आणि रेखीवपणा देतो. शेड आणि आकार आधी तुमच्यासोबत ठरवतो. सेमी-परमनंट; परिणाम व्यक्तीनुसार.",
       "PMU lip colour adds bold, lasting pigment with elegant definition for those who prefer richer lips. The shade and shape are planned with you before we begin. It is a semi-permanent treatment, and results vary from person to person."
      ]
     },
     {
      "id": "lip-liner",
      "title": [
-      "लिप लायनर",
+      "Lip Liner",
       "Lip Liner"
      ],
      "text": [
-      "PMU लिप लायनर ओठांच्या कडांना स्वच्छ, रेखीव आकार देतो आणि आकार संतुलित करायला मदत करतो. बरं होण्याच्या काळातील काळजी सांगतो.",
+      "PMU Lip Liner ओठांच्या कडांना स्वच्छ, रेखीव आकार देतो आणि आकार संतुलित करायला मदत करतो. बरं होण्याच्या काळातील काळजी सांगतो.",
       "PMU lip liner gives clean, refined shaping to the outline of the lips for well-defined contours. It can also help balance the shape of the lips. The shade is chosen to suit you, and we give aftercare guidance for the healing period."
      ]
     },
     {
      "id": "lip-colour-correction",
      "title": [
-      "लिप कलर करेक्शन",
+      "Lip Colour Correction",
       "Lip Colour Correction"
      ],
      "text": [
-      "लिप कलर करेक्शन ओठांवरील असमान किंवा चट्टेदार रंग संतुलित करतं. परिणाम आधीच्या रंगावर अवलंबून, म्हणून आधी तपासतो.",
+      "Lip Colour Correction ओठांवरील असमान किंवा चट्टेदार रंग संतुलित करतं. परिणाम आधीच्या रंगावर अवलंबून, म्हणून आधी तपासतो.",
       "Lip colour correction balances uneven or patchy tones on the lips for a more even, harmonious colour. The result depends on the existing colour of the lips, so we assess them first. The treatment is performed by trained professionals, with clear aftercare advice."
      ]
     },
     {
      "id": "dark-lip-neutralisation",
      "title": [
-      "डार्क लिप न्यूट्रलायझेशन",
+      "Dark Lip Neutralisation",
       "Dark Lip Neutralisation"
      ],
      "text": [
-      "डार्क लिप न्यूट्रलायझेशन काळसर छटा सौम्य करून उबदार, नैसर्गिक रंगासाठी ओठ तयार करतं. पिगमेंटेशन किती खोल आहे यावर पद्धत ठरते. काय अपेक्षा ठेवावी ते प्रामाणिकपणे सांगतो; जास्त सेशन लागू शकतात.",
+      "Dark Lip Neutralisation काळसर छटा सौम्य करून उबदार, नैसर्गिक रंगासाठी ओठ तयार करतं. पिगमेंटेशन किती खोल आहे यावर पद्धत ठरते. काय अपेक्षा ठेवावी ते प्रामाणिकपणे सांगतो; जास्त सेशन लागू शकतात.",
       "Dark lip neutralisation softens dark tones on the lips and prepares them for a warmer, more natural-looking colour. The approach depends on how deep the pigmentation is, so a careful assessment comes first. We tell you honestly what to expect and guide you on aftercare. Results vary, and more than one session may be advised."
      ]
     },
     {
      "id": "lash-line-enhancement",
      "title": [
-      "लॅश लाइन एन्हान्समेंट",
+      "Lash Line Enhancement",
       "Lash Line Enhancement"
      ],
      "text": [
-      "लॅश लाइन एन्हान्समेंट पापण्यांच्या रेषेवर हलकी रेखीवता देतं, आयलायनर न दिसता पापण्या भरदार दिसतात. डोळ्याजवळ असल्याने जागा काळजीपूर्वक स्वच्छ करतो आणि आफ्टरकेअर स्पष्ट सांगतो.",
+      "Lash Line Enhancement पापण्यांच्या रेषेवर हलकी रेखीवता देतं, आयलायनर न दिसता पापण्या भरदार दिसतात. डोळ्याजवळ असल्याने जागा काळजीपूर्वक स्वच्छ करतो आणि आफ्टरकेअर स्पष्ट सांगतो.",
       "Lash line enhancement adds subtle definition along the lash line so the lashes look naturally fuller, without a visible line of eyeliner. It suits those who prefer a natural look. The semi-permanent treatment is planned around your eye shape, and because it is close to the eyes, the area is cleaned carefully and aftercare is explained clearly."
      ]
     },
@@ -3413,22 +3413,22 @@
     {
      "id": "hairline-restoration",
      "title": [
-      "हेअरलाइन रिस्टोरेशन",
+      "Hairline Restoration",
       "Hairline Restoration"
      ],
      "text": [
-      "स्काल्प मायक्रो-पिगमेंटेशन केसांसारखे बारीक ठिपके देऊन हेअरलाइन नैसर्गिक रेखीव करतं. मागे सरकलेल्या किंवा असमान हेअरलाइनसाठी. आधी सविस्तर कन्सल्टेशन. परिणाम वेगवेगळे.",
+      "Scalp Micro-pigmentation केसांसारखे बारीक ठिपके देऊन हेअरलाइन नैसर्गिक रेखीव करतं. मागे सरकलेल्या किंवा असमान हेअरलाइनसाठी. आधी सविस्तर कन्सल्टेशन. परिणाम वेगवेगळे.",
       "Scalp micro-pigmentation can enhance and redefine a natural-looking hairline by adding tiny pigment dots that mimic the look of hair. It helps those with a receding or uneven hairline. A detailed consultation and a natural design come first, and aftercare is explained clearly. Results vary."
      ]
     },
     {
      "id": "temple-filling",
      "title": [
-      "टेम्पल फिलिंग",
+      "Temple Filling",
       "Temple Filling"
      ],
      "text": [
-      "टेम्पल फिलिंगमध्ये कानशिलाजवळचे विरळ भाग भरले जातात, केस एकसारखे दिसतात. रंग आणि रचना तुमच्या केसांशी जुळवतो. सिंगल-यूज नीडल कार्ट्रिज.",
+      "Temple Filling-मध्ये कानशिलाजवळचे विरळ भाग भरले जातात, केस एकसारखे दिसतात. रंग आणि रचना तुमच्या केसांशी जुळवतो. सिंगल-यूज नीडल कार्ट्रिज.",
       "Temple filling uses scalp micro-pigmentation to fill sparse areas around the temples so that the hair looks more even and natural. The design and colour are matched to your existing hair. A single-use needle cartridge is used for every client, and we give clear aftercare guidance."
      ]
     },
@@ -3446,7 +3446,7 @@
     {
      "id": "crown-area-enhancement",
      "title": [
-      "क्राउन एरिया एन्हान्समेंट",
+      "Crown Area Enhancement",
       "Crown Area Enhancement"
      ],
      "text": [
@@ -3457,11 +3457,11 @@
     {
      "id": "scar-camouflage",
      "title": [
-      "स्कार कॅमोफ्लाज",
+      "Scar Camouflage",
       "Scar Camouflage"
      ],
      "text": [
-      "स्कार कॅमोफ्लाज स्काल्पवरील व्रण आसपासच्या केसांत मिसळवतो, कमी दिसतात. परिणाम व्रणाच्या प्रकारावर अवलंबून.",
+      "Scar Camouflage स्काल्पवरील व्रण आसपासच्या केसांत मिसळवतो, कमी दिसतात. परिणाम व्रणाच्या प्रकारावर अवलंबून.",
       "Scar camouflage uses scalp micro-pigmentation to blend visible scalp scars with the surrounding natural hair so they are less noticeable. The result depends on the type of scar, so we assess it first. The treatment is performed carefully, with aftercare guidance."
      ]
     }
@@ -3513,7 +3513,7 @@
       "Which eyebrow styles can I choose?"
      ],
      [
-      "मायक्रोब्लेडिंग, नॅनो ब्रोज, ओम्ब्रे ब्रोज, पावडर ब्रोज किंवा कॉम्बिनेशन ब्रोज.",
+      "Microblading, Nano Brows, Ombre Brows, Powder Brows किंवा Combination Brows.",
       "You can choose microblading, nano brows, ombre brows, powder brows or combination brows."
      ]
     ],
@@ -3533,7 +3533,7 @@
       "Can dark or uneven lips be improved?"
      ],
      [
-      "लिप कलर करेक्शन आणि डार्क लिप न्यूट्रलायझेशन आहे, तसंच लिप टिंट, लिप ब्लश आणि लिप लायनर.",
+      "Lip Colour Correction आणि Dark Lip Neutralisation आहे, तसंच Lip Tint, Lip Blush आणि Lip Liner.",
       "We offer lip colour correction and dark lip neutralisation, along with lip tint, lip blush and lip liner."
      ]
     ],
@@ -3543,7 +3543,7 @@
       "Can it help with thinning hair or scalp scars?"
      ],
      [
-      "स्काल्प मायक्रो-पिगमेंटेशन हेअरलाइन, कानशिलं, क्राउन, केस घनता आणि व्रण झाकण्यासाठी वापरतात. केस भरदार दिसतात पण नवीन केस येत नाहीत.",
+      "Scalp Micro-pigmentation हेअरलाइन, कानशिलं, क्राउन, केस घनता आणि व्रण झाकण्यासाठी वापरतात. केस भरदार दिसतात पण नवीन केस येत नाहीत.",
       "Scalp micro-pigmentation is used for the hairline, temples, crown, hair density and scar camouflage. It gives a fuller look but does not grow new hair."
      ]
     ],
@@ -3824,11 +3824,11 @@
      "Learn permanent makeup (PMU) with hands-on training."
     ],
     [
-     "मशीनने आयब्रो PMU आणि मायक्रोब्लेडिंग.",
+     "मशीनने आयब्रो PMU आणि Microblading.",
      "Eyebrow PMU using machine, and microblading."
     ],
     [
-     "लिप ब्लशिंग.",
+     "Lip Blushing.",
      "Lip blushing."
     ],
     [
@@ -3838,11 +3838,11 @@
    ],
    "points": [
     [
-     "आयब्रो PMU – मशीन आणि मायक्रोब्लेडिंग",
+     "आयब्रो PMU – मशीन आणि Microblading",
      "Eyebrow PMU – Machine & Microblading"
     ],
     [
-     "लिप ब्लशिंग",
+     "Lip Blushing",
      "Lip Blushing"
     ],
     [
@@ -3969,17 +3969,17 @@
     "What Advanced Skin and Aesthetic Treatments Are Available at Sandhyadeep?"
    ],
    [
-    "मेडी-फेशियल, हायड्रा फेशियल, डर्माप्लानिंग, केमिकल पील, कार्बन पील, ॲक्ने ट्रीटमेंट, स्किन रिज्युव्हिनेशन आणि रेडिओ फ्रिक्वेन्सीने स्किन टाईटनिंग. त्वचा तपासून ट्रीटमेंट निवडली जाते.",
+    "Medi-Facial, Hydra Facial, Dermaplaning, Chemical Peel, Carbon Peel, ॲक्ने ट्रीटमेंट, स्किन रिज्युव्हिनेशन आणि रेडिओ फ्रिक्वेन्सीने Skin Tightening. त्वचा तपासून ट्रीटमेंट निवडली जाते.",
     "Sandhyadeep specialises in advanced skin and aesthetic treatments in Ahilyanagar, including Medi-Facials, HydraFacial, dermaplaning, chemical peels, carbon peel, acne treatments, skin rejuvenation and skin tightening using Radio Frequency technology. Treatments are selected according to individual skin type, concerns and requirements following a professional skin assessment."
    ]
   ],
   [
    [
-    "प्रोफेशनल फेशियल आणि मेडी-फेशियल मिळतात का?",
+    "प्रोफेशनल फेशियल आणि Medi-Facial मिळतात का?",
     "Does Sandhyadeep Offer Professional Facials and Medi-Facials in Ahilyanagar?"
    ],
    [
-    "हो. प्रोफेशनल फेशियल, ॲडव्हान्स फेशियल, मेडी-फेशियल, हायड्रा फेशियल आणि कोरियन स्किनकेअर ट्रीटमेंट. त्वचा प्रकार, स्थिती आणि उद्देशानुसार निवड.",
+    "हो. प्रोफेशनल फेशियल, ॲडव्हान्स फेशियल, Medi-Facial, Hydra Facial आणि कोरियन स्किनकेअर ट्रीटमेंट. त्वचा प्रकार, स्थिती आणि उद्देशानुसार निवड.",
     "Yes. Sandhyadeep offers professional facials, advanced facials, Medi-Facials, HydraFacial and Korean skincare treatments in Ahilyanagar. Each facial treatment is selected according to individual skin type, skin condition and skincare goals to improve hydration, skin texture and overall skin radiance."
    ]
   ],
@@ -3989,7 +3989,7 @@
     "Where Can I Get Professional Acne Treatment and Skin Rejuvenation in Ahilyanagar?"
    ],
    [
-    "पिंपल्स, पिगमेंटेशन, असमान पोत, निस्तेजपणा आणि इतर तक्रारींसाठी संध्यादीपमध्ये प्रोफेशनल ट्रीटमेंट आहेत: ॲक्ने केअर, केमिकल पील, कार्बन पील, डर्माप्लानिंग. त्वचा तपासून योग्य ट्रीटमेंट ठरते.",
+    "पिंपल्स, पिगमेंटेशन, असमान पोत, निस्तेजपणा आणि इतर तक्रारींसाठी संध्यादीपमध्ये प्रोफेशनल ट्रीटमेंट आहेत: ॲक्ने केअर, Chemical Peel, Carbon Peel, Dermaplaning. त्वचा तपासून योग्य ट्रीटमेंट ठरते.",
     "Sandhyadeep provides professional skin treatments for acne, pigmentation, uneven skin texture, dullness and other common skin concerns. Available treatments include acne care, chemical peels, carbon peel, dermaplaning and skin rejuvenation procedures. A professional skin assessment helps determine the most suitable treatment according to individual skin needs."
    ]
   ],
@@ -4009,17 +4009,17 @@
     "What Permanent Makeup (PMU) Services Are Available at Sandhyadeep?"
    ],
    [
-    "मशीन आयब्रो PMU, पावडर ब्रोज, ओम्ब्रे ब्रोज, मायक्रोब्लेडिंग, लिप ब्लशिंग, परमनंट लिप कलर आणि लिप न्यूट्रलायझेशन.",
+    "मशीन आयब्रो PMU, Powder Brows, Ombre Brows, Microblading, Lip Blushing, परमनंट Lip Colour आणि Lip Neutralisation.",
     "Sandhyadeep specialises in professional Permanent Makeup (PMU) services, including machine-based eyebrow PMU, powder brows, ombré brows, microblading, lip blushing, permanent lip colour and lip neutralisation. These specialised cosmetic procedures are designed to enhance natural facial features with carefully selected techniques and pigments."
    ]
   ],
   [
    [
-    "आयब्रो मायक्रोब्लेडिंग आणि परमनंट लिप ब्लश करता का?",
+    "आयब्रो Microblading आणि परमनंट Lip Blush करता का?",
     "Does Sandhyadeep Offer Eyebrow Microblading and Permanent Lip Blush Treatment?"
    ],
    [
-    "हो. मायक्रोब्लेडिंग, मशीन PMU आयब्रो, नॅनो ब्लेडिंग, पावडर आणि ओम्ब्रे ब्रोज; तसंच परमनंट लिप ब्लश आणि लिप न्यूट्रलायझेशन. प्रत्येक प्रक्रिया कन्सल्टेशनने सुरू होते.",
+    "हो. Microblading, मशीन PMU आयब्रो, Nano Blading, Powder आणि Ombre Brows; तसंच परमनंट Lip Blush आणि Lip Neutralisation. प्रत्येक प्रक्रिया कन्सल्टेशनने सुरू होते.",
     "Yes. Sandhyadeep offers eyebrow microblading, machine-based PMU eyebrows, nano blading, powder brows and ombré brows. We also provide permanent lip blush and lip neutralisation treatments. Each procedure begins with a consultation to understand the client’s requirements, lip or eyebrow condition and desired results."
    ]
   ],
@@ -4080,7 +4080,7 @@
    "Our team washes or sanitises their hands and wears fresh gloves for treatments that need them."
   ],
   [
-   "पील, हेअर कलर, वॅक्सिंग, मायक्रो-नीडलिंग आणि PMU आधी त्वचा, ॲलर्जी आणि आरोग्याबद्दल विचारतो; पॅच टेस्ट सुचवू शकतो.",
+   "पील, हेअर कलर, वॅक्सिंग, Micro-needling आणि PMU आधी त्वचा, ॲलर्जी आणि आरोग्याबद्दल विचारतो; पॅच टेस्ट सुचवू शकतो.",
    "Before treatments such as peels, hair colour, waxing, micro-needling and PMU, we ask about your skin, allergies and health, and may advise a patch test."
   ],
   [
