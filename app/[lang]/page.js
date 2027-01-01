@@ -32,7 +32,7 @@ export default async function Home({ params }) {
     </article>
   );
   return (<>
-    <div className="hero"><div><h1><em>Where Your Glow Begins</em></h1><p>{t(T.tag)}</p><Button href={wa(t(T.bookMsg))}>{t(T.book)}</Button></div></div>
+    <div className="hero spa"><div><h1><em>Where Your Glow Begins</em></h1><p>{t(T.tag)}</p><Button href={wa(t(T.bookMsg))}>{t(T.book)}</Button></div></div>
     <section><Head title={t(T.services)} />
       <div className="cards">{SERVICES.map((s) => (<Link key={s.id} className="card" href={`/${lang}/services/${s.id}/`}><Img src={s.images[0].src} /><h3>{t(s.title)}</h3></Link>))}</div>
     </section>
