@@ -5,7 +5,7 @@ export const Photo = ({ lang, label, tall }) => (
 );
 export const Head = ({ title, sub }) => (<div className="head"><h2>{title}</h2>{sub && <p>{sub}</p>}</div>);
 export const Banner = ({ title }) => (<div className="banner"><h1>{title}</h1></div>);
-export const Button = ({ href, children }) => <a className="btn" href={href}>{children}</a>;
+export const Button = ({ href, alt, children }) => <a className={alt ? 'btn alt' : 'btn'} href={href}>{children}</a>;
 
 export const Visit = ({ lang }) => (
   <section>

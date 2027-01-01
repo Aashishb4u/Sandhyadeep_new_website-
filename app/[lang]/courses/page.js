@@ -7,7 +7,7 @@ export default async function Courses({ params }) {
     <section><div className="cards courses">{COURSES.map((c) => (
       <article key={c.name[1]} className="card pad"><h3>{t(c.name)}</h3><p>{t(c.about)}</p>
         <p><b>{c.fee}</b> · {c.days} {t(['दिवस', 'days'])}</p>
-        <Button href={wa(t([`नमस्कार, मला ${c.name[0]} कोर्सची माहिती हवी आहे.`, `Hello, I would like details of the ${c.name[1]} course.`]))}>WhatsApp</Button></article>))}</div>
+        <Button alt href={wa(t([`नमस्कार, मला ${c.name[0]} कोर्सची माहिती हवी आहे.`, `Hello, I would like details of the ${c.name[1]} course.`]))}>WhatsApp</Button></article>))}</div>
       <p className="terms">{t(['*कोर्स फी वेळोवेळी बदलू शकते. अटी लागू.', '*Course fees may change from time to time. Terms apply.'])}</p>
     </section>
     <section><Head title={t(['महत्त्वाचं', 'Good to know'])} /><ul className="list">

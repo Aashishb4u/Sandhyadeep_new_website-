@@ -5,6 +5,6 @@ export default async function Blog({ params }) {
   return (<>
     <Banner title={t(T.blog)} />
     <section><div className="cards three">{POSTS[lang].map(([title, url]) => (<a key={url} className="card" href={url}><Photo lang={lang} label={title} /><h3>{title}</h3></a>))}</div>
-      <Button href="https://sandhyadeep.in/all-blogs/">{t(T.all)}</Button></section>
+      <Button alt href="https://sandhyadeep.in/all-blogs/">{t(T.all)}</Button></section>
   </>);
 }
