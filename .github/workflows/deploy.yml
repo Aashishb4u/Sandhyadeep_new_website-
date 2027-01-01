@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Copy files to VPS
+      - name: Copy files to VPS and restart the site
         env:
           SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
           KNOWN_HOSTS: ${{ secrets.VPS_KNOWN_HOSTS }}
@@ -34,3 +34,6 @@ jobs:
           rsync -az --exclude='.git/' --exclude='.github/' --exclude='.env*' \
             -e "ssh -i ~/.ssh/deploy_key -p $PORT" \
             ./ "$USER_NAME@$HOST:/home/sandhyadeep_new_website/"
+          # nvm-installed Node is not on PATH in a non-interactive SSH shell.
+          ssh -i ~/.ssh/deploy_key -p "$PORT" "$USER_NAME@$HOST" \
+            'source ~/.nvm/nvm.sh 2>/dev/null; cd /home/sandhyadeep_new_website && npm run pm2'
