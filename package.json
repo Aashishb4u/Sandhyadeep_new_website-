@@ -1,1 +1,15 @@
-{"name":"sandhyadeep-website","private":true,"scripts":{"dev":"next dev","build":"next build"},"dependencies":{"next":"^16.5.3","react":"^19.3.1","react-dom":"^19.3.1"}}
+{
+  "name": "sandhyadeep-website",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "pm2": "\"$npm_execpath\" ci && next build && pm2 startOrReload ecosystem.config.cjs"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "serve": "^14.2.8"
+  }
+}
