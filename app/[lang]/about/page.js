@@ -1,5 +1,6 @@
 import { LANGS, T, meta, SITE, pick } from '@/lib/data';
-import { Banner, Head, Img } from '@/components/ui';
+import { Banner, Head, Ticks } from '@/components/ui';
+import Photos from '@/components/Photos';
 export const dynamicParams = false;
 export const generateStaticParams = () => LANGS.map((lang) => ({ lang }));
 export const generateMetadata = meta(T.about);
@@ -17,10 +18,10 @@ export default async function About({ params }) {
   const [first, ...rest] = SITE.aboutPhotos;
   return (<>
     <Banner title={t(T.about)} />
-    <section className="bio"><Img tall src={first.src} alt={first.alt} /><div><Head title={t(T.owner)} sub={t(T.ownerRole)} />{STORY.map((p) => <p key={p[1]} className="para">{t(p)}</p>)}</div></section>
-    <section><Head title={t(['शिक्षण आणि प्रमाणपत्रं', 'Certificates & qualifications'])} /><ul className="list">{SITE.qualifications.map((c) => <li key={c}>{c}</li>)}</ul>
-      <div className="cards photos">{SITE.certificates.map((i) => <a key={i.src} href={i.src}><img className="pic whole" src={i.src} alt={i.alt} loading="lazy" /></a>)}</div></section>
-    <section><Head title={t(['पुरस्कार आणि आठवणी', 'Awards & achievements'])} /><div className="cards photos">{rest.map((i) => <Img key={i.src} src={i.src} alt={i.alt} />)}</div></section>
-    <section><Head title={t(['क्लायंट्सचे अनुभव', 'Stories of transformation'])} /><div className="cards">{SITE.stories.map(([who, text]) => <blockquote key={who} className="card pad"><p>“{text}”</p><p><b>{who}</b></p></blockquote>)}</div></section>
+    <section className="bio"><img className="pic" src={first.src} alt={first.alt} /><div><Head title={t(T.owner)} sub={t(T.ownerRole)} />{STORY.map((p) => <p key={p[1]} className="para">{t(p)}</p>)}</div></section>
+    <section><Head title={t(['शिक्षण आणि प्रमाणपत्रं', 'Certificates & qualifications'])} /><div className="panel"><Ticks items={SITE.qualifications} /></div>
+      <Photos lang={lang} photos={SITE.certificates} label={t(['प्रमाणपत्र', 'Certificate'])} className="whole" /></section>
+    <section><Head title={t(['पुरस्कार आणि आठवणी', 'Awards & achievements'])} /><Photos lang={lang} photos={rest} label={t(['पुरस्कार आणि आठवणी', 'Awards & achievements'])} /></section>
+    <section><Head title={t(['क्लायंट्सचे अनुभव', 'Stories of transformation'])} /><div className="stories">{SITE.stories.map(([who, text]) => <blockquote key={who} className="card pad"><p className="quote">“{text}”</p><p><b>{who}</b></p></blockquote>)}</div></section>
   </>);
 }

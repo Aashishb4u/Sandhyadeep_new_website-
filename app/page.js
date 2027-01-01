@@ -5,7 +5,7 @@ export default function Welcome() {
     <Shell lang="mr">
       <div className="welcome spa">
         <h1><em>Where Your Glow Begins</em></h1>
-        <div><Link className="btn alt" href="/mr/">मराठी</Link> <Link className="btn alt" href="/en/">English</Link></div>
+        <div className="row"><Link className="btn alt" href="/mr/">मराठी</Link><Link className="btn alt" href="/en/">English</Link></div>
       </div>
     </Shell>
   );

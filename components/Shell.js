@@ -3,6 +3,8 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { LANGS, MENU, T, PHONE, LOGO, pick, wa, BOOK } from '@/lib/data';
+import Icon from './Icon';
+import OpenNow from './OpenNow';
 
 export default function Shell({ lang, children }) {
   const [open, setOpen] = useState(false);
@@ -12,7 +14,7 @@ export default function Shell({ lang, children }) {
   // A blog post exists in one language only, so its switch leads to the other language's blog list.
   const otherHref = path === '/' ? `/${other}/` : path.startsWith(`/${lang}/`) ? path.replace(`/${lang}`, `/${other}`) : `/${other}/blog/`;
   // Open the treatment named in the address (links from blog posts).
-  useEffect(() => { document.documentElement.lang = lang; document.getElementById(location.hash.slice(1))?.setAttribute('open', ''); }, [path, lang]);
+  useEffect(() => { document.documentElement.lang = lang; const named = document.getElementById(location.hash.slice(1)); if (named?.tagName === 'DETAILS') named.open = true; }, [path, lang]);
   useEffect(() => {
     if (!open) return;
     const close = (e) => { if (e.key === 'Escape') { setOpen(false); document.querySelector('.burger').focus(); } };
@@ -26,7 +28,7 @@ export default function Shell({ lang, children }) {
     <div lang={lang} className={open ? 'shell open' : 'shell'} onClick={(e) => e.target === e.currentTarget && setOpen(false)}>
       <a className="skip" href="#main">{t(T.skip)}</a>
       <header className="top">
-        <button className="burger" aria-label={t(T.menu)} aria-expanded={open} onClick={() => setOpen(!open)}>{open ? '✕' : '☰'}</button>
+        <button className="burger" aria-label={t(T.menu)} aria-expanded={open} onClick={() => setOpen(!open)}><Icon name={open ? 'close' : 'menu'} /></button>
         <Link href={`/${lang}/`} className="logo"><img src={LOGO} alt={t(T.brand)} /></Link>
         {langSwitch}
       </header>
@@ -38,7 +40,7 @@ export default function Shell({ lang, children }) {
         })}</nav>
         <a className="btn" href={BOOK}>{t(T.book)}</a>
         <div className="info">
-          <p>{t(T.hours)}<br />{t(T.closed)}</p>
+          <p>{t(T.hours)}<br />{t(T.closed)}<br /><OpenNow lang={lang} /></p>
           <p><a href={`tel:+${PHONE}`}>+91 94220 86335</a></p>
           <p><a href="https://www.instagram.com/deepaa.bhagwat">Instagram</a> · <a href="https://www.facebook.com/deepaa09">Facebook</a> · <a href="https://www.youtube.com/@DeepaaBhagwat">YouTube</a></p>
           {langSwitch}

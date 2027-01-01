@@ -8,6 +8,6 @@ export default async function Blog({ params }) {
   const { lang } = await params;
   return (<>
     <Banner title={pick(lang, T.blog)} />
-    <section><PostCards posts={postsIn(lang)} as="h2" /></section>
+    <section><PostCards posts={postsIn(lang)} as="h2" lead /></section>
   </>);
 }
