@@ -56,3 +56,13 @@ section{padding:56px 6vw;scroll-margin-top:60px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .stars{color:var(--orange);letter-spacing:3px}
+/* Colour rule: solid areas at the top are magenta, at the bottom orange; sidebar stays shaded. */
+.banner{background:var(--pink)}
+.strip{background:var(--orange)}
+@media (max-width:860px){
+  .top{background:var(--pink);color:#fff}
+  .top .logo img{filter:none}
+  .burger{background:#fff;color:var(--pink)}
+  .actions a,.actions a+a{background:var(--orange)}
+  .actions a+a{border-left:1px solid #fff}
+}
