@@ -620,8 +620,8 @@
      "items": [
       {
        "name": [
-        "आयब्रो शेपिंग",
-        "Eyebrow Shaping"
+        "आयब्रो शेपिंग (वॅक्सने)",
+        "Eyebrow Shaping (with wax)"
        ],
        "price": [
         "₹150",
@@ -1183,8 +1183,8 @@
       },
       {
        "name": [
-        "Carbon Peel फेशियल",
-        "Carbon Peel Facial"
+        "Carbon Peel फेशियल (Black Doll / Hollywood Facial)",
+        "Carbon Peel Facial (Black Doll / Hollywood Facial)"
        ],
        "price": [
         "₹3,000",
@@ -1464,6 +1464,38 @@
         "उजळ, एकसारखी दिसणारी त्वचा",
         "Brighter, even-looking skin"
        ]
+      },
+      {
+       "name": [
+        "Seanergy Peel",
+        "Seanergy Peel"
+       ],
+       "price": "",
+       "note": ""
+      },
+      {
+       "name": [
+        "AHA Peel",
+        "AHA Peel"
+       ],
+       "price": "",
+       "note": ""
+      },
+      {
+       "name": [
+        "BHA Peel",
+        "BHA Peel"
+       ],
+       "price": "",
+       "note": ""
+      },
+      {
+       "name": [
+        "Glycolic Acid Peel",
+        "Glycolic Acid Peel"
+       ],
+       "price": "",
+       "note": ""
       }
      ]
     },
@@ -1658,8 +1690,14 @@
         "टॅटू काढणे",
         "Tattoo removal"
        ],
-       "price": "",
-       "note": ""
+       "price": [
+        "₹500",
+        "₹500"
+       ],
+       "note": [
+        "प्रति चौरस इंच, प्रति सिटिंग",
+        "Per square inch, per sitting"
+       ]
       }
      ]
     }
@@ -2794,6 +2832,151 @@
      [
       "+91 94220 86335 वर कॉल किंवा WhatsApp करा.",
       "Call or WhatsApp us on +91 94220 86335."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "makeup",
+   "title": [
+    "मेकअप",
+    "Makeup"
+   ],
+   "intro": [
+    "तुमचं लग्न असो, पार्टी किंवा खास कार्यक्रम, संध्यादीपमधील मेकअप आर्टिस्ट तुम्हाला शोभेल असा लुक तयार करतात. पार्टीसाठी सॉफ्ट-ग्लॅम, कार्यक्रमांसाठी हाय-डेफिनिशन आणि कायम सुंदर दिसणारा ब्रायडल मेकअप, तुमचे कपडे, त्वचेचा रंग आणि आवडीनुसार. ब्रायडल मेकअपसाठी लवकर बुकिंग करा.",
+    "At Sandhyadeep Beauty Parlour, our makeup artists create a look that suits you, whether it is your wedding day, a party or a special occasion. We offer soft-glam party makeup, high-definition makeup for events and timeless bridal makeup, planned around your outfit, skin tone and preferences. We recommend booking early for bridal makeup."
+   ],
+   "groups": [
+    {
+     "title": [
+      "मेकअप",
+      "Makeup Magic"
+     ],
+     "intro": "",
+     "items": [
+      {
+       "name": [
+        "पार्टी मेकअप",
+        "Party Makeup"
+       ],
+       "price": [
+        "₹2,500 पासून",
+        "From ₹2,500"
+       ],
+       "note": [
+        "तुमचं नैसर्गिक सौंदर्य खुलवणारा सॉफ्ट ग्लॅम.",
+        "Soft glam that enhances your natural beauty."
+       ]
+      },
+      {
+       "name": [
+        "स्पेशल इव्हेंट मेकअप",
+        "Special Event"
+       ],
+       "price": [
+        "₹5,000 पासून",
+        "From ₹5,000"
+       ],
+       "note": [
+        "महत्त्वाच्या क्षणांसाठी हाय-डेफिनिशन लुक.",
+        "High-definition elegance for your most important moments."
+       ]
+      },
+      {
+       "name": [
+        "ब्रायडल मेकअप",
+        "Bridal Makeup"
+       ],
+       "price": [
+        "₹10,000 पासून",
+        "From ₹10,000"
+       ],
+       "note": [
+        "तुमच्या खास दिवसासाठी कायम सुंदर दिसणारा लुक.",
+        "Timeless beauty designed for your big day."
+       ]
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "/img/makeup-sandhyadeep.webp",
+     "alt": ""
+    }
+   ],
+   "details": [
+    {
+     "id": "makeup",
+     "title": [
+      "मेकअप",
+      "Makeup"
+     ],
+     "text": [
+      "ब्रायडल मेकअप, सॉफ्ट-ग्लॅम पार्टी मेकअप आणि साखरपुडा, रिसेप्शन व इतर कार्यक्रमांसाठी हाय-डेफिनिशन मेकअप. कपडे, त्वचेचा रंग आणि आवडीनुसार आखणी. ब्रश आणि साधनं प्रत्येक क्लायंटनंतर स्वच्छ आणि निर्जंतुक; उत्पादनं त्वचेनुसार.",
+      "Whether it is your wedding day, a party or a special event, our makeup artists create a look that suits you. We offer bridal makeup, soft-glam party makeup and high-definition makeup for engagements, receptions and other occasions, planned around your outfit, skin tone and preferences. We recommend booking early for bridal makeup. Brushes and tools are cleaned and sanitised between clients, and products are chosen to suit your skin."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     [
+      "कोणत्या प्रकारचे मेकअप करता?",
+      "What types of make-up do you offer?"
+     ],
+     [
+      "पार्टी, स्पेशल इव्हेंट आणि ब्रायडल मेकअप.",
+      "Party, special event and bridal make-up."
+     ]
+    ],
+    [
+     [
+      "पार्टी मेकअपची सुरुवातीची किंमत किती?",
+      "What is the starting price for party make-up?"
+     ],
+     [
+      "₹2,500 पासून.",
+      "It starts from ₹2,500."
+     ]
+    ],
+    [
+     [
+      "ब्रायडल मेकअपची सुरुवातीची किंमत किती?",
+      "What is the starting price for bridal make-up?"
+     ],
+     [
+      "₹10,000 पासून.",
+      "It starts from ₹10,000."
+     ]
+    ],
+    [
+     [
+      "ब्रायडल मेकअप किती आधी बुक करावा?",
+      "How early should I book bridal make-up?"
+     ],
+     [
+      "तारीख ठरवता यावी म्हणून लवकर बुक करा.",
+      "We recommend booking early, so your date can be planned."
+     ]
+    ],
+    [
+     [
+      "लुक माझ्या कपड्यांना जुळेल का?",
+      "Will the look match my outfit?"
+     ],
+     [
+      "हो. कपडे, त्वचेचा रंग आणि आवडीनुसार आखणी करतो.",
+      "Yes. It is planned around your outfit, skin tone and choices."
+     ]
+    ],
+    [
+     [
+      "माझा लुक कसा ठरवू?",
+      "How can I plan my look?"
+     ],
+     [
+      "आम्हाला WhatsApp वर मेसेज करा.",
+      "Send us a message on WhatsApp."
      ]
     ]
    ]

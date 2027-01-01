@@ -1,11 +1,12 @@
 import Link from 'next/link';
-import { LOGO } from '@/lib/data';
+import Shell from '@/components/Shell';
 export default function Welcome() {
   return (
-    <div className="welcome">
-      <h1><img src={LOGO} alt="Sandhyadeep" /></h1>
-      <p><em>Where Your Glow Begins</em></p>
-      <div><Link className="btn" href="/mr/">मराठी</Link> <Link className="btn" href="/en/">English</Link></div>
-    </div>
+    <Shell lang="mr">
+      <div className="welcome">
+        <h1><em>Where Your Glow Begins</em></h1>
+        <div><Link className="btn alt" href="/mr/">मराठी</Link> <Link className="btn alt" href="/en/">English</Link></div>
+      </div>
+    </Shell>
   );
 }

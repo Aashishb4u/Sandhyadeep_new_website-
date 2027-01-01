@@ -10,7 +10,7 @@ export default function Shell({ lang, children }) {
   const other = lang === 'mr' ? 'en' : 'mr';
   const t = (v) => pick(lang, v);
   // A blog post exists in one language only, so its switch leads to the other language's blog list.
-  const otherHref = path.startsWith(`/${lang}/`) ? path.replace(`/${lang}`, `/${other}`) : `/${other}/blog/`;
+  const otherHref = path === '/' ? `/${other}/` : path.startsWith(`/${lang}/`) ? path.replace(`/${lang}`, `/${other}`) : `/${other}/blog/`;
   // Open the treatment named in the address (links from blog posts).
   useEffect(() => { document.getElementById(location.hash.slice(1))?.setAttribute('open', ''); }, [path]);
   const Switch = () => <Link className="lang" href={otherHref}>{other === 'mr' ? 'मराठी' : 'English'}</Link>;

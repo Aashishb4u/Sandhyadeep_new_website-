@@ -4,4 +4,4 @@
 - Logo is never recoloured (white). No videos, no footer. Never invent prices, reviews or offers.
 - Work on branch `website-design`; `main` auto-deploys, so push there only when the owner says so.
 - Marathi pages use mixed language: technical treatment names in English letters (Hydra Facial, Microblading, PMU) for SEO; everyday words (फेशियल, कोर्स, फी) in Devanagari. Show previews in English.
-- Content comes from the old sandhyadeep.in: `content/site.json` (services, courses, FAQs, gallery) and `content/posts.json` (blogs, served at their old `/slug/` address). Copy facts exactly. Batch max 20. No bridal makeup promotion; ask before adding a Makeup page.
+- Content comes from the old sandhyadeep.in: `content/site.json` (services, courses, FAQs, gallery) and `content/posts.json` (blogs, served at their old `/slug/` address). Copy facts exactly. Batch max 20. The owner approved the Makeup page with bridal prices; do not promote bridal makeup elsewhere. Not offered: HIFU, Cryo Facial, Moroccan Gold Spa. Black Doll and Hollywood Facial are the Carbon Peel.
