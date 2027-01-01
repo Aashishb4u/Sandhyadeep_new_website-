@@ -1,4 +1,4 @@
-:root{--cream:#FFF6E8;--ink:#001F14;--pink:#B00059;--orange:#FF7A00;--grad:linear-gradient(180deg,var(--pink),var(--orange));--side:270px}
+:root{--cream:#FFF6E8;--ink:#00331F;--pink:#B00059;--orange:#FF7A00;--grad:linear-gradient(180deg,var(--pink),var(--orange));--side:270px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--cream);color:var(--ink);font:17px/1.65 Mukta,sans-serif;overflow-x:hidden}
@@ -49,7 +49,7 @@ section{padding:56px 6vw;scroll-margin-top:60px}
   .open .side{transform:none;visibility:visible}
   .open .page,.open .top{transform:translateX(var(--side))}
   .actions{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:15;text-align:center;color:#fff}
-  .actions a{padding:14px;background:#128C4A}.actions a+a{background:var(--pink)}
+  .actions a{padding:14px;background:var(--ink)}.actions a+a{background:var(--pink)}
   section{padding:40px 16px}
   .cards{grid-template-columns:repeat(2,1fr);gap:12px}.cards.three,.cards.courses{grid-template-columns:1fr}
   .card h3{font-size:17px}.hero{min-height:75vh;padding:18px}.banner{height:200px}
