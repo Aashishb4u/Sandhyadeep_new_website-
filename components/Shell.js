@@ -42,7 +42,7 @@ export default function Shell({ lang, children }) {
         <div className="info">
           <p>{t(T.hours)}<br />{t(T.closed)}<br /><OpenNow lang={lang} /></p>
           <p><a href={`tel:+${PHONE}`}>+91 94220 86335</a></p>
-          <p><a href="https://www.instagram.com/deepaa.bhagwat">Instagram</a> · <a href="https://www.facebook.com/deepaa09">Facebook</a> · <a href="https://www.youtube.com/@DeepaaBhagwat">YouTube</a></p>
+          <p className="social"><a href="https://www.instagram.com/deepaa.bhagwat">Instagram</a><a href="https://www.facebook.com/deepaa09">Facebook</a><a href="https://www.youtube.com/@DeepaaBhagwat">YouTube</a></p>
           {langSwitch}
         </div>
       </aside>
