@@ -1,7 +1,8 @@
-import { LANGS, T, SITE, PHONE, pick } from '@/lib/data';
+import { LANGS, T, meta, SITE, PHONE, pick } from '@/lib/data';
 import { Banner, Visit, Faqs } from '@/components/ui';
 export const dynamicParams = false;
 export const generateStaticParams = () => LANGS.map((lang) => ({ lang }));
+export const generateMetadata = meta(T.contact);
 export default async function Contact({ params }) {
   const { lang } = await params;
   return (<>

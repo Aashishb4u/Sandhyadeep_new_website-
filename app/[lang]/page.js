@@ -1,13 +1,14 @@
-import Link from 'next/link';
-import { LANGS, T, SERVICES, COURSES, REVIEWS, pick, wa } from '@/lib/data';
+import { LANGS, T, COURSES, REVIEWS, pick, wa, BOOK } from '@/lib/data';
 import { POSTS, postsIn, findPost } from '@/lib/posts';
-import { Img, Head, Button, Visit, PostCards } from '@/components/ui';
+import { Img, Head, Button, Visit, ServiceCards, PostCards } from '@/components/ui';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => [...LANGS, ...POSTS.map((p) => p.slug)].map((lang) => ({ lang }));
 export async function generateMetadata({ params }) {
-  const post = findPost((await params).lang);
-  return post ? { title: `${post.title} | Sandhyadeep`, description: post.excerpt } : {};
+  const { lang } = await params;
+  const post = findPost(lang);
+  if (post) return { title: `${post.title} | Sandhyadeep`, description: post.excerpt };
+  return { title: `${pick(lang, T.brand)} | ${pick(lang, T.tag)}`, description: pick(lang, T.story) };
 }
 
 // Offers as published on the old site.
@@ -28,21 +29,21 @@ export default async function Home({ params }) {
       <h1>{post.title}</h1>
       {post.image && <Img src={post.image} />}
       <div dangerouslySetInnerHTML={{ __html: post.html }} />
-      <Button href={wa(pick(post.lang, T.bookMsg))}>{pick(post.lang, T.book)}</Button>
+      <Button href={BOOK}>{pick(post.lang, T.book)}</Button>
     </article>
   );
   return (<>
-    <div className="hero spa"><div><h1><em>Where Your Glow Begins</em></h1><p>{t(T.tag)}</p><Button href={wa(t(T.bookMsg))}>{t(T.book)}</Button></div></div>
+    <div className="hero spa"><div><h1><em>Where Your Glow Begins</em></h1><p>{t(T.tag)}</p><Button href={BOOK}>{t(T.book)}</Button></div></div>
     <section><Head title={t(T.services)} />
-      <div className="cards">{SERVICES.map((s) => (<Link key={s.id} className="card" href={`/${lang}/services/${s.id}/`}><Img src={s.images[0].src} /><h3>{t(s.title)}</h3></Link>))}</div>
+      <ServiceCards lang={lang} />
     </section>
     <section className="spa"><div className="box"><Head title={t(T.owner)} sub={t(T.ownerRole)} /><p>{t(T.story)}</p><Button alt href={`/${lang}/about/`}>{t(T.about)}</Button></div></section>
     <section><Head title={t(T.offers)} />
       <div className="cards courses">{OFFERS.map((o) => (<article key={o.title[1]} className="card pad"><h3>{t(o.title)}</h3><p>{t(o.text)}</p>
         <ul className="terms">{o.terms.map((x) => <li key={x[1]}>• {t(x)}</li>)}</ul></article>))}</div>
-      <Button alt href={wa(t(['नमस्कार, मला ऑफरबद्दल माहिती हवी आहे.', 'Hello, I would like to know about your offers.']))}>WhatsApp</Button>
+      <Button alt href={wa(t(['नमस्कार, मला ऑफरबद्दल माहिती हवी आहे.', 'Hello, I would like to know about your offers.']))}>{t(T.ask)}</Button>
     </section>
-    <section className="spa"><Head title={t(T.reviews)} /><div className="cards three">{REVIEWS.map(([who, text]) => (<blockquote key={who} className="card pad"><p className="stars">★★★★★</p><p>“{text}”</p><p><b>{who}</b> · Google</p></blockquote>))}</div><Button alt href="https://search.google.com/local/reviews?placeid=ChIJ5ckRPoqw3DsRHOvby1AdT2Q">{t(T.readReviews)}</Button></section>
+    <section className="spa"><Head title={t(T.reviews)} /><div className="cards">{REVIEWS.map(([who, text]) => (<blockquote key={who} className="card pad"><p className="stars" role="img" aria-label="5/5">★★★★★</p><p>“{text}”</p><p><b>{who}</b> · Google</p></blockquote>))}</div><Button alt href="https://search.google.com/local/reviews?placeid=ChIJ5ckRPoqw3DsRHOvby1AdT2Q">{t(T.readReviews)}</Button></section>
     <section><Head title={t(T.courses)} />
       <ul className="list">{COURSES.map((c) => (<li key={c.name[1]}><span>{t(c.name)}</span><b>{c.fee}</b></li>))}</ul>
       <Button alt href={`/${lang}/courses/`}>{t(T.all)}</Button>

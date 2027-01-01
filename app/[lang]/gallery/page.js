@@ -1,7 +1,8 @@
-import { LANGS, T, SITE, pick } from '@/lib/data';
+import { LANGS, T, meta, SITE, pick } from '@/lib/data';
 import { Banner, Head, Img } from '@/components/ui';
 export const dynamicParams = false;
 export const generateStaticParams = () => LANGS.map((lang) => ({ lang }));
+export const generateMetadata = meta(T.gallery);
 export default async function Gallery({ params }) {
   const { lang } = await params; const t = (v) => pick(lang, v);
   return (<>

@@ -1,7 +1,8 @@
-import { LANGS, T, SITE, pick } from '@/lib/data';
+import { LANGS, T, meta, SITE, pick } from '@/lib/data';
 import { Banner, Head, Img } from '@/components/ui';
 export const dynamicParams = false;
 export const generateStaticParams = () => LANGS.map((lang) => ({ lang }));
+export const generateMetadata = meta(T.about);
 
 const STORY = [
   ['तीन दशकांहून अधिक काळ संध्यादीप ब्युटी पार्लर म्हणजे महिलांच्या सौंदर्य सेवेत विश्वास, सुंदरता आणि उत्कृष्टता. १९९३ पासून साध्या सुरुवातीपासून संध्यादीप अहमदनगर (अहिल्यानगर) आणि परिसरातील हजारो महिलांचं विश्वासाचं ठिकाण बनलं आहे.', 'For over three decades, Sandhyadeep Beauty Parlour has been a name synonymous with trust, elegance, and excellence in women’s beauty care. Since 1993, Sandhyadeep has grown from a humble beginning into a trusted beauty destination for thousands of women in Ahmednagar (Ahilyanagar) and beyond.'],
@@ -16,10 +17,10 @@ export default async function About({ params }) {
   const [first, ...rest] = SITE.aboutPhotos;
   return (<>
     <Banner title={t(T.about)} />
-    <section><Img tall src={first.src} alt={first.alt} /><Head title={t(T.owner)} sub={t(T.ownerRole)} />{STORY.map((p) => <p key={p[1]} className="para">{t(p)}</p>)}</section>
+    <section className="bio"><Img tall src={first.src} alt={first.alt} /><div><Head title={t(T.owner)} sub={t(T.ownerRole)} />{STORY.map((p) => <p key={p[1]} className="para">{t(p)}</p>)}</div></section>
     <section><Head title={t(['शिक्षण आणि प्रमाणपत्रं', 'Certificates & qualifications'])} /><ul className="list">{SITE.qualifications.map((c) => <li key={c}>{c}</li>)}</ul>
       <div className="cards photos">{SITE.certificates.map((i) => <a key={i.src} href={i.src}><img className="pic whole" src={i.src} alt={i.alt} loading="lazy" /></a>)}</div></section>
     <section><Head title={t(['पुरस्कार आणि आठवणी', 'Awards & achievements'])} /><div className="cards photos">{rest.map((i) => <Img key={i.src} src={i.src} alt={i.alt} />)}</div></section>
-    <section><Head title={t(['क्लायंट्सचे अनुभव', 'Stories of transformation'])} /><div className="cards three">{SITE.stories.map(([who, text]) => <blockquote key={who} className="card pad"><p>“{text}”</p><p><b>{who}</b></p></blockquote>)}</div></section>
+    <section><Head title={t(['क्लायंट्सचे अनुभव', 'Stories of transformation'])} /><div className="cards">{SITE.stories.map(([who, text]) => <blockquote key={who} className="card pad"><p>“{text}”</p><p><b>{who}</b></p></blockquote>)}</div></section>
   </>);
 }
