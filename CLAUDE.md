@@ -3,3 +3,4 @@
 - Solid colour at the top is magenta, at the bottom orange #FF7A00; keep both slim, no large solid blocks. Sidebar stays pink-to-orange shaded.
 - Logo is never recoloured (white). No videos, no footer. Never invent prices, reviews or offers.
 - Work on branch `website-design`; `main` auto-deploys, so push there only when the owner says so.
+- Marathi pages use mixed language: technical treatment names in English letters (Hydra Facial, Microblading, PMU) for SEO; everyday words (फेशियल, कोर्स, फी) in Devanagari. Show previews in English.
