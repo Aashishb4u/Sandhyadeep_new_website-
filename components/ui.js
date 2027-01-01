@@ -28,7 +28,7 @@ export const Fold = ({ id, title, children }) => (<details id={id} className="fo
 export const Faqs = ({ lang, items }) => (
   <section>
     <Head title={pick(lang, ['नेहमीचे प्रश्न', 'Frequently asked questions'])} />
-    <div className="folds">{items.map(([q, a]) => <Fold key={q[1]} title={pick(lang, q)}>{pick(lang, a)}</Fold>)}</div>
+    <div className="folds asks">{items.map(([q, a]) => <Fold key={q[1]} title={pick(lang, q)}>{pick(lang, a)}</Fold>)}</div>
   </section>
 );
 

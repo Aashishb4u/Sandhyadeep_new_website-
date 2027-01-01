@@ -60,7 +60,8 @@ section{margin-top:88px}
 .banner h1{color:var(--pink);font-size:clamp(34px,3.9vw,54px)}
 .banner p{max-width:68ch;margin-top:18px}
 .banner+section{margin-top:40px}
-.head{margin-bottom:26px}.head h2{color:var(--pink);font-size:clamp(25px,2.4vw,34px)}.head p{margin-top:8px;max-width:60ch}
+.head{margin-bottom:26px}.head h2{color:var(--pink);font-size:clamp(25px,2.4vw,34px)}.head p{margin-top:12px;max-width:60ch}
+.head h2::after{content:'';display:block;width:56px;height:5px;margin-top:10px;border-radius:5px;background:var(--orange)}
 .strip{height:10px;border-radius:10px;background:var(--orange);margin-top:88px}
 .panel{background:#fff;border-radius:var(--round);padding:32px;box-shadow:var(--shadow)}
 .note{font-size:14px;margin-top:18px}
@@ -125,7 +126,7 @@ section.spa{padding-top:64px;padding-bottom:64px}
 
 /* Ticks, price lists, folds */
 .ticks{display:grid;gap:12px;width:100%}.ticks li{display:flex;gap:12px;align-items:flex-start}
-.ticks .icon{margin-top:2px;padding:4px;width:24px;height:24px;border-radius:50%;background:var(--blush);color:var(--pink);stroke-width:2.5}
+.ticks .icon{margin-top:2px;padding:4px;width:24px;height:24px;border-radius:50%;background:#ff7a0038;color:var(--ink);stroke-width:2.5}
 .panel .ticks:not(:first-child){margin-top:20px}.panel .ticks+.btn{margin-top:26px}
 .list li,.list li>a{display:flex;justify-content:space-between;align-items:baseline;gap:20px}
 .list li{padding:13px 0;border-bottom:1px solid var(--line)}.list li:last-child{border:0;padding-bottom:0}
@@ -159,6 +160,15 @@ section>.capsules+.btn{margin-top:38px}
 .fold[open]::details-content{height:auto}
 .folds{display:grid;gap:10px;align-items:start}.folds.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .card .fold{box-shadow:none;background:var(--blush)}
+/* FAQ capsules: same side shadow as the course capsules; the open question turns pink */
+.asks{gap:22px;padding-right:10px}
+.asks .fold{--tint:#b0005933;border-radius:34px;box-shadow:0 0 0 1px var(--line),8px 7px 0 var(--tint),12px 16px 28px #00331f17}
+.asks .fold:nth-child(even){--tint:#ff7a0040}
+.asks summary{min-height:64px;padding:14px 16px 14px 28px;border-radius:34px;transition:color .2s ease}
+.asks .fold[open] summary{color:var(--pink)}
+.asks .fold summary::after{width:36px;height:36px;margin:0;border:0;border-radius:50%;transform:none;background:#ff7a0038 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300331F' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3C/svg%3E") center/22px no-repeat}
+.asks .fold[open] summary::after{transform:rotate(180deg);background-color:var(--orange)}
+.asks .fold p{padding:0 28px 22px}
 
 /* Photo grids and viewer */
 .photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-flow:dense;gap:12px}
@@ -183,9 +193,9 @@ section>.capsules+.btn{margin-top:38px}
 .bio .pic{aspect-ratio:4/5;border-radius:var(--round);box-shadow:var(--shadow);position:sticky;top:var(--gap)}
 .reach{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:12px}
 .reach a{display:flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:14px 24px 14px 18px;font-weight:600;box-shadow:var(--shadow);overflow-wrap:anywhere;transition:transform .16s var(--ease-out)}
-.reach .icon,.fact .icon{color:var(--pink)}
+.reach .icon,.fact .icon{width:34px;height:34px;padding:7px;border-radius:50%;background:#ff7a0038;color:var(--ink)}
 .visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:20px}
-.fact{display:flex;gap:12px;margin-bottom:14px}.fact .icon{margin-top:3px}.fact a{margin:-6px 0;padding:6px 0}.fact .now{color:var(--pink)}
+.fact{display:flex;gap:12px;margin-bottom:14px}.fact .icon{margin-top:-3px}.fact a{margin:-6px 0;padding:6px 0}.fact .now{color:var(--pink)}
 .visit .row{margin-top:24px}
 .map{display:block;width:100%;height:100%;min-height:420px;border:0;border-radius:var(--round);background:var(--blush)}
 
