@@ -19,10 +19,10 @@ const FACTS = [['३५+', 'वर्षांचा अनुभव', '35+', 'y
 
 export default async function About({ params }) {
   const { lang } = await params; const t = (v) => pick(lang, v);
-  const [first, ...rest] = SITE.aboutPhotos;
+  const rest = SITE.aboutPhotos.slice(1); // the first one is the home page portrait
   return (<>
     <Banner title={t(T.about)} />
-    <section className="bio"><img className="pic" src={first.src} alt={first.alt} /><div><Head title={t(T.owner)} sub={t(T.ownerRole)} /><p className="para">{t(STORY[0])}</p>
+    <section className="bio"><img className="pic" src="/img/deepaa-bhagwat-aesthetician-sandhyadeep.webp" alt="Deepaa Bhagwat, founder and aesthetician at Sandhyadeep Beauty Parlour" /><div><Head title={t(T.owner)} sub={t(T.ownerRole)} /><p className="para">{t(STORY[0])}</p>
       <ul className="facts">{FACTS.map(([a, b, c, d]) => <li key={d}><b>{t([a, c])}</b>{t([b, d])}</li>)}</ul></div>
       <div className="folds two asks">{STORY.slice(1).map((p, i) => <Fold key={p[1]} title={t(MORE[i])}>{t(p)}</Fold>)}</div></section>
     <section><Head title={t(['शिक्षण आणि प्रमाणपत्रं', 'Certificates & qualifications'])} /><div className="panel"><Ticks items={SITE.qualifications} /></div>

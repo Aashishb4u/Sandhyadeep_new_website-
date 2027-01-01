@@ -23,17 +23,18 @@ export default function Shell({ lang, children }) {
   }, [open]);
   const isPost = path !== '/' && !LANGS.includes(path.split('/')[1]);
   const isOn = (slug, href) => (slug ? path.startsWith(href) || (slug === 'blog' && isPost) : path === href);
+  const logo = <><img src={LOGO[0]} alt="" /><span><img src={LOGO[1]} alt={t(T.brand)} /><small>{t(T.slogan)}</small></span></>;
   const langSwitch = <Link className="lang" lang={other} href={otherHref}>{other === 'mr' ? 'मराठी' : 'English'}</Link>;
   return (
     <div lang={lang} className={open ? 'shell open' : 'shell'} onClick={(e) => e.target === e.currentTarget && setOpen(false)}>
       <a className="skip" href="#main">{t(T.skip)}</a>
       <header className="top">
         <button className="burger" aria-label={t(T.menu)} aria-expanded={open} onClick={() => setOpen(!open)}><Icon name={open ? 'close' : 'menu'} /></button>
-        <Link href={`/${lang}/`} className="logo"><img src={LOGO} alt={t(T.brand)} /><small>{t(T.slogan)}</small></Link>
+        <Link href={`/${lang}/`} className="logo">{logo}</Link>
         {langSwitch}
       </header>
       <aside className="side" onClick={(e) => e.target.closest('a') && setOpen(false)}>
-        <Link href={`/${lang}/`} className="logo big"><img src={LOGO} alt={t(T.brand)} /><small>{t(T.slogan)}</small></Link>
+        <Link href={`/${lang}/`} className="logo big">{logo}</Link>
         <nav>{MENU.map(([slug, label]) => {
           const href = `/${lang}/${slug ? slug + '/' : ''}`;
           return <Link key={slug} href={href} className={isOn(slug, href) ? 'on' : ''} aria-current={path === href ? 'page' : undefined}>{t(label)}</Link>;
