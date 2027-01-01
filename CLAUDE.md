@@ -8,4 +8,4 @@
 - Every "Book an Appointment" button opens the booking app (`BOOK` in `lib/data.js`); WhatsApp buttons are for questions.
 - Marathi pages use mixed language: technical treatment names in English letters (Hydra Facial, Microblading, PMU) for SEO; everyday words (फेशियल, कोर्स, फी) in Devanagari. Show previews in English.
 - Content comes from the old sandhyadeep.in: `content/site.json` (services, courses, FAQs, gallery) and `content/posts.json` (blogs, served at their old `/slug/` address). Copy facts exactly. Batch max 20. The owner approved the Makeup page with bridal prices; do not promote bridal makeup elsewhere. Not offered: HIFU, Cryo Facial, Moroccan Gold Spa. Black Doll and Hollywood Facial are the Carbon Peel.
-- Scheduled blogs: a post in `content/posts.json` with a future `date` stays hidden until 10:00 India time that day; the daily deploy publishes it.
+- Scheduled blogs: a post in `content/posts.json` with a future `date` stays hidden until 10:00 India time that day; the daily deploy publishes it. Schedule one topic (Marathi + English together) every 15 days; the last one is on 2027-04-30.
