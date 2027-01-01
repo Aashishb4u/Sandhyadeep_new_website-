@@ -1,19 +1,24 @@
-import { T, COURSES, pick, wa } from '@/lib/data';
-import { Banner, Head, Button } from '@/components/ui';
+import { LANGS, T, SITE, COURSES, pick, wa } from '@/lib/data';
+import { Banner, Head, Button, Faqs } from '@/components/ui';
+export const dynamicParams = false;
+export const generateStaticParams = () => LANGS.map((lang) => ({ lang }));
+
+const ACADEMY = [['ब्युटी क्षेत्रातला ३५ वर्षांहून अधिक वारसा', 'Over 35 Years of Beauty Industry Legacy'], ['प्रोफेशनल ब्युटी, कॉस्मेटोलॉजी आणि ॲस्थेटिक्स शिक्षण', 'Professional Beauty, Cosmetology & Aesthetics Education'], ['प्रॅक्टिकल, हँड्स-ऑन शिकवण', 'Practical, Hands-on Learning Approach'], ['उद्योगाभिमुख प्रोफेशनल कोर्स', 'Industry-Oriented Professional Courses'], ['परीक्षा तयारी आणि सर्टिफिकेशन मार्गदर्शन', 'Examination Preparation & Certification Guidance'], ['ब्युटी प्रोफेशनल होऊ इच्छिणाऱ्यांसाठी कौशल्य विकास', 'Skill Development for Aspiring Beauty Professionals'], ['शासकीय असेसर यांच्या नेतृत्वाखाली प्रशिक्षण', 'Government assessor-led training']];
+
 export default async function Courses({ params }) {
   const { lang } = await params; const t = (v) => pick(lang, v);
   return (<>
     <Banner title={t(T.courses)} />
+    <section><Head title={t(['संध्यादीप ब्युटी अकॅडमी', 'About Sandhyadeep Beauty Academy'])} sub={t(['ब्युटिशियन कोर्स शोधताय? छोट्या बॅचमध्ये प्रॅक्टिकलसह शिका.', 'Looking for a beautician course? Learn with hands-on practice in small batches.'])} />
+      <ul className="list">{ACADEMY.map((x) => <li key={x[1]}>{t(x)}</li>)}</ul></section>
     <section><div className="cards courses">{COURSES.map((c) => (
-      <article key={c.name[1]} className="card pad"><h3>{t(c.name)}</h3><p>{t(c.about)}</p>
-        <p><b>{c.fee}</b> · {c.days} {t(['दिवस', 'days'])}</p>
-        <Button alt href={wa(t([`नमस्कार, मला ${c.name[0]} कोर्सची माहिती हवी आहे.`, `Hello, I would like details of the ${c.name[1]} course.`]))}>WhatsApp</Button></article>))}</div>
+      <article key={c.name[1]} className="card pad"><h3>{t(c.name)}</h3><p><b>{c.fee}</b> · {t(c.duration)}</p>
+        {c.text.map((x) => <p key={x[1]}>{t(x)}</p>)}
+        <ul>{c.points.map((x) => <li key={x[1]}>✓ {t(x)}</li>)}</ul>
+        <Button alt href={wa(t([`नमस्कार, मला ${c.name[0]}ची माहिती हवी आहे.`, `Hello, I would like details of the ${c.name[1]}.`]))}>WhatsApp</Button></article>))}</div>
       <p className="terms">{t(['*कोर्स फी वेळोवेळी बदलू शकते. अटी लागू.', '*Course fees may change from time to time. Terms apply.'])}</p>
     </section>
-    <section><Head title={t(['महत्त्वाचं', 'Good to know'])} /><ul className="list">
-      <li>{t(['नवीन शिकणारेही येऊ शकतात', 'Beginners are welcome'])}</li>
-      <li>{t(['प्रत्येक कोर्समध्ये प्रॅक्टिकल', 'Hands-on practice in every course'])}</li>
-      <li>{t(['छोट्या बॅच: जास्तीत जास्त २० विद्यार्थी', 'Small batches: maximum 20 students'])}</li>
-      <li>{t(['दीपा भागवत यांच्या नावाने सर्टिफिकेट', 'Certificate from Deepaa Bhagwat'])}</li></ul></section>
+    <section><Head title={t(['महत्त्वाचं', 'Good to know'])} /><ul className="list">{SITE.goodToKnow.map((x) => <li key={x[1]}>{t(x)}</li>)}</ul></section>
+    <Faqs lang={lang} items={SITE.courseFaqs} />
   </>);
 }

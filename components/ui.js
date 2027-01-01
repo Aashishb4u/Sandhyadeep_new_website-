@@ -15,3 +15,16 @@ export const Visit = ({ lang }) => (
     <Button href={wa(pick(lang, T.bookMsg))}>{pick(lang, T.book)}</Button>
   </section>
 );
+
+export const Img = ({ src, alt = '', tall }) => <img className={tall ? 'pic tall' : 'pic'} src={src} alt={alt} loading="lazy" />;
+
+export const Faqs = ({ lang, items }) => (
+  <section>
+    <Head title={pick(lang, ['नेहमीचे प्रश्न', 'Frequently asked questions'])} />
+    {items.map(([q, a]) => (<details key={q[1]} className="faq"><summary>{pick(lang, q)}</summary><p>{pick(lang, a)}</p></details>))}
+  </section>
+);
+
+export const PostCards = ({ posts }) => (
+  <div className="cards three">{posts.map((p) => (<a key={p.slug} className="card" href={`/${p.slug}/`}>{p.image && <Img src={p.image} />}<h3>{p.title}</h3></a>))}</div>
+);
