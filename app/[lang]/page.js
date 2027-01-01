@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { T, SERVICES, COURSES, POSTS, pick, wa } from '@/lib/data';
+import { T, SERVICES, COURSES, POSTS, REVIEWS, pick, wa } from '@/lib/data';
 import { Photo, Head, Button, Visit } from '@/components/ui';
 export default async function Home({ params }) {
   const { lang } = await params; const t = (v) => pick(lang, v);
@@ -10,7 +10,7 @@ export default async function Home({ params }) {
     </section>
     <section className="spa"><div className="box"><Head title={t(T.owner)} sub={t(T.ownerRole)} /><p>{t(T.story)}</p><Button href={`/${lang}/about/`}>{t(T.about)}</Button></div></section>
     <section><Head title={t(T.offers)} sub={t(T.offersText)} /><Button href={wa(t(T.offersText))}>WhatsApp</Button></section>
-    <section className="spa"><div className="box"><Head title={t(T.reviews)} /><Button href="https://search.google.com/local/reviews?placeid=ChIJ5ckRPoqw3DsRHOvby1AdT2Q">{t(T.readReviews)}</Button></div></section>
+    <section className="spa"><Head title={t(T.reviews)} /><div className="cards three">{REVIEWS.map(([who, text]) => (<blockquote key={who} className="card pad"><p className="stars">★★★★★</p><p>“{text}”</p><p><b>{who}</b> · Google</p></blockquote>))}</div><Button href="https://search.google.com/local/reviews?placeid=ChIJ5ckRPoqw3DsRHOvby1AdT2Q">{t(T.readReviews)}</Button></section>
     <section><Head title={t(T.courses)} />
       <ul className="list">{COURSES.map((c) => (<li key={c.fee + c.name[1]}><span>{t(c.name)}</span><b>{c.fee}</b></li>))}</ul>
       <Button href={`/${lang}/courses/`}>{t(T.all)}</Button>

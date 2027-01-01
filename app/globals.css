@@ -55,3 +55,4 @@ section{padding:56px 6vw;scroll-margin-top:60px}
   .card h3{font-size:17px}.hero{min-height:75vh;padding:18px}.banner{height:200px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.stars{color:var(--orange);letter-spacing:3px}
